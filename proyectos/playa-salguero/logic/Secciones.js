@@ -5,8 +5,6 @@ export function InicializarSecciones(datos, abrirLightbox) {
   const tabsZonas = document.getElementById('zonas-tabs-niveles');
   const descZona = document.getElementById('zonas-descripcion-nivel');
   const galeriaZonas = document.getElementById('zonas-galeria-grid');
-  const btnAmpliarCorte = document.getElementById('btn-ampliar-corte');
-  const imgCorte = document.querySelector('.zonas-isometrico-img img');
 
   let nivelActivo = datos.zonasComunes.niveles[0].id;
 
@@ -45,13 +43,6 @@ export function InicializarSecciones(datos, abrirLightbox) {
   }
 
   renderizarNivelZona(nivelActivo);
-
-  const abrirCorte = () => abrirLightbox(datos.zonasComunes.corteIsometrico, 'Corte 3D Isométrico · Terraza Rooftop Piso 23');
-  if (btnAmpliarCorte) btnAmpliarCorte.addEventListener('click', abrirCorte);
-  if (imgCorte) {
-    imgCorte.style.cursor = 'zoom-in';
-    imgCorte.addEventListener('click', abrirCorte);
-  }
 
   // 2. Ubicación y Cercanías
   const listaCercanias = document.getElementById('cercanias-lista');

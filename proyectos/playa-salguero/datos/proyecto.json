@@ -2155,7 +2155,7 @@
     "fotosEntorno": [
       {
         "titulo": "Línea costera de Playa Salguero",
-        "imagen": "assets/img/entorno-playa-1.webp"
+        "imagen": "assets/img/entorno-costa-playa.webp"
       },
       {
         "titulo": "Entorno residencial y cercanía al mar",
@@ -2164,10 +2164,6 @@
       {
         "titulo": "Conexión hacia Centro Comercial Zazué",
         "imagen": "assets/img/entorno-zazue-aereo.webp"
-      },
-      {
-        "titulo": "Vía rápida hacia el Aeropuerto Internacional",
-        "imagen": "assets/img/entorno-aeropuerto-aereo.webp"
       }
     ],
     "cercanias": [
