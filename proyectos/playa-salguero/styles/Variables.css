@@ -1,0 +1,88 @@
+﻿:root {
+  --mava-verde: #29471E;
+  --mava-arena: #B79071;
+  --mava-tinta: #201815;
+
+  --ps-esmeralda: #29471E;
+  --ps-esmeralda-oscuro: #1B3114;
+  --ps-esmeralda-medio: #3A5E2C;
+  --ps-oceano: #4F6B45;
+  --ps-arena: #F2E9DF;
+  --ps-arena-clara: #FAF6F0;
+  --ps-arena-media: #E9DCCE;
+  --ps-arena-solida: #E6D8C7;
+  --ps-piedra: #D9C6B2;
+  --ps-dorado: #B79071;
+  --ps-dorado-claro: #CDAE94;
+  --ps-dorado-suave: rgba(183, 144, 113, 0.18);
+  --ps-texto: #201815;
+  --ps-texto-suave: #52463F;
+  --ps-texto-tenue: #7A6D64;
+  --ps-blanco: #FFFFFF;
+
+  --estado-disponible: rgba(74, 122, 56, 0.42);
+  --estado-disponible-hover: rgba(41, 71, 30, 0.68);
+  --estado-disponible-solido: #4A7A38;
+  --estado-opcionado: rgba(183, 144, 113, 0.5);
+  --estado-opcionado-hover: rgba(160, 118, 86, 0.76);
+  --estado-opcionado-solido: #B79071;
+  --estado-vendido: rgba(145, 142, 136, 0.44);
+  --estado-vendido-solido: #8A867F;
+
+  --fuente-titular: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --fuente-cuerpo: 'Montserrat', system-ui, -apple-system, sans-serif;
+
+  --contenedor: min(1340px, 92vw);
+  --radio-suave: 10px;
+  --radio-tarjeta: 16px;
+  --radio-hoja: 34px 6px 34px 6px;
+  --sombra-flotante: 0 20px 45px rgba(32, 24, 21, 0.14);
+  --sombra-suave: 0 10px 28px rgba(32, 24, 21, 0.07);
+  --curva: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --altura-header: 78px;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--altura-header);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--ps-arena-clara);
+  color: var(--ps-texto);
+  font-family: var(--fuente-cuerpo);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img, video, svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

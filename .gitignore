@@ -1,0 +1,24 @@
+# Documentación pesada / másters originales
+public/documentacion/
+documentacion/
+
+# Archivos temporales de Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs, entorno y compilaciones
+*.log
+.env
+.env.*
+node_modules/
+dist/
+.venv/
+__pycache__/

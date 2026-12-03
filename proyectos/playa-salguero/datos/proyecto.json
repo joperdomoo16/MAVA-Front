@@ -1,0 +1,2211 @@
+{
+  "datosDeReferencia": true,
+  "proyecto": {
+    "slug": "playa-salguero",
+    "nombre": "MAVA Playa Salguero",
+    "marca": "MAVA Proyectos Inmobiliarios",
+    "respaldo": "Constructora Ospina y Asociados",
+    "eslogan": "Construye patrimonio en Colombia. Construye futuro.",
+    "ciudad": "Santa Marta · Magdalena",
+    "sector": "Playa Salguero",
+    "pisosTotales": 23,
+    "pisosResidenciales": [
+      6,
+      22
+    ],
+    "rangoAreas": "32 m² a 93 m²",
+    "amenidadesM2": "3.000 m² aprox.",
+    "nivelesAmenidades": "Piso 4, Piso 5 y Terraza Rooftop",
+    "whatsapp": "573000000000",
+    "notaLegal": "Las imágenes, planos ambientados y renders son representaciones artísticas de referencia. Las áreas construidas, áreas privadas, áreas de terraza, distribución por pisos, disponibilidad y condiciones comerciales están sujetas a validación con la ficha técnica vigente. El constructor podrá realizar ajustes técnicos o arquitectónicos conforme a la normativa aplicable.",
+    "torres": 2,
+    "torresNombres": {
+      "1": "Torre 1",
+      "2": "Torre 2"
+    }
+  },
+  "pisosFachada": [
+    {
+      "id": "T2-P23",
+      "torre": 2,
+      "piso": 23,
+      "tipo": "amenidad",
+      "nivelAmenidad": "rooftop",
+      "etiqueta": "TORRE 2 · TERRAZA ROOFTOP · PISO 23",
+      "resumen": "Piscinas panorámicas, jacuzzis, bar lounge, zona BBQ y solárium frente al mar Caribe",
+      "pts": [
+        [
+          218,
+          22
+        ],
+        [
+          487.0,
+          22
+        ],
+        [
+          486.9,
+          47
+        ],
+        [
+          216,
+          47
+        ]
+      ]
+    },
+    {
+      "id": "T1-P23",
+      "torre": 1,
+      "piso": 23,
+      "tipo": "amenidad",
+      "nivelAmenidad": "rooftop",
+      "etiqueta": "TORRE 1 · TERRAZA ROOFTOP · PISO 23",
+      "resumen": "Piscinas panorámicas, jacuzzis, bar lounge, zona BBQ y solárium frente al mar Caribe",
+      "pts": [
+        [
+          543.0,
+          22
+        ],
+        [
+          811,
+          22
+        ],
+        [
+          813,
+          47
+        ],
+        [
+          543.2,
+          47
+        ]
+      ]
+    },
+    {
+      "id": "T2-P22",
+      "torre": 2,
+      "piso": 22,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 22",
+      "pts": [
+        [
+          216.0,
+          47
+        ],
+        [
+          486.9,
+          47
+        ],
+        [
+          486.7,
+          74
+        ],
+        [
+          212.2,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "T1-P22",
+      "torre": 1,
+      "piso": 22,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 22",
+      "pts": [
+        [
+          543.2,
+          47
+        ],
+        [
+          813.0,
+          47
+        ],
+        [
+          817.0,
+          74
+        ],
+        [
+          543.4,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "T2-P21",
+      "torre": 2,
+      "piso": 21,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 21",
+      "pts": [
+        [
+          212.2,
+          74
+        ],
+        [
+          486.7,
+          74
+        ],
+        [
+          486.6,
+          102
+        ],
+        [
+          208.2,
+          102
+        ]
+      ]
+    },
+    {
+      "id": "T1-P21",
+      "torre": 1,
+      "piso": 21,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 21",
+      "pts": [
+        [
+          543.4,
+          74
+        ],
+        [
+          817.0,
+          74
+        ],
+        [
+          821.1,
+          102
+        ],
+        [
+          543.6,
+          102
+        ]
+      ]
+    },
+    {
+      "id": "T2-P20",
+      "torre": 2,
+      "piso": 20,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 20",
+      "pts": [
+        [
+          208.2,
+          102
+        ],
+        [
+          486.6,
+          102
+        ],
+        [
+          486.4,
+          130
+        ],
+        [
+          204.3,
+          130
+        ]
+      ]
+    },
+    {
+      "id": "T1-P20",
+      "torre": 1,
+      "piso": 20,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 20",
+      "pts": [
+        [
+          543.6,
+          102
+        ],
+        [
+          821.1,
+          102
+        ],
+        [
+          825.2,
+          130
+        ],
+        [
+          543.8,
+          130
+        ]
+      ]
+    },
+    {
+      "id": "T2-P19",
+      "torre": 2,
+      "piso": 19,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 19",
+      "pts": [
+        [
+          204.3,
+          130
+        ],
+        [
+          486.4,
+          130
+        ],
+        [
+          486.3,
+          159
+        ],
+        [
+          200.1,
+          159
+        ]
+      ]
+    },
+    {
+      "id": "T1-P19",
+      "torre": 1,
+      "piso": 19,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 19",
+      "pts": [
+        [
+          543.8,
+          130
+        ],
+        [
+          825.2,
+          130
+        ],
+        [
+          829.5,
+          159
+        ],
+        [
+          544.0,
+          159
+        ]
+      ]
+    },
+    {
+      "id": "T2-P18",
+      "torre": 2,
+      "piso": 18,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 18",
+      "pts": [
+        [
+          200.1,
+          159
+        ],
+        [
+          486.3,
+          159
+        ],
+        [
+          486.1,
+          188
+        ],
+        [
+          196.0,
+          188
+        ]
+      ]
+    },
+    {
+      "id": "T1-P18",
+      "torre": 1,
+      "piso": 18,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 18",
+      "pts": [
+        [
+          544.0,
+          159
+        ],
+        [
+          829.5,
+          159
+        ],
+        [
+          833.7,
+          188
+        ],
+        [
+          544.2,
+          188
+        ]
+      ]
+    },
+    {
+      "id": "T2-P17",
+      "torre": 2,
+      "piso": 17,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 17",
+      "pts": [
+        [
+          196.0,
+          188
+        ],
+        [
+          486.1,
+          188
+        ],
+        [
+          486.0,
+          218
+        ],
+        [
+          191.8,
+          218
+        ]
+      ]
+    },
+    {
+      "id": "T1-P17",
+      "torre": 1,
+      "piso": 17,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 17",
+      "pts": [
+        [
+          544.2,
+          188
+        ],
+        [
+          833.7,
+          188
+        ],
+        [
+          838.1,
+          218
+        ],
+        [
+          544.4,
+          218
+        ]
+      ]
+    },
+    {
+      "id": "T2-P16",
+      "torre": 2,
+      "piso": 16,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 16",
+      "pts": [
+        [
+          191.8,
+          218
+        ],
+        [
+          486.0,
+          218
+        ],
+        [
+          485.8,
+          249
+        ],
+        [
+          187.4,
+          249
+        ]
+      ]
+    },
+    {
+      "id": "T1-P16",
+      "torre": 1,
+      "piso": 16,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 16",
+      "pts": [
+        [
+          544.4,
+          218
+        ],
+        [
+          838.1,
+          218
+        ],
+        [
+          842.7,
+          249
+        ],
+        [
+          544.6,
+          249
+        ]
+      ]
+    },
+    {
+      "id": "T2-P15",
+      "torre": 2,
+      "piso": 15,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 15",
+      "pts": [
+        [
+          187.4,
+          249
+        ],
+        [
+          485.8,
+          249
+        ],
+        [
+          485.7,
+          281
+        ],
+        [
+          182.9,
+          281
+        ]
+      ]
+    },
+    {
+      "id": "T1-P15",
+      "torre": 1,
+      "piso": 15,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 15",
+      "pts": [
+        [
+          544.6,
+          249
+        ],
+        [
+          842.7,
+          249
+        ],
+        [
+          847.4,
+          281
+        ],
+        [
+          544.8,
+          281
+        ]
+      ]
+    },
+    {
+      "id": "T2-P14",
+      "torre": 2,
+      "piso": 14,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 14",
+      "pts": [
+        [
+          182.9,
+          281
+        ],
+        [
+          485.7,
+          281
+        ],
+        [
+          485.5,
+          313
+        ],
+        [
+          178.3,
+          313
+        ]
+      ]
+    },
+    {
+      "id": "T1-P14",
+      "torre": 1,
+      "piso": 14,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 14",
+      "pts": [
+        [
+          544.8,
+          281
+        ],
+        [
+          847.4,
+          281
+        ],
+        [
+          852.1,
+          313
+        ],
+        [
+          545.0,
+          313
+        ]
+      ]
+    },
+    {
+      "id": "T2-P13",
+      "torre": 2,
+      "piso": 13,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 13",
+      "pts": [
+        [
+          178.3,
+          313
+        ],
+        [
+          485.5,
+          313
+        ],
+        [
+          485.3,
+          346
+        ],
+        [
+          173.7,
+          346
+        ]
+      ]
+    },
+    {
+      "id": "T1-P13",
+      "torre": 1,
+      "piso": 13,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 13",
+      "pts": [
+        [
+          545.0,
+          313
+        ],
+        [
+          852.1,
+          313
+        ],
+        [
+          857.0,
+          346
+        ],
+        [
+          545.2,
+          346
+        ]
+      ]
+    },
+    {
+      "id": "T2-P12",
+      "torre": 2,
+      "piso": 12,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 12",
+      "pts": [
+        [
+          173.7,
+          346
+        ],
+        [
+          485.3,
+          346
+        ],
+        [
+          485.1,
+          380
+        ],
+        [
+          168.9,
+          380
+        ]
+      ]
+    },
+    {
+      "id": "T1-P12",
+      "torre": 1,
+      "piso": 12,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 12",
+      "pts": [
+        [
+          545.2,
+          346
+        ],
+        [
+          857.0,
+          346
+        ],
+        [
+          862.0,
+          380
+        ],
+        [
+          545.5,
+          380
+        ]
+      ]
+    },
+    {
+      "id": "T2-P11",
+      "torre": 2,
+      "piso": 11,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 11",
+      "pts": [
+        [
+          168.9,
+          380
+        ],
+        [
+          485.1,
+          380
+        ],
+        [
+          485.0,
+          415
+        ],
+        [
+          163.9,
+          415
+        ]
+      ]
+    },
+    {
+      "id": "T1-P11",
+      "torre": 1,
+      "piso": 11,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 11",
+      "pts": [
+        [
+          545.5,
+          380
+        ],
+        [
+          862.0,
+          380
+        ],
+        [
+          867.1,
+          415
+        ],
+        [
+          545.7,
+          415
+        ]
+      ]
+    },
+    {
+      "id": "T2-P10",
+      "torre": 2,
+      "piso": 10,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 10",
+      "pts": [
+        [
+          163.9,
+          415
+        ],
+        [
+          485.0,
+          415
+        ],
+        [
+          484.8,
+          450
+        ],
+        [
+          159.0,
+          450
+        ]
+      ]
+    },
+    {
+      "id": "T1-P10",
+      "torre": 1,
+      "piso": 10,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 10",
+      "pts": [
+        [
+          545.7,
+          415
+        ],
+        [
+          867.1,
+          415
+        ],
+        [
+          872.2,
+          450
+        ],
+        [
+          546.0,
+          450
+        ]
+      ]
+    },
+    {
+      "id": "T2-P9",
+      "torre": 2,
+      "piso": 9,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 9",
+      "pts": [
+        [
+          159.0,
+          450
+        ],
+        [
+          484.8,
+          450
+        ],
+        [
+          484.6,
+          486
+        ],
+        [
+          153.9,
+          486
+        ]
+      ]
+    },
+    {
+      "id": "T1-P9",
+      "torre": 1,
+      "piso": 9,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 9",
+      "pts": [
+        [
+          546.0,
+          450
+        ],
+        [
+          872.2,
+          450
+        ],
+        [
+          877.5,
+          486
+        ],
+        [
+          546.2,
+          486
+        ]
+      ]
+    },
+    {
+      "id": "T2-P8",
+      "torre": 2,
+      "piso": 8,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 8",
+      "pts": [
+        [
+          153.9,
+          486
+        ],
+        [
+          484.6,
+          486
+        ],
+        [
+          484.4,
+          522
+        ],
+        [
+          148.8,
+          522
+        ]
+      ]
+    },
+    {
+      "id": "T1-P8",
+      "torre": 1,
+      "piso": 8,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 8",
+      "pts": [
+        [
+          546.2,
+          486
+        ],
+        [
+          877.5,
+          486
+        ],
+        [
+          882.8,
+          522
+        ],
+        [
+          546.5,
+          522
+        ]
+      ]
+    },
+    {
+      "id": "T2-P7",
+      "torre": 2,
+      "piso": 7,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 7",
+      "pts": [
+        [
+          148.8,
+          522
+        ],
+        [
+          484.4,
+          522
+        ],
+        [
+          484.2,
+          560
+        ],
+        [
+          143.4,
+          560
+        ]
+      ]
+    },
+    {
+      "id": "T1-P7",
+      "torre": 1,
+      "piso": 7,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 7",
+      "pts": [
+        [
+          546.5,
+          522
+        ],
+        [
+          882.8,
+          522
+        ],
+        [
+          888.4,
+          560
+        ],
+        [
+          546.7,
+          560
+        ]
+      ]
+    },
+    {
+      "id": "T2-P6",
+      "torre": 2,
+      "piso": 6,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 2 · PISO 6",
+      "pts": [
+        [
+          143.4,
+          560
+        ],
+        [
+          484.2,
+          560
+        ],
+        [
+          484.0,
+          598
+        ],
+        [
+          138.0,
+          598
+        ]
+      ]
+    },
+    {
+      "id": "T1-P6",
+      "torre": 1,
+      "piso": 6,
+      "tipo": "residencial",
+      "etiqueta": "TORRE 1 · PISO 6",
+      "pts": [
+        [
+          546.7,
+          560
+        ],
+        [
+          888.4,
+          560
+        ],
+        [
+          894.0,
+          598
+        ],
+        [
+          547.0,
+          598
+        ]
+      ]
+    },
+    {
+      "id": "P5",
+      "torre": null,
+      "piso": 5,
+      "tipo": "amenidad",
+      "nivelAmenidad": "piso5",
+      "etiqueta": "PISO 5 · BIENESTAR Y COWORKING",
+      "resumen": "Coworking, gimnasio dotado, sauna, baño turco y zonas de bienestar",
+      "pts": [
+        [
+          138,
+          598
+        ],
+        [
+          894,
+          598
+        ],
+        [
+          898,
+          652
+        ],
+        [
+          128,
+          652
+        ]
+      ]
+    },
+    {
+      "id": "P4",
+      "torre": null,
+      "piso": 4,
+      "tipo": "amenidad",
+      "nivelAmenidad": "piso4",
+      "etiqueta": "PISO 4 · RECREACIÓN Y SOCIAL",
+      "resumen": "Zona BBQ piso 4, cinema, salón de juegos adultos, salón infantil y lavandería",
+      "pts": [
+        [
+          128,
+          652
+        ],
+        [
+          898,
+          652
+        ],
+        [
+          875,
+          718
+        ],
+        [
+          120,
+          718
+        ]
+      ]
+    }
+  ],
+  "tipologias": [
+    {
+      "id": "A",
+      "titulo": "TIPO A · 32 MT²",
+      "subtitulo": "APARTAESTUDIO CON TERRAZA Y JACUZZI",
+      "etiquetaCorta": "TIPO A - 1 AMBIENTE",
+      "alcobas": 1,
+      "areaConstruida": "32,5",
+      "areaPrivada": "26,8",
+      "areaTerraza": "5,7",
+      "espacios": [
+        "1 Ambiente integrado",
+        "1 Baño completo",
+        "Terraza privada con jacuzzi",
+        "Zona social y escritorio",
+        "Cocina abierta"
+      ],
+      "plano": "assets/img/plano-tipo-a.webp",
+      "renders": [
+        "assets/img/apto-habitacion-1.webp",
+        "assets/img/apto-sala.webp",
+        "assets/img/apto-bano.webp"
+      ]
+    },
+    {
+      "id": "A1",
+      "titulo": "TIPO A1 · 35 MT²",
+      "subtitulo": "APARTAESTUDIO PLUS CON JACUZZI",
+      "etiquetaCorta": "TIPO A1 - 1 AMBIENTE",
+      "alcobas": 1,
+      "areaConstruida": "35,0",
+      "areaPrivada": "28,9",
+      "areaTerraza": "6,1",
+      "espacios": [
+        "1 Ambiente amplio",
+        "1 Baño completo",
+        "Terraza privada con jacuzzi",
+        "Sala y barra funcional",
+        "Cocina abierta"
+      ],
+      "plano": "assets/img/plano-tipo-a1.webp",
+      "renders": [
+        "assets/img/apto-habitacion-2.webp",
+        "assets/img/apto-sala.webp",
+        "assets/img/apto-bano.webp"
+      ]
+    },
+    {
+      "id": "B",
+      "titulo": "TIPO B · 37 MT²",
+      "subtitulo": "SUITE CONTEMPORÁNEA CON TERRAZA",
+      "etiquetaCorta": "TIPO B - 1 AMBIENTE",
+      "alcobas": 1,
+      "areaConstruida": "36,8",
+      "areaPrivada": "30,4",
+      "areaTerraza": "6,4",
+      "espacios": [
+        "1 Ambiente longitudinal",
+        "1 Baño completo",
+        "Terraza con jacuzzi",
+        "Sala y estación de trabajo",
+        "Cocina lineal"
+      ],
+      "plano": "assets/img/plano-tipo-b.webp",
+      "renders": [
+        "assets/img/apto-habitacion-1.webp",
+        "assets/img/apto-bano.webp",
+        "assets/img/apto-sala.webp"
+      ]
+    },
+    {
+      "id": "C",
+      "titulo": "TIPO C · 47 MT²",
+      "subtitulo": "SUITE ESQUINERA CON SALA Y JACUZZI",
+      "etiquetaCorta": "TIPO C - ESQUINERO",
+      "alcobas": 1,
+      "areaConstruida": "46,5",
+      "areaPrivada": "38,2",
+      "areaTerraza": "8,3",
+      "espacios": [
+        "Zona de alcoba amplia",
+        "1 Baño independiente",
+        "Terraza esquinera con jacuzzi",
+        "Sala de estar y escritorio",
+        "Cocina en L"
+      ],
+      "plano": "assets/img/plano-tipo-c.webp",
+      "renders": [
+        "assets/img/apto-sala.webp",
+        "assets/img/apto-habitacion-1.webp",
+        "assets/img/apto-bano.webp"
+      ]
+    },
+    {
+      "id": "D",
+      "titulo": "TIPO D · 72 MT²",
+      "subtitulo": "2 ALCOBAS CON BARRA AMERICANA Y JACUZZI",
+      "etiquetaCorta": "TIPO D - 2 ALCOBAS",
+      "alcobas": 2,
+      "areaConstruida": "72,0",
+      "areaPrivada": "61,6",
+      "areaTerraza": "10,4",
+      "espacios": [
+        "2 Alcobas (principal con baño)",
+        "2 Baños completos",
+        "Terraza privada con jacuzzi",
+        "Sala y comedor independiente",
+        "Cocina abierta con barra"
+      ],
+      "plano": "assets/img/plano-tipo-d.webp",
+      "renders": [
+        "assets/img/apto-sala.webp",
+        "assets/img/apto-habitacion-1.webp",
+        "assets/img/apto-habitacion-2.webp",
+        "assets/img/apto-bano.webp"
+      ]
+    },
+    {
+      "id": "E",
+      "titulo": "TIPO E · 76 MT²",
+      "subtitulo": "ESQUINERO 2 ALCOBAS Y GRAN ZONA SOCIAL",
+      "etiquetaCorta": "TIPO E - 2 ALCOBAS",
+      "alcobas": 2,
+      "areaConstruida": "76,0",
+      "areaPrivada": "67,5",
+      "areaTerraza": "8,5",
+      "espacios": [
+        "2 Alcobas con clóset",
+        "2 Baños completos",
+        "Ventanales esquineros panorámicos",
+        "Sala en L y comedor de 6 puestos",
+        "Cocina abierta con barra"
+      ],
+      "plano": "assets/img/plano-tipo-e.webp",
+      "renders": [
+        "assets/img/apto-sala.webp",
+        "assets/img/apto-habitacion-2.webp",
+        "assets/img/apto-habitacion-1.webp",
+        "assets/img/apto-bano.webp"
+      ]
+    },
+    {
+      "id": "F",
+      "titulo": "TIPO F · 85 MT²",
+      "subtitulo": "ESQUINERO 2 ALCOBAS CON GRAN TERRAZA",
+      "etiquetaCorta": "TIPO F - 2 ALCOBAS",
+      "alcobas": 2,
+      "areaConstruida": "84,5",
+      "areaPrivada": "71,2",
+      "areaTerraza": "13,3",
+      "espacios": [
+        "2 Alcobas amplias",
+        "2 Baños completos",
+        "Gran terraza con jacuzzi y asoleadoras",
+        "Sala y comedor de 6 puestos",
+        "Cocina abierta con península"
+      ],
+      "plano": "assets/img/plano-tipo-f.webp",
+      "renders": [
+        "assets/img/apto-sala.webp",
+        "assets/img/apto-habitacion-1.webp",
+        "assets/img/apto-habitacion-2.webp",
+        "assets/img/apto-bano.webp"
+      ]
+    },
+    {
+      "id": "G",
+      "titulo": "TIPO G · 93 MT²",
+      "subtitulo": "FAMILIAR ESQUINERO DE 3 ALCOBAS",
+      "etiquetaCorta": "TIPO G - 3 ALCOBAS",
+      "alcobas": 3,
+      "areaConstruida": "93,0",
+      "areaPrivada": "81,4",
+      "areaTerraza": "11,6",
+      "espacios": [
+        "3 Alcobas con iluminación natural",
+        "2 Baños completos",
+        "Terraza privada con jacuzzi",
+        "Sala y comedor de 6 puestos",
+        "Cocina abierta con barra"
+      ],
+      "plano": "assets/img/plano-tipo-g.webp",
+      "renders": [
+        "assets/img/apto-sala.webp",
+        "assets/img/apto-habitacion-1.webp",
+        "assets/img/apto-habitacion-2.webp",
+        "assets/img/apto-bano.webp"
+      ]
+    }
+  ],
+  "plantillaUnidades": [
+    {
+      "sufijo": "01",
+      "tipo": "C",
+      "label": [
+        70,
+        210
+      ],
+      "pts": [
+        [
+          3,
+          4
+        ],
+        [
+          138,
+          4
+        ],
+        [
+          138,
+          408
+        ],
+        [
+          3,
+          408
+        ]
+      ]
+    },
+    {
+      "sufijo": "02",
+      "tipo": "A",
+      "label": [
+        192,
+        210
+      ],
+      "pts": [
+        [
+          138,
+          4
+        ],
+        [
+          247,
+          4
+        ],
+        [
+          247,
+          408
+        ],
+        [
+          138,
+          408
+        ]
+      ]
+    },
+    {
+      "sufijo": "03",
+      "tipo": "A",
+      "label": [
+        301,
+        210
+      ],
+      "pts": [
+        [
+          247,
+          4
+        ],
+        [
+          356,
+          4
+        ],
+        [
+          356,
+          408
+        ],
+        [
+          247,
+          408
+        ]
+      ]
+    },
+    {
+      "sufijo": "04",
+      "tipo": "A",
+      "label": [
+        411,
+        210
+      ],
+      "pts": [
+        [
+          356,
+          4
+        ],
+        [
+          466,
+          4
+        ],
+        [
+          466,
+          408
+        ],
+        [
+          356,
+          408
+        ]
+      ]
+    },
+    {
+      "sufijo": "05",
+      "tipo": "A",
+      "label": [
+        521,
+        210
+      ],
+      "pts": [
+        [
+          466,
+          4
+        ],
+        [
+          576,
+          4
+        ],
+        [
+          576,
+          408
+        ],
+        [
+          466,
+          408
+        ]
+      ]
+    },
+    {
+      "sufijo": "06",
+      "tipo": "A",
+      "label": [
+        630,
+        210
+      ],
+      "pts": [
+        [
+          576,
+          4
+        ],
+        [
+          685,
+          4
+        ],
+        [
+          685,
+          408
+        ],
+        [
+          576,
+          408
+        ]
+      ]
+    },
+    {
+      "sufijo": "07",
+      "tipo": "A1",
+      "label": [
+        740,
+        210
+      ],
+      "pts": [
+        [
+          685,
+          4
+        ],
+        [
+          796,
+          4
+        ],
+        [
+          796,
+          408
+        ],
+        [
+          685,
+          408
+        ]
+      ]
+    },
+    {
+      "sufijo": "08",
+      "tipo": "E",
+      "label": [
+        896,
+        240
+      ],
+      "pts": [
+        [
+          796,
+          4
+        ],
+        [
+          997,
+          4
+        ],
+        [
+          997,
+          459
+        ],
+        [
+          796,
+          459
+        ]
+      ]
+    },
+    {
+      "sufijo": "09",
+      "tipo": "F",
+      "label": [
+        855,
+        735
+      ],
+      "pts": [
+        [
+          796,
+          459
+        ],
+        [
+          997,
+          459
+        ],
+        [
+          997,
+          996
+        ],
+        [
+          758,
+          996
+        ],
+        [
+          758,
+          504
+        ],
+        [
+          796,
+          504
+        ]
+      ]
+    },
+    {
+      "sufijo": "10",
+      "tipo": "B",
+      "label": [
+        703,
+        750
+      ],
+      "pts": [
+        [
+          649,
+          504
+        ],
+        [
+          758,
+          504
+        ],
+        [
+          758,
+          996
+        ],
+        [
+          649,
+          996
+        ]
+      ]
+    },
+    {
+      "sufijo": "11",
+      "tipo": "D",
+      "label": [
+        535,
+        780
+      ],
+      "pts": [
+        [
+          566,
+          504
+        ],
+        [
+          649,
+          504
+        ],
+        [
+          649,
+          996
+        ],
+        [
+          351,
+          996
+        ],
+        [
+          351,
+          730
+        ],
+        [
+          433,
+          730
+        ],
+        [
+          433,
+          600
+        ],
+        [
+          566,
+          600
+        ]
+      ]
+    },
+    {
+      "sufijo": "12",
+      "tipo": "B",
+      "label": [
+        296,
+        750
+      ],
+      "pts": [
+        [
+          242,
+          504
+        ],
+        [
+          351,
+          504
+        ],
+        [
+          351,
+          996
+        ],
+        [
+          242,
+          996
+        ]
+      ]
+    },
+    {
+      "sufijo": "13",
+      "tipo": "G",
+      "label": [
+        122,
+        750
+      ],
+      "pts": [
+        [
+          3,
+          504
+        ],
+        [
+          242,
+          504
+        ],
+        [
+          242,
+          996
+        ],
+        [
+          3,
+          996
+        ]
+      ]
+    }
+  ],
+  "disponibilidadPorPiso": {
+    "1": {
+      "6": {
+        "601": "disponible",
+        "602": "vendido",
+        "603": "opcionado",
+        "604": "disponible",
+        "605": "disponible",
+        "606": "opcionado",
+        "607": "disponible",
+        "608": "disponible",
+        "609": "disponible",
+        "610": "vendido",
+        "611": "disponible",
+        "612": "disponible",
+        "613": "vendido"
+      },
+      "7": {
+        "701": "vendido",
+        "702": "disponible",
+        "703": "disponible",
+        "704": "vendido",
+        "705": "opcionado",
+        "706": "disponible",
+        "707": "disponible",
+        "708": "opcionado",
+        "709": "disponible",
+        "710": "disponible",
+        "711": "disponible",
+        "712": "vendido",
+        "713": "disponible"
+      },
+      "8": {
+        "801": "disponible",
+        "802": "disponible",
+        "803": "vendido",
+        "804": "disponible",
+        "805": "disponible",
+        "806": "vendido",
+        "807": "opcionado",
+        "808": "disponible",
+        "809": "disponible",
+        "810": "opcionado",
+        "811": "disponible",
+        "812": "disponible",
+        "813": "disponible"
+      },
+      "9": {
+        "901": "opcionado",
+        "902": "disponible",
+        "903": "disponible",
+        "904": "disponible",
+        "905": "vendido",
+        "906": "disponible",
+        "907": "disponible",
+        "908": "vendido",
+        "909": "opcionado",
+        "910": "disponible",
+        "911": "disponible",
+        "912": "opcionado",
+        "913": "disponible"
+      },
+      "10": {
+        "1001": "disponible",
+        "1002": "disponible",
+        "1003": "opcionado",
+        "1004": "disponible",
+        "1005": "disponible",
+        "1006": "disponible",
+        "1007": "vendido",
+        "1008": "disponible",
+        "1009": "disponible",
+        "1010": "vendido",
+        "1011": "opcionado",
+        "1012": "disponible",
+        "1013": "disponible"
+      },
+      "11": {
+        "1101": "vendido",
+        "1102": "opcionado",
+        "1103": "disponible",
+        "1104": "disponible",
+        "1105": "opcionado",
+        "1106": "disponible",
+        "1107": "disponible",
+        "1108": "disponible",
+        "1109": "vendido",
+        "1110": "disponible",
+        "1111": "disponible",
+        "1112": "vendido",
+        "1113": "opcionado"
+      },
+      "12": {
+        "1201": "disponible",
+        "1202": "disponible",
+        "1203": "vendido",
+        "1204": "opcionado",
+        "1205": "disponible",
+        "1206": "disponible",
+        "1207": "opcionado",
+        "1208": "disponible",
+        "1209": "disponible",
+        "1210": "disponible",
+        "1211": "vendido",
+        "1212": "disponible",
+        "1213": "disponible"
+      },
+      "13": {
+        "1301": "disponible",
+        "1302": "vendido",
+        "1303": "disponible",
+        "1304": "disponible",
+        "1305": "vendido",
+        "1306": "opcionado",
+        "1307": "disponible",
+        "1308": "disponible",
+        "1309": "opcionado",
+        "1310": "disponible",
+        "1311": "disponible",
+        "1312": "disponible",
+        "1313": "vendido"
+      },
+      "14": {
+        "1401": "disponible",
+        "1402": "disponible",
+        "1403": "disponible",
+        "1404": "vendido",
+        "1405": "disponible",
+        "1406": "disponible",
+        "1407": "vendido",
+        "1408": "opcionado",
+        "1409": "disponible",
+        "1410": "disponible",
+        "1411": "opcionado",
+        "1412": "disponible",
+        "1413": "disponible"
+      },
+      "15": {
+        "1501": "disponible",
+        "1502": "opcionado",
+        "1503": "disponible",
+        "1504": "disponible",
+        "1505": "disponible",
+        "1506": "vendido",
+        "1507": "disponible",
+        "1508": "disponible",
+        "1509": "vendido",
+        "1510": "opcionado",
+        "1511": "disponible",
+        "1512": "disponible",
+        "1513": "opcionado"
+      },
+      "16": {
+        "1601": "opcionado",
+        "1602": "disponible",
+        "1603": "disponible",
+        "1604": "opcionado",
+        "1605": "disponible",
+        "1606": "disponible",
+        "1607": "disponible",
+        "1608": "vendido",
+        "1609": "disponible",
+        "1610": "disponible",
+        "1611": "vendido",
+        "1612": "opcionado",
+        "1613": "disponible"
+      },
+      "17": {
+        "1701": "disponible",
+        "1702": "vendido",
+        "1703": "opcionado",
+        "1704": "disponible",
+        "1705": "disponible",
+        "1706": "opcionado",
+        "1707": "disponible",
+        "1708": "disponible",
+        "1709": "disponible",
+        "1710": "vendido",
+        "1711": "disponible",
+        "1712": "disponible",
+        "1713": "vendido"
+      },
+      "18": {
+        "1801": "vendido",
+        "1802": "disponible",
+        "1803": "disponible",
+        "1804": "vendido",
+        "1805": "opcionado",
+        "1806": "disponible",
+        "1807": "disponible",
+        "1808": "opcionado",
+        "1809": "disponible",
+        "1810": "disponible",
+        "1811": "disponible",
+        "1812": "vendido",
+        "1813": "disponible"
+      },
+      "19": {
+        "1901": "disponible",
+        "1902": "disponible",
+        "1903": "vendido",
+        "1904": "disponible",
+        "1905": "disponible",
+        "1906": "vendido",
+        "1907": "opcionado",
+        "1908": "disponible",
+        "1909": "disponible",
+        "1910": "opcionado",
+        "1911": "disponible",
+        "1912": "disponible",
+        "1913": "disponible"
+      },
+      "20": {
+        "2001": "opcionado",
+        "2002": "disponible",
+        "2003": "disponible",
+        "2004": "disponible",
+        "2005": "vendido",
+        "2006": "disponible",
+        "2007": "disponible",
+        "2008": "vendido",
+        "2009": "opcionado",
+        "2010": "disponible",
+        "2011": "disponible",
+        "2012": "opcionado",
+        "2013": "disponible"
+      },
+      "21": {
+        "2101": "disponible",
+        "2102": "disponible",
+        "2103": "opcionado",
+        "2104": "disponible",
+        "2105": "disponible",
+        "2106": "disponible",
+        "2107": "vendido",
+        "2108": "disponible",
+        "2109": "disponible",
+        "2110": "vendido",
+        "2111": "opcionado",
+        "2112": "disponible",
+        "2113": "disponible"
+      },
+      "22": {
+        "2201": "vendido",
+        "2202": "opcionado",
+        "2203": "disponible",
+        "2204": "disponible",
+        "2205": "opcionado",
+        "2206": "disponible",
+        "2207": "disponible",
+        "2208": "disponible",
+        "2209": "vendido",
+        "2210": "disponible",
+        "2211": "disponible",
+        "2212": "vendido",
+        "2213": "opcionado"
+      }
+    },
+    "2": {
+      "6": {
+        "601": "opcionado",
+        "602": "disponible",
+        "603": "disponible",
+        "604": "opcionado",
+        "605": "opcionado",
+        "606": "vendido",
+        "607": "opcionado",
+        "608": "opcionado",
+        "609": "vendido",
+        "610": "opcionado",
+        "611": "opcionado",
+        "612": "opcionado",
+        "613": "disponible"
+      },
+      "7": {
+        "701": "disponible",
+        "702": "opcionado",
+        "703": "opcionado",
+        "704": "disponible",
+        "705": "disponible",
+        "706": "opcionado",
+        "707": "opcionado",
+        "708": "disponible",
+        "709": "opcionado",
+        "710": "opcionado",
+        "711": "vendido",
+        "712": "disponible",
+        "713": "opcionado"
+      },
+      "8": {
+        "801": "opcionado",
+        "802": "opcionado",
+        "803": "disponible",
+        "804": "opcionado",
+        "805": "opcionado",
+        "806": "disponible",
+        "807": "disponible",
+        "808": "opcionado",
+        "809": "opcionado",
+        "810": "disponible",
+        "811": "opcionado",
+        "812": "opcionado",
+        "813": "opcionado"
+      },
+      "9": {
+        "901": "disponible",
+        "902": "opcionado",
+        "903": "opcionado",
+        "904": "opcionado",
+        "905": "disponible",
+        "906": "opcionado",
+        "907": "opcionado",
+        "908": "disponible",
+        "909": "disponible",
+        "910": "opcionado",
+        "911": "vendido",
+        "912": "disponible",
+        "913": "opcionado"
+      },
+      "10": {
+        "1001": "opcionado",
+        "1002": "opcionado",
+        "1003": "vendido",
+        "1004": "opcionado",
+        "1005": "opcionado",
+        "1006": "opcionado",
+        "1007": "disponible",
+        "1008": "opcionado",
+        "1009": "opcionado",
+        "1010": "disponible",
+        "1011": "disponible",
+        "1012": "opcionado",
+        "1013": "vendido"
+      },
+      "11": {
+        "1101": "disponible",
+        "1102": "disponible",
+        "1103": "opcionado",
+        "1104": "opcionado",
+        "1105": "vendido",
+        "1106": "opcionado",
+        "1107": "opcionado",
+        "1108": "vendido",
+        "1109": "opcionado",
+        "1110": "opcionado",
+        "1111": "opcionado",
+        "1112": "disponible",
+        "1113": "disponible"
+      },
+      "12": {
+        "1201": "opcionado",
+        "1202": "opcionado",
+        "1203": "disponible",
+        "1204": "disponible",
+        "1205": "opcionado",
+        "1206": "opcionado",
+        "1207": "disponible",
+        "1208": "opcionado",
+        "1209": "opcionado",
+        "1210": "vendido",
+        "1211": "disponible",
+        "1212": "opcionado",
+        "1213": "vendido"
+      },
+      "13": {
+        "1301": "opcionado",
+        "1302": "disponible",
+        "1303": "opcionado",
+        "1304": "opcionado",
+        "1305": "disponible",
+        "1306": "disponible",
+        "1307": "opcionado",
+        "1308": "opcionado",
+        "1309": "disponible",
+        "1310": "opcionado",
+        "1311": "opcionado",
+        "1312": "opcionado",
+        "1313": "disponible"
+      },
+      "14": {
+        "1401": "opcionado",
+        "1402": "opcionado",
+        "1403": "opcionado",
+        "1404": "disponible",
+        "1405": "opcionado",
+        "1406": "opcionado",
+        "1407": "disponible",
+        "1408": "disponible",
+        "1409": "opcionado",
+        "1410": "vendido",
+        "1411": "disponible",
+        "1412": "opcionado",
+        "1413": "opcionado"
+      },
+      "15": {
+        "1501": "opcionado",
+        "1502": "vendido",
+        "1503": "opcionado",
+        "1504": "opcionado",
+        "1505": "opcionado",
+        "1506": "disponible",
+        "1507": "opcionado",
+        "1508": "opcionado",
+        "1509": "disponible",
+        "1510": "disponible",
+        "1511": "opcionado",
+        "1512": "vendido",
+        "1513": "disponible"
+      },
+      "16": {
+        "1601": "disponible",
+        "1602": "opcionado",
+        "1603": "opcionado",
+        "1604": "vendido",
+        "1605": "opcionado",
+        "1606": "opcionado",
+        "1607": "vendido",
+        "1608": "opcionado",
+        "1609": "opcionado",
+        "1610": "opcionado",
+        "1611": "disponible",
+        "1612": "disponible",
+        "1613": "opcionado"
+      },
+      "17": {
+        "1701": "opcionado",
+        "1702": "disponible",
+        "1703": "disponible",
+        "1704": "opcionado",
+        "1705": "opcionado",
+        "1706": "disponible",
+        "1707": "opcionado",
+        "1708": "opcionado",
+        "1709": "vendido",
+        "1710": "disponible",
+        "1711": "opcionado",
+        "1712": "vendido",
+        "1713": "opcionado"
+      },
+      "18": {
+        "1801": "disponible",
+        "1802": "opcionado",
+        "1803": "opcionado",
+        "1804": "disponible",
+        "1805": "disponible",
+        "1806": "opcionado",
+        "1807": "opcionado",
+        "1808": "disponible",
+        "1809": "opcionado",
+        "1810": "opcionado",
+        "1811": "opcionado",
+        "1812": "disponible",
+        "1813": "opcionado"
+      },
+      "19": {
+        "1901": "opcionado",
+        "1902": "opcionado",
+        "1903": "disponible",
+        "1904": "opcionado",
+        "1905": "opcionado",
+        "1906": "disponible",
+        "1907": "disponible",
+        "1908": "opcionado",
+        "1909": "vendido",
+        "1910": "disponible",
+        "1911": "opcionado",
+        "1912": "opcionado",
+        "1913": "opcionado"
+      },
+      "20": {
+        "2001": "vendido",
+        "2002": "opcionado",
+        "2003": "opcionado",
+        "2004": "opcionado",
+        "2005": "disponible",
+        "2006": "opcionado",
+        "2007": "opcionado",
+        "2008": "disponible",
+        "2009": "disponible",
+        "2010": "opcionado",
+        "2011": "vendido",
+        "2012": "disponible",
+        "2013": "opcionado"
+      },
+      "21": {
+        "2101": "opcionado",
+        "2102": "opcionado",
+        "2103": "vendido",
+        "2104": "opcionado",
+        "2105": "opcionado",
+        "2106": "vendido",
+        "2107": "opcionado",
+        "2108": "opcionado",
+        "2109": "opcionado",
+        "2110": "disponible",
+        "2111": "disponible",
+        "2112": "opcionado",
+        "2113": "opcionado"
+      },
+      "22": {
+        "2201": "disponible",
+        "2202": "disponible",
+        "2203": "opcionado",
+        "2204": "opcionado",
+        "2205": "disponible",
+        "2206": "opcionado",
+        "2207": "opcionado",
+        "2208": "vendido",
+        "2209": "disponible",
+        "2210": "opcionado",
+        "2211": "vendido",
+        "2212": "opcionado",
+        "2213": "disponible"
+      }
+    }
+  },
+  "zonasComunes": {
+    "corteIsometrico": "assets/img/terraza-corte.webp",
+    "niveles": [
+      {
+        "id": "rooftop",
+        "nombre": "Terraza Rooftop · Piso 23",
+        "descripcion": "Un mirador costero en lo más alto de la torre con piscinas, jacuzzis, solárium de asoleadoras, bar lounge y estaciones BBQ.",
+        "items": [
+          {
+            "titulo": "Piscina y Solárium Rooftop",
+            "categoria": "Terraza",
+            "imagen": "assets/img/zona-rooftop-piscina.webp"
+          },
+          {
+            "titulo": "Bar Lounge Panorámico",
+            "categoria": "Terraza",
+            "imagen": "assets/img/zona-lounge-terraza.webp"
+          },
+          {
+            "titulo": "Asoleadoras y Sky Bar",
+            "categoria": "Terraza",
+            "imagen": "assets/img/zona-rooftop-bar.webp"
+          },
+          {
+            "titulo": "Terraza BBQ y Piscina",
+            "categoria": "Terraza",
+            "imagen": "assets/img/zona-rooftop-bbq.webp"
+          }
+        ]
+      },
+      {
+        "id": "piso5",
+        "nombre": "Bienestar y Productividad · Piso 5",
+        "descripcion": "Espacios diseñados para teletrabajar frente a la brisa marina, entrenar a diario y renovar energías con sauna y baño turco.",
+        "items": [
+          {
+            "titulo": "Sala de Coworking Principal",
+            "categoria": "Piso 5",
+            "imagen": "assets/img/zona-coworking-1.webp"
+          },
+          {
+            "titulo": "Estaciones Colaborativas Coworking",
+            "categoria": "Piso 5",
+            "imagen": "assets/img/zona-coworking-2.webp"
+          },
+          {
+            "titulo": "Gimnasio · Zona de Fuerza",
+            "categoria": "Piso 5",
+            "imagen": "assets/img/zona-gimnasio-pesas.webp"
+          },
+          {
+            "titulo": "Gimnasio · Zona Cardio",
+            "categoria": "Piso 5",
+            "imagen": "assets/img/zona-gimnasio-cardio.webp"
+          }
+        ]
+      },
+      {
+        "id": "piso4",
+        "nombre": "Encuentro y Recreación · Piso 4",
+        "descripcion": "Terrazas sociales con BBQ, sala de cine privada, salones de juegos para adultos y niños, y zona de lavandería.",
+        "items": [
+          {
+            "titulo": "Terraza Social y BBQ · Piso 4",
+            "categoria": "Piso 4",
+            "imagen": "assets/img/zona-piso4-bbq.webp"
+          },
+          {
+            "titulo": "Sala de Cinema Privada",
+            "categoria": "Piso 4",
+            "imagen": "assets/img/zona-cinema.webp"
+          },
+          {
+            "titulo": "Salón de Juegos Adultos",
+            "categoria": "Piso 4",
+            "imagen": "assets/img/zona-juegos-mesas.webp"
+          },
+          {
+            "titulo": "Lounge de Juegos y TV",
+            "categoria": "Piso 4",
+            "imagen": "assets/img/zona-juegos-tv.webp"
+          },
+          {
+            "titulo": "Zona de Lavandería",
+            "categoria": "Piso 4",
+            "imagen": "assets/img/zona-lavanderia.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "ubicacion": {
+    "coordenadasTexto": "11°11'13.3\"N · 74°13'52.4\"W",
+    "lat": 11.187028,
+    "lng": -74.231222,
+    "direccion": "Carrera 2 con Calle 23 · Sector Playa Salguero, Santa Marta, Magdalena",
+    "videoAereo": "assets/video/entorno-playa-salguero.mp4",
+    "infografia": "assets/img/infografia-ubicacion.webp",
+    "fotosEntorno": [
+      {
+        "titulo": "Línea costera de Playa Salguero",
+        "imagen": "assets/img/entorno-playa-1.webp"
+      },
+      {
+        "titulo": "Entorno residencial y cercanía al mar",
+        "imagen": "assets/img/entorno-playa-2.webp"
+      },
+      {
+        "titulo": "Conexión hacia Centro Comercial Zazué",
+        "imagen": "assets/img/entorno-zazue-aereo.webp"
+      },
+      {
+        "titulo": "Vía rápida hacia el Aeropuerto Internacional",
+        "imagen": "assets/img/entorno-aeropuerto-aereo.webp"
+      }
+    ],
+    "cercanias": [
+      {
+        "lugar": "Playa Salguero (Acceso directo)",
+        "tiempo": "2 min",
+        "icono": "ola"
+      },
+      {
+        "lugar": "Pozos Colorados",
+        "tiempo": "5 min",
+        "icono": "sol"
+      },
+      {
+        "lugar": "Centro Comercial Zazué Plaza",
+        "tiempo": "7 min",
+        "icono": "compras"
+      },
+      {
+        "lugar": "Centro Comercial Arrecife",
+        "tiempo": "8 min",
+        "icono": "compras"
+      },
+      {
+        "lugar": "El Rodadero",
+        "tiempo": "10 min",
+        "icono": "playa"
+      },
+      {
+        "lugar": "Acuario Mundo Marino",
+        "tiempo": "12 min",
+        "icono": "mar"
+      },
+      {
+        "lugar": "Aeropuerto Internacional Simón Bolívar",
+        "tiempo": "15 min",
+        "icono": "avion"
+      }
+    ]
+  }
+}

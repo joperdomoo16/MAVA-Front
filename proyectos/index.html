@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAVA Proyectos Inmobiliarios · Vitrina de Proyectos</title>
+  <meta name="description" content="Portafolio oficial de MAVA Proyectos Inmobiliarios con el respaldo de Constructora Ospina y Asociados.">
+  <meta name="theme-color" content="#29471E">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../assets/favicon-v.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/Iconoapple.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/vitrina-inmersiva.css">
+</head>
+<body>
+  <main class="vitrina-escenario">
+    <img class="vitrina-fondo" id="vitrina-fondo" src="playa-salguero/assets/img/fachada-frontal.webp" alt="Fachada de MAVA Playa Salguero" width="2400" height="1800">
+    <div class="vitrina-capa">
+      <div class="vitrina-top">
+        <div class="vitrina-marca">
+          <svg viewBox="0 0 186 44" aria-hidden="true">
+            <path d="M4 35 L18 6 L31 27 L44 6 L58 35" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="miter"/>
+            <path d="M64 35 L78 6 L92 35" fill="none" stroke="#B79071" stroke-width="3.2" stroke-linejoin="miter"/>
+            <path d="M56 32 Q78 21 102 33 T138 30" fill="none" stroke="#B79071" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M100 6 L115 35 L130 6" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="miter"/>
+            <path d="M136 35 L150 6 L164 35" fill="none" stroke="#B79071" stroke-width="3.2" stroke-linejoin="miter"/>
+          </svg>
+          <span id="vitrina-sub">Playa Salguero · Santa Marta</span>
+        </div>
+        <div class="vitrina-lanzamientos" aria-label="Próximos lanzamientos">
+          <button type="button" class="vitrina-flecha" id="btn-lanz-prev" aria-label="Lanzamiento anterior">‹</button>
+          <div class="vitrina-lanz-info">
+            <small>Próximos lanzamientos</small>
+            <strong id="vitrina-lanz-nombre">MAVA Bogotá</strong>
+          </div>
+          <button type="button" class="vitrina-flecha" id="btn-lanz-next" aria-label="Siguiente lanzamiento">›</button>
+        </div>
+      </div>
+      <div class="vitrina-centro">
+        <span class="vitrina-estado-pill" id="vitrina-estado">En venta · 2 Torres · 23 Pisos</span>
+        <h1 class="vitrina-titulo" id="vitrina-titulo">MAVA Playa Salguero</h1>
+        <a class="vitrina-cta" id="btn-explorar-pisos" href="playa-salguero/index.html">Explorar Pisos y Disponibilidad</a>
+      </div>
+      <div class="vitrina-pie">
+        <button type="button" class="vitrina-nav-btn prev" id="btn-proy-prev">
+          <span class="vitrina-flecha" aria-hidden="true">‹</span>
+          <span><small>Proyecto anterior</small><strong id="vitrina-prev-nombre">Altos de la Frontera</strong></span>
+        </button>
+        <button type="button" class="vitrina-nav-btn next" id="btn-proy-next">
+          <span><small>Siguiente proyecto</small><strong id="vitrina-next-nombre">MAVA 92 · Bogotá</strong></span>
+          <span class="vitrina-flecha" aria-hidden="true">›</span>
+        </button>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="logic/vitrina-inmersiva.js"></script>
+</body>
+</html>

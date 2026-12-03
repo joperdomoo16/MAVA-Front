@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAVA Playa Salguero · Santa Marta | Con el respaldo de Constructora Ospina y Asociados</title>
+  <meta name="description" content="MAVA Playa Salguero en Santa Marta: 2 torres de 23 pisos a 2 minutos de la playa, apartamentos de 32 a 93 m² con jacuzzi en terraza y cerca de 3.000 m² de amenidades.">
+  <meta name="theme-color" content="#29471E">
+  <link rel="icon" href="../../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../../assets/favicon-v.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/Iconoapple.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/Variables.css">
+  <link rel="stylesheet" href="styles/Base.css">
+  <link rel="stylesheet" href="styles/unidades.css">
+  <link rel="stylesheet" href="styles/Secciones.css">
+  <link rel="stylesheet" href="styles/fachada-hero.css">
+</head>
+<body>
+  <header class="cabecera" id="cabecera">
+    <div class="cabecera-interior">
+      <div class="marca-bloque">
+        <a href="#inicio" class="logo-ps" aria-label="MAVA Playa Salguero, ir al inicio">
+          <svg viewBox="0 0 186 44" aria-hidden="true">
+            <path d="M4 35 L18 6 L31 27 L44 6 L58 35" fill="none" stroke="#29471E" stroke-width="3.2" stroke-linejoin="miter"/>
+            <path d="M64 35 L78 6 L92 35" fill="none" stroke="#B79071" stroke-width="3.2" stroke-linejoin="miter"/>
+            <path d="M56 32 Q78 21 102 33 T138 30" fill="none" stroke="#B79071" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M100 6 L115 35 L130 6" fill="none" stroke="#29471E" stroke-width="3.2" stroke-linejoin="miter"/>
+            <path d="M136 35 L150 6 L164 35" fill="none" stroke="#B79071" stroke-width="3.2" stroke-linejoin="miter"/>
+          </svg>
+          <span class="logo-ps-sub">Playa Salguero · Santa Marta</span>
+        </a>
+        <span class="divisor-marca" aria-hidden="true"></span>
+        <a href="../../index.html" class="respaldo-firma" title="Volver a la vitrina general MAVA">
+          <span>Con el respaldo de</span>
+          <strong>Constructora Ospina y Asociados</strong>
+        </a>
+      </div>
+      <nav class="nav-principal" aria-label="Navegación del proyecto">
+        <a href="#inicio" class="activo">Disponibilidad</a>
+        <a href="#unidades">Unidades</a>
+        <a href="#zonas-comunes">Zonas comunes</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#proyecto">Proyecto</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="cabecera-acciones">
+        <a href="#inicio" class="btn-primario">Explorar pisos</a>
+        <button type="button" class="btn-menu-movil" id="btn-menu-movil" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M1 2h20M1 8h20M7 14h14"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav class="menu-movil" id="menu-movil" hidden aria-label="Menú móvil">
+    <a href="#inicio">Inicio</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#proyecto">Proyecto</a>
+    <a href="#zonas-comunes">Zonas comunes</a>
+    <a href="#inicio">Disponibilidad interactiva</a>
+    <a href="#unidades">Unidades y planos</a>
+    <a href="#contacto">Contacto</a>
+    <a href="../../index.html">← Vitrina general MAVA</a>
+  </nav>
+  <main>
+    <section class="hero-fachada" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero-fachada-grid">
+        <aside class="fachada-panel" aria-live="polite">
+          <div class="fp-portafolio-bar">
+            <a class="fp-btn-portafolio" href="../../index.html">← Volver al Portafolio</a>
+            <button type="button" class="fp-cerrar" id="btn-cerrar-panel" aria-label="Cerrar panel">✕</button>
+          </div>
+          <div id="hero-fachada-panel"></div>
+        </aside>
+        <div class="fachada-escenario">
+          <div class="fachada-marco" id="hero-vista-fachada">
+            <img class="fachada-img" src="assets/img/fachada-frontal.webp" alt="Fachada frontal de 23 pisos de MAVA Playa Salguero" width="2400" height="1800">
+            <svg class="fachada-svg" id="hero-fachada-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-label="Selector interactivo de pisos sobre fachada"></svg>
+            <div class="fachada-etiqueta" id="hero-fachada-etiqueta">Pasa el cursor o toca un piso</div>
+            <a class="fachada-volver-flotante" href="../../index.html">← Volver al Portafolio</a>
+            <span class="fachada-torre-tag t2" aria-hidden="true">Torre 2</span>
+            <span class="fachada-torre-tag t1" aria-hidden="true">Torre 1</span>
+          </div>
+          <div class="planta-escenario" id="hero-vista-planta" hidden>
+            <div class="planta-barra-top">
+              <span id="hero-planta-titulo">Piso 12 · Planta arquitectónica</span>
+              <button type="button" class="fp-btn-portafolio" id="btn-volver-fachada">← Volver a fachada</button>
+            </div>
+            <div class="planta-marco-svg">
+              <img src="assets/img/planta-tipo.webp" alt="Planta arquitectónica ambientada de apartamentos" width="2400" height="1617">
+              <svg class="fachada-svg" id="hero-planta-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-label="Unidades del piso"></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="unidades-seccion" id="unidades" aria-labelledby="titulo-unidades">
+      <div class="unidades-contenedor">
+        <div class="unidad-seleccionada-banner" id="banner-unidad-elegida" hidden>
+          <div>Consultando <strong id="texto-unidad-elegida">Apartamento 1201</strong> · Solicita disponibilidad y cotización directa de esta unidad.</div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="#contacto" class="btn-dorado" style="padding:8px 16px; font-size:11px;">Solicitar cotización</a>
+            <button type="button" class="btn-cristal" id="btn-limpiar-unidad" style="padding:8px 14px; font-size:11px;">Ver tipología general</button>
+          </div>
+        </div>
+        <div class="unidades-grid">
+          <div>
+            <p class="uni-eyebrow">Apartamentos · MAVA Playa Salguero</p>
+            <h2 class="uni-titulo" id="titulo-unidades">TIPO A · 32 MT²</h2>
+            <p class="uni-subtitulo" id="uni-subtitulo">APARTAESTUDIO CON TERRAZA Y JACUZZI</p>
+            <ul class="uni-lista-espacios" id="uni-lista-espacios"></ul>
+            <div class="uni-cuadro-areas">
+              <div class="uni-area-fila"><span>Área construida:</span><strong id="uni-area-construida">32,5 M²</strong></div>
+              <div class="uni-area-fila"><span>Área privada:</span><strong id="uni-area-privada">26,8 M²</strong></div>
+              <div class="uni-area-fila"><span>Terraza:</span><strong id="uni-area-terraza">5,7 M²</strong></div>
+            </div>
+            <div class="uni-acciones">
+              <a href="#contacto" class="btn-primario" id="btn-cotizar-tipo">Cotizar Tipo A</a>
+              <button type="button" class="btn-secundario" id="btn-ver-en-planta">Ubicar en planta del piso</button>
+            </div>
+          </div>
+          <div class="uni-visor">
+            <div class="uni-visor-tabs">
+              <button type="button" class="btn-vista-uni activo" id="btn-vista-plano">Plano arquitectónico</button>
+              <button type="button" class="btn-vista-uni" id="btn-vista-renders">Renders interiores</button>
+            </div>
+            <div class="uni-marco-imagen" title="Clic para ampliar imagen">
+              <img id="uni-imagen-principal" src="assets/img/plano-tipo-a.webp" alt="Plano arquitectónico de la tipología" width="1100" height="950">
+            </div>
+            <div class="uni-miniaturas-render" id="uni-miniaturas" hidden></div>
+          </div>
+        </div>
+        <div class="uni-barra-tipos" id="uni-barra-tipos" role="tablist" aria-label="Seleccionar tipología"></div>
+      </div>
+    </section>
+    <section class="zonas-seccion" id="zonas-comunes" aria-labelledby="titulo-zonas">
+      <div class="zonas-contenedor">
+        <span class="seccion-eyebrow">~3.000 m² de Bienestar y Recreación</span>
+        <h2 class="seccion-titulo" id="titulo-zonas">Tres niveles de zonas comunes</h2>
+        <p class="seccion-descripcion">Espacios diseñados en el Piso 4, el Piso 5 y la Terraza Rooftop para disfrutar Santa Marta, trabajar frente a la brisa marina y compartir en familia.</p>
+        <div class="zonas-isometrico-bloque">
+          <div>
+            <span class="seccion-eyebrow">Vista Isométrica · Piso 23</span>
+            <h3 style="font-family:var(--fuente-titular); font-size:32px; color:var(--ps-esmeralda); margin:0 0 12px; font-weight:600;">Terraza Rooftop Completa</h3>
+            <p style="color:var(--ps-texto-suave); font-size:15px; margin:0 0 16px;">
+              La cubierta integra espejos de agua, piscinas panorámicas, jacuzzis elevados, sky bar lounge, terrazas BBQ y solárium sobre el sector de Playa Salguero.
+            </p>
+            <button type="button" class="btn-secundario" id="btn-ampliar-corte">Ampliar corte 3D</button>
+          </div>
+          <div class="zonas-isometrico-img">
+            <img src="assets/img/terraza-corte.webp" alt="Corte 3D isométrico de la terraza completa de MAVA Playa Salguero" width="2000" height="1125" loading="lazy">
+          </div>
+        </div>
+        <div class="zonas-tabs-niveles" id="zonas-tabs-niveles"></div>
+        <p class="zonas-descripcion-nivel" id="zonas-descripcion-nivel"></p>
+        <div class="zonas-galeria-grid" id="zonas-galeria-grid"></div>
+      </div>
+    </section>
+    <section class="ubicacion-seccion" id="ubicacion" aria-labelledby="titulo-ubicacion">
+      <div class="ubicacion-contenedor">
+        <span class="seccion-eyebrow">Santa Marta · Magdalena</span>
+        <h2 class="seccion-titulo" id="titulo-ubicacion">Ubicación estratégica en Playa Salguero</h2>
+        <p class="seccion-descripcion">Conectado en pocos minutos con la playa, centros comerciales, El Rodadero y el Aeropuerto Internacional Simón Bolívar.</p>
+        <div class="ubicacion-grid">
+          <div class="ubicacion-medios">
+            <div class="ubicacion-visor-principal" id="ubicacion-visor">
+              <video src="assets/video/entorno-playa-salguero.mp4" autoplay muted loop playsinline poster="assets/img/entorno-playa-1.webp"></video>
+            </div>
+            <div class="ubicacion-selector-medios" id="ubicacion-selector-medios">
+              <button type="button" class="btn-medio-ubi activo" data-tipo="video" data-src="assets/video/entorno-playa-salguero.mp4">Vuelo Dron Sector</button>
+              <button type="button" class="btn-medio-ubi" data-tipo="img" data-src="assets/img/infografia-ubicacion.webp">Mapa de Cercanías</button>
+              <button type="button" class="btn-medio-ubi" data-tipo="img" data-src="assets/img/entorno-playa-1.webp">Costa Playa Salguero</button>
+              <button type="button" class="btn-medio-ubi" data-tipo="img" data-src="assets/img/entorno-zazue-aereo.webp">Cercanía Zazué</button>
+              <button type="button" class="btn-medio-ubi" data-tipo="img" data-src="assets/img/entorno-aeropuerto-aereo.webp">Conexión Aeropuerto</button>
+            </div>
+            <div class="ubicacion-coordenadas-bar">
+              <span><strong>Coordenadas:</strong> 11°11'13.3"N · 74°13'52.4"W (Cra. 2 con Cl. 23)</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=11.187028,-74.231222" target="_blank" rel="noopener noreferrer" class="btn-secundario" style="padding:7px 14px; font-size:11px;">Abrir en Google Maps ↗</a>
+            </div>
+          </div>
+          <aside class="cercanias-panel">
+            <h3>Todo cerca a tu estilo de vida</h3>
+            <div class="cercanias-lista" id="cercanias-lista"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="proyecto-seccion" id="proyecto" aria-labelledby="titulo-proyecto">
+      <div class="proyecto-contenedor">
+        <span class="seccion-eyebrow">Visión Patrimonial</span>
+        <h2 class="seccion-titulo" id="titulo-proyecto">Una propuesta pensada para vivir, descansar y construir futuro</h2>
+        <p class="seccion-descripcion">MAVA Playa Salguero une arquitectura costera contemporánea con la trayectoria técnica e ingeniería de Constructora Ospina y Asociados.</p>
+        <div class="pilares-grid">
+          <article class="pilar-card">
+            <span class="pilar-num">01</span>
+            <h3>Vivienda frente al entorno marino</h3>
+            <p>Tipologías funcionales desde 32 m² hasta 93 m² con balcones amplios, jacuzzi privado e iluminación natural, rodeadas de servicios para la vida diaria.</p>
+          </article>
+          <article class="pilar-card">
+            <span class="pilar-num">02</span>
+            <h3>Segunda vivienda y bienestar</h3>
+            <p>A solo 2 minutos de Playa Salguero y 15 minutos del aeropuerto, con piscina, baño turco, sauna, coworking, cinema y salones de juegos.</p>
+          </article>
+          <article class="pilar-card">
+            <span class="pilar-num">03</span>
+            <h3>Solidez patrimonial en Colombia</h3>
+            <p>Ubicación consolidada en Santa Marta, escala arquitectónica de 2 torres de 23 pisos y el respaldo directo de Constructora Ospina y Asociados para fortalecer tu patrimonio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="contacto-seccion" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contacto-contenedor">
+        <div>
+          <span class="seccion-eyebrow">Atención Comercial Directa</span>
+          <h2 class="seccion-titulo" id="titulo-contacto">Recibe asesoría sobre tu apartamento ideal</h2>
+          <p class="seccion-descripcion" style="margin-bottom:24px;">
+            Déjanos tus datos o escríbenos al WhatsApp corporativo. Un asesor comercial disponible de MAVA Playa Salguero te compartirá disponibilidad vigente, formas de pago y agendamiento de cita.
+          </p>
+          <div style="background:var(--ps-arena); padding:20px 22px; border-radius:16px; border-left:3px solid var(--ps-dorado);">
+            <strong style="display:block; color:var(--ps-esmeralda); margin-bottom:6px;">Atención centralizada MAVA · Constructora Ospina y Asociados</strong>
+            <span style="font-size:14px; color:var(--ps-texto-suave);">Sector Playa Salguero · Santa Marta, Magdalena · Colombia</span>
+          </div>
+        </div>
+        <div class="contacto-form-card">
+          <form id="form-contacto" novalidate>
+            <div class="campo-grupo">
+              <label for="campo-nombre">Nombre completo *</label>
+              <input type="text" id="campo-nombre" name="nombre" required placeholder="Ej. Carolina Gómez">
+            </div>
+            <div class="form-fila-doble">
+              <div class="campo-grupo">
+                <label for="campo-telefono">Celular / WhatsApp *</label>
+                <input type="tel" id="campo-telefono" name="telefono" required placeholder="Ej. 310 000 0000">
+              </div>
+              <div class="campo-grupo">
+                <label for="campo-correo">Correo electrónico *</label>
+                <input type="email" id="campo-correo" name="correo" required placeholder="nombre@correo.com">
+              </div>
+            </div>
+            <div class="campo-grupo">
+              <label for="campo-interes">Unidad o tipología de interés</label>
+              <input type="text" id="campo-interes" name="interes" value="MAVA Playa Salguero · Información general">
+            </div>
+            <label class="check-ley">
+              <input type="checkbox" id="campo-ley" required>
+              <span>Autorizo de manera libre y expresa el tratamiento de mis datos personales conforme a la <strong>Ley 1581 de 2012</strong> para recibir información comercial de MAVA y Constructora Ospina y Asociados.</span>
+            </label>
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <button type="submit" class="btn-primario" style="flex:1; padding:14px 22px;">Solicitar asesoría comercial</button>
+              <a href="#" id="btn-form-whatsapp" target="_blank" rel="noopener noreferrer" class="btn-secundario" style="padding:14px 20px;">Continuar por WhatsApp</a>
+            </div>
+            <div class="mensaje-exito-form" id="mensaje-exito-form" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie-pagina">
+    <div class="pie-contenedor">
+      <div>
+        <h4>MAVA Playa Salguero</h4>
+        <p style="margin:0 0 12px; font-size:14px;">Un proyecto de <strong>MAVA Proyectos Inmobiliarios</strong> con el respaldo, ingeniería y trayectoria de <strong>Constructora Ospina y Asociados</strong>.</p>
+        <p style="margin:0; font-size:13px; color:var(--ps-dorado-claro);">Construye patrimonio en Colombia. Construye futuro.</p>
+      </div>
+      <div>
+        <h4>Explorar</h4>
+        <ul class="pie-enlaces">
+          <li><a href="#inicio">Disponibilidad por pisos</a></li>
+          <li><a href="#unidades">Tipologías y áreas</a></li>
+          <li><a href="#zonas-comunes">3 niveles de amenidades</a></li>
+          <li><a href="#ubicacion">Ubicación y cercanías</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plataforma MAVA</h4>
+        <ul class="pie-enlaces">
+          <li><a href="../../index.html">Vitrina Comercial MAVA</a></li>
+          <li><a href="#contacto">Agendar cita comercial</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <div class="franja-legal-fija" id="nota-legal-pie">
+    Imágenes y planos ambientados de referencia. Las áreas construidas, áreas privadas, terrazas y disponibilidad están sujetas a validación con la ficha técnica vigente.
+  </div>
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Vista ampliada">
+    <button type="button" class="lightbox-cerrar" id="lightbox-cerrar" aria-label="Cerrar vista ampliada">×</button>
+    <img id="lightbox-img" src="" alt="">
+    <div class="lightbox-pie" id="lightbox-pie"></div>
+  </div>
+  <a href="#" class="wa-flotante" id="wa-flotante" target="_blank" rel="noopener noreferrer" aria-label="Hablar con un asesor por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01Zm-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"/>
+    </svg>
+  </a>
+  <script type="module" src="logic/App.js"></script>
+</body>
+</html>

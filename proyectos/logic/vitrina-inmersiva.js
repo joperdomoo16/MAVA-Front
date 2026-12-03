@@ -1,0 +1,101 @@
+const portafolio = [
+  {
+    id: 'playa-salguero',
+    nombre: 'MAVA Playa Salguero',
+    sub: 'Playa Salguero · Santa Marta',
+    estado: 'En venta · 2 Torres · 23 Pisos',
+    imagen: 'playa-salguero/assets/img/fachada-frontal.webp',
+    href: 'playa-salguero/index.html',
+    cta: 'Explorar Pisos y Disponibilidad'
+  },
+  {
+    id: 'mava-bogota',
+    nombre: 'MAVA 92 · Bogotá',
+    sub: 'Chicó · Bogotá D.C.',
+    estado: 'Próximamente',
+    imagen: 'playa-salguero/assets/img/fachada-esquina.webp',
+    href: 'playa-salguero/index.html#contacto',
+    cta: 'Solicitar Información'
+  },
+  {
+    id: 'mava-medellin',
+    nombre: 'Altos de la Frontera',
+    sub: 'El Poblado · Medellín',
+    estado: 'Próximamente',
+    imagen: 'playa-salguero/assets/img/zona-rooftop-piscina.webp',
+    href: 'playa-salguero/index.html#contacto',
+    cta: 'Solicitar Información'
+  }
+];
+
+const lanzamientos = ['MAVA Bogotá', 'MAVA Medellín', 'MAVA Cartagena', 'Lanzamiento Cota'];
+
+export function initVitrinaInmersiva() {
+  const imgEl = document.getElementById('vitrina-fondo');
+  const tituloEl = document.getElementById('vitrina-titulo');
+  const subEl = document.getElementById('vitrina-sub');
+  const estadoEl = document.getElementById('vitrina-estado');
+  const ctaEl = document.getElementById('btn-explorar-pisos');
+  const prevNombreEl = document.getElementById('vitrina-prev-nombre');
+  const nextNombreEl = document.getElementById('vitrina-next-nombre');
+  const lanzNombreEl = document.getElementById('vitrina-lanz-nombre');
+  const btnProyPrev = document.getElementById('btn-proy-prev');
+  const btnProyNext = document.getElementById('btn-proy-next');
+  const btnLanzPrev = document.getElementById('btn-lanz-prev');
+  const btnLanzNext = document.getElementById('btn-lanz-next');
+
+  if (!imgEl || !tituloEl || !ctaEl) return;
+
+  let indiceProyecto = 0;
+  let indiceLanzamiento = 0;
+
+  const modulo = (i, total) => (i + total) % total;
+
+  function renderSlide() {
+    const slide = portafolio[indiceProyecto];
+    const prevSlide = portafolio[modulo(indiceProyecto - 1, portafolio.length)];
+    const nextSlide = portafolio[modulo(indiceProyecto + 1, portafolio.length)];
+
+    imgEl.src = slide.imagen;
+    imgEl.alt = `Fachada de ${slide.nombre}`;
+    tituloEl.textContent = slide.nombre;
+    subEl.textContent = slide.sub;
+    estadoEl.textContent = slide.estado;
+    prevNombreEl.textContent = prevSlide.nombre;
+    nextNombreEl.textContent = nextSlide.nombre;
+    ctaEl.href = slide.href;
+    ctaEl.textContent = slide.cta;
+  }
+
+  function renderLanzamiento() {
+    lanzNombreEl.textContent = lanzamientos[indiceLanzamiento];
+  }
+
+  const moverProyecto = (delta) => {
+    indiceProyecto = modulo(indiceProyecto + delta, portafolio.length);
+    renderSlide();
+  };
+
+  btnProyPrev.addEventListener('click', () => moverProyecto(-1));
+  btnProyNext.addEventListener('click', () => moverProyecto(1));
+
+  btnLanzPrev.addEventListener('click', () => {
+    indiceLanzamiento = modulo(indiceLanzamiento - 1, lanzamientos.length);
+    renderLanzamiento();
+  });
+
+  btnLanzNext.addEventListener('click', () => {
+    indiceLanzamiento = modulo(indiceLanzamiento + 1, lanzamientos.length);
+    renderLanzamiento();
+  });
+
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'ArrowLeft') moverProyecto(-1);
+    if (ev.key === 'ArrowRight') moverProyecto(1);
+  });
+
+  renderSlide();
+  renderLanzamiento();
+}
+
+initVitrinaInmersiva();

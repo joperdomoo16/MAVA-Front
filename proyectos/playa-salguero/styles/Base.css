@@ -1,0 +1,286 @@
+﻿/* Encabezado fijo estilo Ika Beach con identidad MAVA + Respaldo Constructora Ospina */
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  height: var(--altura-header);
+  background: rgba(250, 247, 242, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(18, 53, 40, 0.1);
+  transition: box-shadow 0.3s var(--curva), background 0.3s var(--curva);
+}
+
+.cabecera.con-sombra {
+  box-shadow: 0 8px 26px rgba(11, 35, 26, 0.08);
+}
+
+.cabecera-interior {
+  width: var(--contenedor);
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.marca-bloque {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo-ps {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.logo-ps svg {
+  height: 30px;
+  width: auto;
+}
+
+.logo-ps-sub {
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ps-dorado);
+  font-weight: 700;
+  margin-top: 3px;
+}
+
+.divisor-marca {
+  width: 1px;
+  height: 30px;
+  background: rgba(18, 53, 40, 0.18);
+}
+
+.respaldo-firma {
+  display: flex;
+  flex-direction: column;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ps-texto-suave);
+  line-height: 1.35;
+}
+
+.respaldo-firma strong {
+  color: var(--ps-esmeralda);
+  font-weight: 700;
+  font-size: 10px;
+}
+
+.nav-principal {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-principal a {
+  position: relative;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--ps-texto-suave);
+  padding: 6px 0;
+  transition: color 0.25s var(--curva);
+}
+
+.nav-principal a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--ps-dorado);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.28s var(--curva);
+}
+
+.nav-principal a:hover,
+.nav-principal a.activo {
+  color: var(--ps-esmeralda);
+  font-weight: 600;
+}
+
+.nav-principal a:hover::after,
+.nav-principal a.activo::after {
+  transform: scaleX(1);
+}
+
+.cabecera-acciones {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-primario,
+.btn-secundario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.25s var(--curva), background 0.25s var(--curva), box-shadow 0.25s var(--curva), color 0.25s var(--curva);
+}
+
+.btn-primario {
+  background: var(--ps-esmeralda);
+  color: var(--ps-arena-clara);
+}
+
+.btn-primario:hover {
+  background: var(--ps-esmeralda-medio);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(18, 53, 40, 0.22);
+}
+
+.btn-secundario {
+  background: transparent;
+  color: var(--ps-esmeralda);
+  border-color: rgba(18, 53, 40, 0.28);
+}
+
+.btn-secundario:hover {
+  background: rgba(18, 53, 40, 0.06);
+  border-color: var(--ps-esmeralda);
+}
+
+.btn-menu-movil {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid rgba(18, 53, 40, 0.18);
+  background: transparent;
+  color: var(--ps-esmeralda);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Menú móvil desplegable */
+.menu-movil {
+  position: fixed;
+  inset: var(--altura-header) 0 0 0;
+  z-index: 59;
+  background: var(--ps-arena-clara);
+  padding: 28px 6vw;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-top: 1px solid rgba(18, 53, 40, 0.1);
+}
+
+.menu-movil a {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ps-esmeralda);
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(18, 53, 40, 0.08);
+}
+
+/* Botón flotante de WhatsApp */
+.wa-flotante {
+  position: fixed;
+  right: 22px;
+  bottom: 44px;
+  z-index: 70;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #1FA855;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 28px rgba(31, 168, 85, 0.38);
+  transition: transform 0.28s var(--curva), box-shadow 0.28s var(--curva);
+}
+
+.wa-flotante:hover {
+  transform: scale(1.07) translateY(-2px);
+  box-shadow: 0 16px 34px rgba(31, 168, 85, 0.48);
+}
+
+/* Franja legal inferior fija estilo Ika Beach */
+.franja-legal-fija {
+  background: var(--ps-esmeralda-oscuro);
+  color: rgba(250, 247, 242, 0.78);
+  font-size: 11px;
+  padding: 8px 4vw;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+/* Encabezados de sección reutilizables */
+.seccion-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ps-dorado);
+  margin-bottom: 12px;
+}
+
+.seccion-eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1.5px;
+  background: var(--ps-dorado);
+}
+
+.seccion-titulo {
+  font-family: var(--fuente-titular);
+  font-size: clamp(28px, 3.3vw, 46px);
+  font-weight: 600;
+  line-height: 1.08;
+  color: var(--ps-esmeralda);
+  margin: 0 0 16px;
+}
+
+.seccion-descripcion {
+  font-size: 16px;
+  color: var(--ps-texto-suave);
+  max-width: 640px;
+  margin: 0;
+}
+
+@media (max-width: 1080px) {
+  .nav-principal,
+  .divisor-marca,
+  .respaldo-firma {
+    display: none;
+  }
+  .btn-menu-movil {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .cabecera-acciones .btn-primario {
+    padding: 9px 14px;
+    font-size: 11px;
+  }
+  .wa-flotante {
+    right: 16px;
+    bottom: 20px;
+    width: 50px;
+    height: 50px;
+  }
+}
