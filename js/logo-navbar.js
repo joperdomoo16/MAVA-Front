@@ -1,16 +1,16 @@
 const LOGOS_POR_PROYECTO = {
   'playa-salguero': {
-    archivo: 'mava-playa-salguero.svg',
+    archivo: 'mava-playa-salguero.svg', // sigue igual
     nombre: 'MAVA Playa Salguero',
     subtitulo: 'Playa Salguero · Santa Marta'
   },
   'mava-92': {
-    archivo: 'mava-92.svg',
+    archivo: 'mava-92.png', // CAMBIO AQUÍ por png
     nombre: 'MAVA 92',
     subtitulo: 'Chicó · Bogotá D.C.'
   },
   'altos-de-la-frontera': {
-    archivo: 'mava-altos-de-la-frontera.svg',
+    archivo: 'mava-altos-de-la-frontera.png', // CAMBIO AQUÍ por png
     nombre: 'MAVA Altos de la Frontera',
     subtitulo: 'El Poblado · Medellín'
   },
@@ -50,7 +50,7 @@ const LOGOS_POR_PROYECTO = {
     subtitulo: 'Proyecto inmobiliario'
   },
   'mava-general': {
-    archivo: 'mava-proyectos-inmobiliarios.svg',
+    archivo: 'mava-proyectos-inmobiliarios.png', // CAMBIO AQUÍ (antes .svg)
     nombre: 'MAVA Proyectos Inmobiliarios',
     subtitulo: 'Proyectos en Colombia'
   },
