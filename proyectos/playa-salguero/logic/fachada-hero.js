@@ -1,5 +1,6 @@
-import { createFachadaPanel } from './fachada-panel.js';
-import { renderPlantaSvg } from './fachada-planta.js';
+import { createFachadaPanel } from './fachada-panel.js?v=20261203j';
+import { renderPlantaSvg } from './fachada-planta.js?v=20261203j';
+import { numeroSuite, obtenerConfigTorre, obtenerPlantilla, tieneTipologias } from './unidades-torre.js?v=20261203j';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const TEXTO_BASE = 'Pasa el cursor o toca un piso';
@@ -11,7 +12,12 @@ export function initFachadaHero(data, callbacks) {
   const badgeEl = document.getElementById('hero-fachada-etiqueta');
   const vistaFachadaEl = document.getElementById('hero-vista-fachada');
   const vistaPlantaEl = document.getElementById('hero-vista-planta');
+  const vistaUnidadEl = document.getElementById('hero-vista-unidad');
+  const unidadTituloEl = document.getElementById('hero-unidad-titulo');
+  const btnVolverPlanta = document.getElementById('btn-volver-planta');
   const plantaSvgEl = document.getElementById('hero-planta-svg');
+  const plantaImgEl = document.getElementById('hero-planta-img');
+  const plantaPendienteEl = document.getElementById('hero-planta-pendiente');
   const plantaTituloEl = document.getElementById('hero-planta-titulo');
   const btnVolverFachada = document.getElementById('btn-volver-fachada');
   const btnCerrarPanel = document.getElementById('btn-cerrar-panel');
@@ -19,7 +25,7 @@ export function initFachadaHero(data, callbacks) {
   if (!heroEl || !svgEl || !panelEl || !badgeEl) return null;
 
   const nivelesPorId = new Map(data.pisosFachada.map((n) => [n.id, n]));
-  const seleccion = { id: null, torre: null, piso: null, sufijo: null, enPlanta: false, tipoResaltado: null };
+  const seleccion = { id: null, torre: null, piso: null, sufijo: null, enPlanta: false, enUnidad: false, tipoResaltado: null };
 
   const buscarNivel = (torre, piso) => data.pisosFachada.find((n) => n.torre === torre && n.piso === piso);
   const estadosDePiso = (torre, piso) => (data.disponibilidadPorPiso[String(torre)] || {})[String(piso)] || {};
@@ -27,7 +33,9 @@ export function initFachadaHero(data, callbacks) {
   function textoDeNivel(nivel) {
     if (nivel.tipo !== 'residencial') return nivel.etiqueta;
     const mapa = estadosDePiso(nivel.torre, nivel.piso);
-    const libres = data.plantillaUnidades.filter((u) => (mapa[`${nivel.piso}${u.sufijo}`] || 'disponible') === 'disponible').length;
+    const libres = obtenerPlantilla(data, nivel.torre).filter(
+      (u) => (mapa[numeroSuite(nivel.piso, u.sufijo)] || 'disponible') === 'disponible'
+    ).length;
     return `Torre ${nivel.torre} · Piso ${nivel.piso} · ${libres} disponibles`;
   }
 
@@ -43,10 +51,26 @@ export function initFachadaHero(data, callbacks) {
 
   function dibujarPlanta() {
     if (!plantaSvgEl || seleccion.piso === null || !seleccion.torre) return;
-    plantaTituloEl.textContent = `Torre ${seleccion.torre} · Piso ${seleccion.piso} · Planta arquitectónica`;
+    const config = obtenerConfigTorre(data, seleccion.torre);
+    const tienePlanta = Boolean(config?.planta);
+
+    plantaTituloEl.textContent = `Torre ${seleccion.torre} · Piso ${seleccion.piso} · ${tienePlanta ? 'Planta arquitectónica' : 'Planta en actualización'}`;
+
+    if (plantaImgEl) {
+      plantaImgEl.hidden = !tienePlanta;
+      if (tienePlanta) plantaImgEl.src = config.planta;
+    }
+    if (plantaPendienteEl) plantaPendienteEl.hidden = tienePlanta;
+
+    if (!tienePlanta) {
+      plantaSvgEl.innerHTML = '';
+      return;
+    }
+
     renderPlantaSvg({
       svgEl: plantaSvgEl,
       data,
+      torre: seleccion.torre,
       piso: seleccion.piso,
       estados: estadosDePiso(seleccion.torre, seleccion.piso),
       sufijoActivo: seleccion.sufijo,
@@ -67,6 +91,11 @@ export function initFachadaHero(data, callbacks) {
 
   function seleccionarUnidad(sufijo) {
     seleccion.sufijo = sufijo;
+    if (seleccion.enUnidad) {
+      seleccion.enUnidad = false;
+      if (vistaUnidadEl) vistaUnidadEl.hidden = true;
+      if (vistaPlantaEl) vistaPlantaEl.hidden = false;
+    }
     actualizarPanel();
     if (seleccion.enPlanta) dibujarPlanta();
   }
@@ -78,20 +107,24 @@ export function initFachadaHero(data, callbacks) {
     seleccion.torre = torre;
     seleccion.piso = piso;
     seleccion.enPlanta = true;
+    seleccion.enUnidad = false;
     seleccion.tipoResaltado = tipoResaltado;
     marcarPoligonoActivo(nivel.id);
     actualizarBadge(nivel);
     heroEl.classList.add('panel-abierto');
     vistaFachadaEl.hidden = true;
     vistaPlantaEl.hidden = false;
+    if (vistaUnidadEl) vistaUnidadEl.hidden = true;
     dibujarPlanta();
     actualizarPanel();
   }
 
   function volverFachada() {
     seleccion.enPlanta = false;
+    seleccion.enUnidad = false;
     seleccion.tipoResaltado = null;
     vistaPlantaEl.hidden = true;
+    if (vistaUnidadEl) vistaUnidadEl.hidden = true;
     vistaFachadaEl.hidden = false;
     actualizarPanel();
   }
@@ -104,8 +137,10 @@ export function initFachadaHero(data, callbacks) {
     seleccion.piso = nivel.piso;
     seleccion.sufijo = null;
     seleccion.enPlanta = false;
+    seleccion.enUnidad = false;
     seleccion.tipoResaltado = null;
     vistaPlantaEl.hidden = true;
+    if (vistaUnidadEl) vistaUnidadEl.hidden = true;
     vistaFachadaEl.hidden = false;
     marcarPoligonoActivo(nivel.id);
     actualizarBadge(nivel);
@@ -120,6 +155,9 @@ export function initFachadaHero(data, callbacks) {
     seleccion.id = destino.id;
     seleccion.torre = destino.torre;
     seleccion.sufijo = null;
+    seleccion.enUnidad = false;
+    if (vistaUnidadEl) vistaUnidadEl.hidden = true;
+    if (seleccion.enPlanta && vistaPlantaEl) vistaPlantaEl.hidden = false;
     marcarPoligonoActivo(destino.id);
     actualizarBadge(destino);
     if (seleccion.enPlanta) dibujarPlanta();
@@ -132,16 +170,42 @@ export function initFachadaHero(data, callbacks) {
     seleccion.piso = null;
     seleccion.sufijo = null;
     seleccion.enPlanta = false;
+    seleccion.enUnidad = false;
     seleccion.tipoResaltado = null;
     heroEl.classList.remove('panel-abierto');
     vistaPlantaEl.hidden = true;
+    if (vistaUnidadEl) vistaUnidadEl.hidden = true;
     vistaFachadaEl.hidden = false;
     marcarPoligonoActivo(null);
     actualizarBadge(null);
   }
 
+  function mostrarInfoUnidad(info) {
+    if (!info) return;
+    seleccion.enPlanta = true;
+    seleccion.enUnidad = true;
+    if (vistaFachadaEl) vistaFachadaEl.hidden = true;
+    if (vistaPlantaEl) vistaPlantaEl.hidden = true;
+    if (vistaUnidadEl) vistaUnidadEl.hidden = false;
+    if (unidadTituloEl) {
+      unidadTituloEl.textContent = `${info.torre ? `Torre ${info.torre} · ` : ''}Suite ${info.suite} · Piso ${info.piso}`;
+    }
+    actualizarPanel();
+  }
+
+  function volverAPlanta() {
+    if (!seleccion.enPlanta) return;
+    seleccion.enUnidad = false;
+    if (vistaUnidadEl) vistaUnidadEl.hidden = true;
+    if (vistaPlantaEl) vistaPlantaEl.hidden = false;
+    if (vistaFachadaEl) vistaFachadaEl.hidden = true;
+    dibujarPlanta();
+    actualizarPanel();
+  }
+
   function resaltarTipologia(idTipo) {
-    const torreObj = seleccion.torre || 1;
+    const config = obtenerConfigTorre(data, seleccion.torre || 1);
+    const torreObj = tieneTipologias(config) ? seleccion.torre : 1;
     const pisoObj = seleccion.piso && seleccion.piso >= 6 && seleccion.piso <= 22 ? seleccion.piso : 12;
     seleccion.sufijo = null;
     abrirPlanta(torreObj, pisoObj, idTipo);
@@ -188,10 +252,11 @@ export function initFachadaHero(data, callbacks) {
   });
 
   if (btnVolverFachada) btnVolverFachada.addEventListener('click', volverFachada);
+  if (btnVolverPlanta) btnVolverPlanta.addEventListener('click', volverAPlanta);
   if (btnCerrarPanel) btnCerrarPanel.addEventListener('click', cerrarPanel);
   document.addEventListener('keydown', (ev) => {
     if (ev.key === 'Escape' && seleccion.id !== null) cerrarPanel();
   });
 
-  return { seleccionarNivelPorId, abrirPlanta, resaltarTipologia, cerrarPanel };
+  return { seleccionarNivelPorId, abrirPlanta, resaltarTipologia, mostrarInfoUnidad, cerrarPanel };
 }

@@ -32,24 +32,15 @@
 }
 
 .logo-ps {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  display: inline-flex;
+  align-items: center;
   line-height: 1;
 }
 
-.logo-ps svg {
-  height: 30px;
-  width: auto;
-}
-
-.logo-ps-sub {
-  font-size: 9px;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--ps-dorado);
-  font-weight: 700;
-  margin-top: 3px;
+.logo-ps img {
+  width: clamp(155px, 15vw, 185px);
+  height: auto;
+  display: block;
 }
 
 .divisor-marca {
@@ -68,10 +59,13 @@
   line-height: 1.35;
 }
 
-.respaldo-firma strong {
-  color: var(--ps-esmeralda);
-  font-weight: 700;
-  font-size: 10px;
+.respaldo-firma img {
+  width: 150px;
+  height: 26px;
+  object-fit: contain;
+  object-position: left center;
+  display: block;
+  margin-top: 4px;
 }
 
 .nav-principal {

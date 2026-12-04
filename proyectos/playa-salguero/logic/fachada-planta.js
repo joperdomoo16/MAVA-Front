@@ -1,12 +1,18 @@
+import { numeroSuite, obtenerPlantilla } from './unidades-torre.js?v=20261203j';
+
 const SVG_NS = 'http://www.w3.org/2000/svg';
 
-export function renderPlantaSvg({ svgEl, data, piso, estados, sufijoActivo, tipoResaltado, onSelectUnit }) {
+export function renderPlantaSvg({ svgEl, data, torre, piso, estados, sufijoActivo, tipoResaltado, onSelectUnit }) {
   if (!svgEl) return;
   svgEl.innerHTML = '';
 
-  data.plantillaUnidades.forEach((unidad) => {
-    const numero = `${piso}${unidad.sufijo}`;
-    const estado = estados[numero] || 'disponible';
+  const unidades = obtenerPlantilla(data, torre).filter(
+    (unidad) => Array.isArray(unidad.pts) && Array.isArray(unidad.label)
+  );
+
+  unidades.forEach((unidad) => {
+    const suite = numeroSuite(piso, unidad.sufijo);
+    const estado = estados[suite] || 'disponible';
     const activo = sufijoActivo === unidad.sufijo;
     const atenuada = Boolean(tipoResaltado && unidad.tipo !== tipoResaltado);
 
@@ -15,7 +21,7 @@ export function renderPlantaSvg({ svgEl, data, piso, estados, sufijoActivo, tipo
     g.setAttribute('data-sufijo', unidad.sufijo);
     g.setAttribute('tabindex', atenuada ? '-1' : '0');
     g.setAttribute('role', 'button');
-    g.setAttribute('aria-label', `Apartamento ${numero}, tipo ${unidad.tipo}, ${estado}`);
+    g.setAttribute('aria-label', `Suite ${suite}, tipo ${unidad.tipo || 'por confirmar'}, ${estado}`);
 
     const poly = document.createElementNS(SVG_NS, 'polygon');
     poly.setAttribute('points', unidad.pts.map((pt) => `${pt[0]},${pt[1]}`).join(' '));
@@ -33,7 +39,7 @@ export function renderPlantaSvg({ svgEl, data, piso, estados, sufijoActivo, tipo
     const txt = document.createElementNS(SVG_NS, 'text');
     txt.setAttribute('x', String(lx));
     txt.setAttribute('y', String(ly));
-    txt.textContent = numero;
+    txt.textContent = suite;
     g.appendChild(txt);
 
     g.addEventListener('click', () => onSelectUnit(unidad.sufijo));

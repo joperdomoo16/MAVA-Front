@@ -1,9 +1,6 @@
 // Explorador de Tipologías y Unidades (A, A1, B, C, D, E, F, G) estilo Ika Beach
 
 export function InicializarUnidades(datos, callbacks) {
-  const banner = document.getElementById('banner-unidad-elegida');
-  const textoUnidad = document.getElementById('texto-unidad-elegida');
-  const btnLimpiar = document.getElementById('btn-limpiar-unidad');
   const titulo = document.getElementById('titulo-unidades');
   const subtitulo = document.getElementById('uni-subtitulo');
   const listaEspacios = document.getElementById('uni-lista-espacios');
@@ -11,7 +8,6 @@ export function InicializarUnidades(datos, callbacks) {
   const areaPrivada = document.getElementById('uni-area-privada');
   const areaTerraza = document.getElementById('uni-area-terraza');
   const btnCotizarTipo = document.getElementById('btn-cotizar-tipo');
-  const btnVerEnPlanta = document.getElementById('btn-ver-en-planta');
   const btnVistaPlano = document.getElementById('btn-vista-plano');
   const btnVistaRenders = document.getElementById('btn-vista-renders');
   const imgPrincipal = document.getElementById('uni-imagen-principal');
@@ -34,7 +30,6 @@ export function InicializarUnidades(datos, callbacks) {
       btn.textContent = t.id;
       btn.addEventListener('click', () => {
         unidadActiva = null;
-        banner.hidden = true;
         seleccionarTipologia(t.id);
       });
       barraTipos.appendChild(btn);
@@ -85,11 +80,11 @@ export function InicializarUnidades(datos, callbacks) {
 
     const prefijoTorre = unidadActiva && unidadActiva.torre ? `Torre ${unidadActiva.torre} · ` : '';
     const etiquetaInteres = unidadActiva
-      ? `${prefijoTorre}Apto ${unidadActiva.numero} (Piso ${unidadActiva.piso} · ${tipoActual.titulo})`
+      ? `${prefijoTorre}Suite ${unidadActiva.suite} (Piso ${unidadActiva.piso} · ${tipoActual.titulo})`
       : `${tipoActual.titulo} (${tipoActual.subtitulo})`;
 
     btnCotizarTipo.textContent = unidadActiva
-      ? `Cotizar Apto ${unidadActiva.numero}`
+      ? `Cotizar Suite ${unidadActiva.suite}`
       : `Cotizar Tipo ${tipoActual.id}`;
 
     if (callbacks.alCambiarContextoInteres) {
@@ -117,28 +112,20 @@ export function InicializarUnidades(datos, callbacks) {
     }
   });
 
-  btnVerEnPlanta.addEventListener('click', () => {
-    if (callbacks.verTipologiaEnPlanta) {
-      callbacks.verTipologiaEnPlanta(tipoActual.id);
-    }
-  });
-
-  btnLimpiar.addEventListener('click', () => {
-    unidadActiva = null;
-    banner.hidden = true;
-    seleccionarTipologia(tipoActual.id);
-  });
-
   seleccionarTipologia(datos.tipologias[0].id);
 
   return {
     mostrarUnidadEspecifica(infoUnidad) {
       unidadActiva = infoUnidad;
       modoVisor = 'plano';
-      banner.hidden = false;
-      textoUnidad.textContent = `${infoUnidad.torre ? `Torre ${infoUnidad.torre} · ` : ''}Apto ${infoUnidad.numero} · Piso ${infoUnidad.piso} (${infoUnidad.estadoTexto})`;
-      seleccionarTipologia(infoUnidad.tipologia.id);
-      document.getElementById('unidades').scrollIntoView({ behavior: 'smooth' });
+      if (infoUnidad.tipologia) {
+        seleccionarTipologia(infoUnidad.tipologia.id);
+      } else {
+        btnCotizarTipo.textContent = `Cotizar Suite ${infoUnidad.suite}`;
+        if (callbacks.alCambiarContextoInteres) {
+          callbacks.alCambiarContextoInteres(`Torre ${infoUnidad.torre} · Suite ${infoUnidad.suite} · Piso ${infoUnidad.piso} (Tipología por confirmar)`);
+        }
+      }
     }
   };
 }

@@ -8,6 +8,7 @@
     "eslogan": "Construye patrimonio en Colombia. Construye futuro.",
     "ciudad": "Santa Marta · Magdalena",
     "sector": "Playa Salguero",
+    "logoSvg": "../../assets/logos/mava-playa-salguero.svg",
     "pisosTotales": 23,
     "pisosResidenciales": [
       6,
@@ -984,6 +985,425 @@
       ]
     }
   ],
+  "unidadesPorTorre": {
+    "1": {
+      "planta": "assets/img/planta-tipo.webp",
+      "unidades": [
+        {
+          "sufijo": "1",
+          "tipo": "C",
+          "label": [
+            70,
+            210
+          ],
+          "pts": [
+            [
+              3,
+              4
+            ],
+            [
+              138,
+              4
+            ],
+            [
+              138,
+              408
+            ],
+            [
+              3,
+              408
+            ]
+          ]
+        },
+        {
+          "sufijo": "2",
+          "tipo": "A",
+          "label": [
+            192,
+            210
+          ],
+          "pts": [
+            [
+              138,
+              4
+            ],
+            [
+              247,
+              4
+            ],
+            [
+              247,
+              408
+            ],
+            [
+              138,
+              408
+            ]
+          ]
+        },
+        {
+          "sufijo": "3",
+          "tipo": "A",
+          "label": [
+            301,
+            210
+          ],
+          "pts": [
+            [
+              247,
+              4
+            ],
+            [
+              356,
+              4
+            ],
+            [
+              356,
+              408
+            ],
+            [
+              247,
+              408
+            ]
+          ]
+        },
+        {
+          "sufijo": "4",
+          "tipo": "A",
+          "label": [
+            411,
+            210
+          ],
+          "pts": [
+            [
+              356,
+              4
+            ],
+            [
+              466,
+              4
+            ],
+            [
+              466,
+              408
+            ],
+            [
+              356,
+              408
+            ]
+          ]
+        },
+        {
+          "sufijo": "5",
+          "tipo": "A",
+          "label": [
+            521,
+            210
+          ],
+          "pts": [
+            [
+              466,
+              4
+            ],
+            [
+              576,
+              4
+            ],
+            [
+              576,
+              408
+            ],
+            [
+              466,
+              408
+            ]
+          ]
+        },
+        {
+          "sufijo": "6",
+          "tipo": "A",
+          "label": [
+            630,
+            210
+          ],
+          "pts": [
+            [
+              576,
+              4
+            ],
+            [
+              685,
+              4
+            ],
+            [
+              685,
+              408
+            ],
+            [
+              576,
+              408
+            ]
+          ]
+        },
+        {
+          "sufijo": "7",
+          "tipo": "A1",
+          "label": [
+            740,
+            210
+          ],
+          "pts": [
+            [
+              685,
+              4
+            ],
+            [
+              796,
+              4
+            ],
+            [
+              796,
+              408
+            ],
+            [
+              685,
+              408
+            ]
+          ]
+        },
+        {
+          "sufijo": "8",
+          "tipo": "E",
+          "label": [
+            896,
+            240
+          ],
+          "pts": [
+            [
+              796,
+              4
+            ],
+            [
+              997,
+              4
+            ],
+            [
+              997,
+              459
+            ],
+            [
+              796,
+              459
+            ]
+          ]
+        },
+        {
+          "sufijo": "9",
+          "tipo": "F",
+          "label": [
+            855,
+            735
+          ],
+          "pts": [
+            [
+              796,
+              459
+            ],
+            [
+              997,
+              459
+            ],
+            [
+              997,
+              996
+            ],
+            [
+              758,
+              996
+            ],
+            [
+              758,
+              504
+            ],
+            [
+              796,
+              504
+            ]
+          ]
+        },
+        {
+          "sufijo": "10",
+          "tipo": "B",
+          "label": [
+            703,
+            750
+          ],
+          "pts": [
+            [
+              649,
+              504
+            ],
+            [
+              758,
+              504
+            ],
+            [
+              758,
+              996
+            ],
+            [
+              649,
+              996
+            ]
+          ]
+        },
+        {
+          "sufijo": "11",
+          "tipo": "D",
+          "label": [
+            535,
+            780
+          ],
+          "pts": [
+            [
+              566,
+              504
+            ],
+            [
+              649,
+              504
+            ],
+            [
+              649,
+              996
+            ],
+            [
+              351,
+              996
+            ],
+            [
+              351,
+              730
+            ],
+            [
+              433,
+              730
+            ],
+            [
+              433,
+              600
+            ],
+            [
+              566,
+              600
+            ]
+          ]
+        },
+        {
+          "sufijo": "12",
+          "tipo": "B",
+          "label": [
+            296,
+            750
+          ],
+          "pts": [
+            [
+              242,
+              504
+            ],
+            [
+              351,
+              504
+            ],
+            [
+              351,
+              996
+            ],
+            [
+              242,
+              996
+            ]
+          ]
+        },
+        {
+          "sufijo": "13",
+          "tipo": "G",
+          "label": [
+            122,
+            750
+          ],
+          "pts": [
+            [
+              3,
+              504
+            ],
+            [
+              242,
+              504
+            ],
+            [
+              242,
+              996
+            ],
+            [
+              3,
+              996
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "planta": null,
+      "nota": "Torre 2: distribución y tipologías en actualización. La numeración de suites avanza por piso: piso 6 → 14–24, piso 7 → 38–48, y así hasta el piso 22.",
+      "unidades": [
+        {
+          "sufijo": "14",
+          "tipo": null
+        },
+        {
+          "sufijo": "15",
+          "tipo": null
+        },
+        {
+          "sufijo": "16",
+          "tipo": null
+        },
+        {
+          "sufijo": "17",
+          "tipo": null
+        },
+        {
+          "sufijo": "18",
+          "tipo": null
+        },
+        {
+          "sufijo": "19",
+          "tipo": null
+        },
+        {
+          "sufijo": "20",
+          "tipo": null
+        },
+        {
+          "sufijo": "21",
+          "tipo": null
+        },
+        {
+          "sufijo": "22",
+          "tipo": null
+        },
+        {
+          "sufijo": "23",
+          "tipo": null
+        },
+        {
+          "sufijo": "24",
+          "tipo": null
+        }
+      ]
+    }
+  },
   "tipologias": [
     {
       "id": "A",
@@ -1174,883 +1594,485 @@
       ]
     }
   ],
-  "plantillaUnidades": [
-    {
-      "sufijo": "01",
-      "tipo": "C",
-      "label": [
-        70,
-        210
-      ],
-      "pts": [
-        [
-          3,
-          4
-        ],
-        [
-          138,
-          4
-        ],
-        [
-          138,
-          408
-        ],
-        [
-          3,
-          408
-        ]
-      ]
-    },
-    {
-      "sufijo": "02",
-      "tipo": "A",
-      "label": [
-        192,
-        210
-      ],
-      "pts": [
-        [
-          138,
-          4
-        ],
-        [
-          247,
-          4
-        ],
-        [
-          247,
-          408
-        ],
-        [
-          138,
-          408
-        ]
-      ]
-    },
-    {
-      "sufijo": "03",
-      "tipo": "A",
-      "label": [
-        301,
-        210
-      ],
-      "pts": [
-        [
-          247,
-          4
-        ],
-        [
-          356,
-          4
-        ],
-        [
-          356,
-          408
-        ],
-        [
-          247,
-          408
-        ]
-      ]
-    },
-    {
-      "sufijo": "04",
-      "tipo": "A",
-      "label": [
-        411,
-        210
-      ],
-      "pts": [
-        [
-          356,
-          4
-        ],
-        [
-          466,
-          4
-        ],
-        [
-          466,
-          408
-        ],
-        [
-          356,
-          408
-        ]
-      ]
-    },
-    {
-      "sufijo": "05",
-      "tipo": "A",
-      "label": [
-        521,
-        210
-      ],
-      "pts": [
-        [
-          466,
-          4
-        ],
-        [
-          576,
-          4
-        ],
-        [
-          576,
-          408
-        ],
-        [
-          466,
-          408
-        ]
-      ]
-    },
-    {
-      "sufijo": "06",
-      "tipo": "A",
-      "label": [
-        630,
-        210
-      ],
-      "pts": [
-        [
-          576,
-          4
-        ],
-        [
-          685,
-          4
-        ],
-        [
-          685,
-          408
-        ],
-        [
-          576,
-          408
-        ]
-      ]
-    },
-    {
-      "sufijo": "07",
-      "tipo": "A1",
-      "label": [
-        740,
-        210
-      ],
-      "pts": [
-        [
-          685,
-          4
-        ],
-        [
-          796,
-          4
-        ],
-        [
-          796,
-          408
-        ],
-        [
-          685,
-          408
-        ]
-      ]
-    },
-    {
-      "sufijo": "08",
-      "tipo": "E",
-      "label": [
-        896,
-        240
-      ],
-      "pts": [
-        [
-          796,
-          4
-        ],
-        [
-          997,
-          4
-        ],
-        [
-          997,
-          459
-        ],
-        [
-          796,
-          459
-        ]
-      ]
-    },
-    {
-      "sufijo": "09",
-      "tipo": "F",
-      "label": [
-        855,
-        735
-      ],
-      "pts": [
-        [
-          796,
-          459
-        ],
-        [
-          997,
-          459
-        ],
-        [
-          997,
-          996
-        ],
-        [
-          758,
-          996
-        ],
-        [
-          758,
-          504
-        ],
-        [
-          796,
-          504
-        ]
-      ]
-    },
-    {
-      "sufijo": "10",
-      "tipo": "B",
-      "label": [
-        703,
-        750
-      ],
-      "pts": [
-        [
-          649,
-          504
-        ],
-        [
-          758,
-          504
-        ],
-        [
-          758,
-          996
-        ],
-        [
-          649,
-          996
-        ]
-      ]
-    },
-    {
-      "sufijo": "11",
-      "tipo": "D",
-      "label": [
-        535,
-        780
-      ],
-      "pts": [
-        [
-          566,
-          504
-        ],
-        [
-          649,
-          504
-        ],
-        [
-          649,
-          996
-        ],
-        [
-          351,
-          996
-        ],
-        [
-          351,
-          730
-        ],
-        [
-          433,
-          730
-        ],
-        [
-          433,
-          600
-        ],
-        [
-          566,
-          600
-        ]
-      ]
-    },
-    {
-      "sufijo": "12",
-      "tipo": "B",
-      "label": [
-        296,
-        750
-      ],
-      "pts": [
-        [
-          242,
-          504
-        ],
-        [
-          351,
-          504
-        ],
-        [
-          351,
-          996
-        ],
-        [
-          242,
-          996
-        ]
-      ]
-    },
-    {
-      "sufijo": "13",
-      "tipo": "G",
-      "label": [
-        122,
-        750
-      ],
-      "pts": [
-        [
-          3,
-          504
-        ],
-        [
-          242,
-          504
-        ],
-        [
-          242,
-          996
-        ],
-        [
-          3,
-          996
-        ]
-      ]
-    }
-  ],
   "disponibilidadPorPiso": {
     "1": {
       "6": {
-        "601": "disponible",
-        "602": "vendido",
-        "603": "opcionado",
-        "604": "disponible",
-        "605": "disponible",
-        "606": "opcionado",
-        "607": "disponible",
-        "608": "disponible",
-        "609": "disponible",
-        "610": "vendido",
-        "611": "disponible",
-        "612": "disponible",
-        "613": "vendido"
+        "1": "disponible",
+        "2": "vendido",
+        "3": "opcionado",
+        "4": "disponible",
+        "5": "disponible",
+        "6": "opcionado",
+        "7": "disponible",
+        "8": "disponible",
+        "9": "disponible",
+        "10": "vendido",
+        "11": "disponible",
+        "12": "disponible",
+        "13": "vendido"
       },
       "7": {
-        "701": "vendido",
-        "702": "disponible",
-        "703": "disponible",
-        "704": "vendido",
-        "705": "opcionado",
-        "706": "disponible",
-        "707": "disponible",
-        "708": "opcionado",
-        "709": "disponible",
-        "710": "disponible",
-        "711": "disponible",
-        "712": "vendido",
-        "713": "disponible"
+        "25": "vendido",
+        "26": "disponible",
+        "27": "disponible",
+        "28": "vendido",
+        "29": "opcionado",
+        "30": "disponible",
+        "31": "disponible",
+        "32": "opcionado",
+        "33": "disponible",
+        "34": "disponible",
+        "35": "disponible",
+        "36": "vendido",
+        "37": "disponible"
       },
       "8": {
-        "801": "disponible",
-        "802": "disponible",
-        "803": "vendido",
-        "804": "disponible",
-        "805": "disponible",
-        "806": "vendido",
-        "807": "opcionado",
-        "808": "disponible",
-        "809": "disponible",
-        "810": "opcionado",
-        "811": "disponible",
-        "812": "disponible",
-        "813": "disponible"
+        "49": "disponible",
+        "50": "disponible",
+        "51": "vendido",
+        "52": "disponible",
+        "53": "disponible",
+        "54": "vendido",
+        "55": "opcionado",
+        "56": "disponible",
+        "57": "disponible",
+        "58": "opcionado",
+        "59": "disponible",
+        "60": "disponible",
+        "61": "disponible"
       },
       "9": {
-        "901": "opcionado",
-        "902": "disponible",
-        "903": "disponible",
-        "904": "disponible",
-        "905": "vendido",
-        "906": "disponible",
-        "907": "disponible",
-        "908": "vendido",
-        "909": "opcionado",
-        "910": "disponible",
-        "911": "disponible",
-        "912": "opcionado",
-        "913": "disponible"
+        "73": "opcionado",
+        "74": "disponible",
+        "75": "disponible",
+        "76": "disponible",
+        "77": "vendido",
+        "78": "disponible",
+        "79": "disponible",
+        "80": "vendido",
+        "81": "opcionado",
+        "82": "disponible",
+        "83": "disponible",
+        "84": "opcionado",
+        "85": "disponible"
       },
       "10": {
-        "1001": "disponible",
-        "1002": "disponible",
-        "1003": "opcionado",
-        "1004": "disponible",
-        "1005": "disponible",
-        "1006": "disponible",
-        "1007": "vendido",
-        "1008": "disponible",
-        "1009": "disponible",
-        "1010": "vendido",
-        "1011": "opcionado",
-        "1012": "disponible",
-        "1013": "disponible"
+        "97": "disponible",
+        "98": "disponible",
+        "99": "opcionado",
+        "100": "disponible",
+        "101": "disponible",
+        "102": "disponible",
+        "103": "vendido",
+        "104": "disponible",
+        "105": "disponible",
+        "106": "vendido",
+        "107": "opcionado",
+        "108": "disponible",
+        "109": "disponible"
       },
       "11": {
-        "1101": "vendido",
-        "1102": "opcionado",
-        "1103": "disponible",
-        "1104": "disponible",
-        "1105": "opcionado",
-        "1106": "disponible",
-        "1107": "disponible",
-        "1108": "disponible",
-        "1109": "vendido",
-        "1110": "disponible",
-        "1111": "disponible",
-        "1112": "vendido",
-        "1113": "opcionado"
+        "121": "vendido",
+        "122": "opcionado",
+        "123": "disponible",
+        "124": "disponible",
+        "125": "opcionado",
+        "126": "disponible",
+        "127": "disponible",
+        "128": "disponible",
+        "129": "vendido",
+        "130": "disponible",
+        "131": "disponible",
+        "132": "vendido",
+        "133": "opcionado"
       },
       "12": {
-        "1201": "disponible",
-        "1202": "disponible",
-        "1203": "vendido",
-        "1204": "opcionado",
-        "1205": "disponible",
-        "1206": "disponible",
-        "1207": "opcionado",
-        "1208": "disponible",
-        "1209": "disponible",
-        "1210": "disponible",
-        "1211": "vendido",
-        "1212": "disponible",
-        "1213": "disponible"
+        "145": "disponible",
+        "146": "disponible",
+        "147": "vendido",
+        "148": "opcionado",
+        "149": "disponible",
+        "150": "disponible",
+        "151": "opcionado",
+        "152": "disponible",
+        "153": "disponible",
+        "154": "disponible",
+        "155": "vendido",
+        "156": "disponible",
+        "157": "disponible"
       },
       "13": {
-        "1301": "disponible",
-        "1302": "vendido",
-        "1303": "disponible",
-        "1304": "disponible",
-        "1305": "vendido",
-        "1306": "opcionado",
-        "1307": "disponible",
-        "1308": "disponible",
-        "1309": "opcionado",
-        "1310": "disponible",
-        "1311": "disponible",
-        "1312": "disponible",
-        "1313": "vendido"
+        "169": "disponible",
+        "170": "vendido",
+        "171": "disponible",
+        "172": "disponible",
+        "173": "vendido",
+        "174": "opcionado",
+        "175": "disponible",
+        "176": "disponible",
+        "177": "opcionado",
+        "178": "disponible",
+        "179": "disponible",
+        "180": "disponible",
+        "181": "vendido"
       },
       "14": {
-        "1401": "disponible",
-        "1402": "disponible",
-        "1403": "disponible",
-        "1404": "vendido",
-        "1405": "disponible",
-        "1406": "disponible",
-        "1407": "vendido",
-        "1408": "opcionado",
-        "1409": "disponible",
-        "1410": "disponible",
-        "1411": "opcionado",
-        "1412": "disponible",
-        "1413": "disponible"
+        "193": "disponible",
+        "194": "disponible",
+        "195": "disponible",
+        "196": "vendido",
+        "197": "disponible",
+        "198": "disponible",
+        "199": "vendido",
+        "200": "opcionado",
+        "201": "disponible",
+        "202": "disponible",
+        "203": "opcionado",
+        "204": "disponible",
+        "205": "disponible"
       },
       "15": {
-        "1501": "disponible",
-        "1502": "opcionado",
-        "1503": "disponible",
-        "1504": "disponible",
-        "1505": "disponible",
-        "1506": "vendido",
-        "1507": "disponible",
-        "1508": "disponible",
-        "1509": "vendido",
-        "1510": "opcionado",
-        "1511": "disponible",
-        "1512": "disponible",
-        "1513": "opcionado"
+        "217": "disponible",
+        "218": "opcionado",
+        "219": "disponible",
+        "220": "disponible",
+        "221": "disponible",
+        "222": "vendido",
+        "223": "disponible",
+        "224": "disponible",
+        "225": "vendido",
+        "226": "opcionado",
+        "227": "disponible",
+        "228": "disponible",
+        "229": "opcionado"
       },
       "16": {
-        "1601": "opcionado",
-        "1602": "disponible",
-        "1603": "disponible",
-        "1604": "opcionado",
-        "1605": "disponible",
-        "1606": "disponible",
-        "1607": "disponible",
-        "1608": "vendido",
-        "1609": "disponible",
-        "1610": "disponible",
-        "1611": "vendido",
-        "1612": "opcionado",
-        "1613": "disponible"
+        "241": "opcionado",
+        "242": "disponible",
+        "243": "disponible",
+        "244": "opcionado",
+        "245": "disponible",
+        "246": "disponible",
+        "247": "disponible",
+        "248": "vendido",
+        "249": "disponible",
+        "250": "disponible",
+        "251": "vendido",
+        "252": "opcionado",
+        "253": "disponible"
       },
       "17": {
-        "1701": "disponible",
-        "1702": "vendido",
-        "1703": "opcionado",
-        "1704": "disponible",
-        "1705": "disponible",
-        "1706": "opcionado",
-        "1707": "disponible",
-        "1708": "disponible",
-        "1709": "disponible",
-        "1710": "vendido",
-        "1711": "disponible",
-        "1712": "disponible",
-        "1713": "vendido"
+        "265": "disponible",
+        "266": "vendido",
+        "267": "opcionado",
+        "268": "disponible",
+        "269": "disponible",
+        "270": "opcionado",
+        "271": "disponible",
+        "272": "disponible",
+        "273": "disponible",
+        "274": "vendido",
+        "275": "disponible",
+        "276": "disponible",
+        "277": "vendido"
       },
       "18": {
-        "1801": "vendido",
-        "1802": "disponible",
-        "1803": "disponible",
-        "1804": "vendido",
-        "1805": "opcionado",
-        "1806": "disponible",
-        "1807": "disponible",
-        "1808": "opcionado",
-        "1809": "disponible",
-        "1810": "disponible",
-        "1811": "disponible",
-        "1812": "vendido",
-        "1813": "disponible"
+        "289": "vendido",
+        "290": "disponible",
+        "291": "disponible",
+        "292": "vendido",
+        "293": "opcionado",
+        "294": "disponible",
+        "295": "disponible",
+        "296": "opcionado",
+        "297": "disponible",
+        "298": "disponible",
+        "299": "disponible",
+        "300": "vendido",
+        "301": "disponible"
       },
       "19": {
-        "1901": "disponible",
-        "1902": "disponible",
-        "1903": "vendido",
-        "1904": "disponible",
-        "1905": "disponible",
-        "1906": "vendido",
-        "1907": "opcionado",
-        "1908": "disponible",
-        "1909": "disponible",
-        "1910": "opcionado",
-        "1911": "disponible",
-        "1912": "disponible",
-        "1913": "disponible"
+        "313": "disponible",
+        "314": "disponible",
+        "315": "vendido",
+        "316": "disponible",
+        "317": "disponible",
+        "318": "vendido",
+        "319": "opcionado",
+        "320": "disponible",
+        "321": "disponible",
+        "322": "opcionado",
+        "323": "disponible",
+        "324": "disponible",
+        "325": "disponible"
       },
       "20": {
-        "2001": "opcionado",
-        "2002": "disponible",
-        "2003": "disponible",
-        "2004": "disponible",
-        "2005": "vendido",
-        "2006": "disponible",
-        "2007": "disponible",
-        "2008": "vendido",
-        "2009": "opcionado",
-        "2010": "disponible",
-        "2011": "disponible",
-        "2012": "opcionado",
-        "2013": "disponible"
+        "337": "opcionado",
+        "338": "disponible",
+        "339": "disponible",
+        "340": "disponible",
+        "341": "vendido",
+        "342": "disponible",
+        "343": "disponible",
+        "344": "vendido",
+        "345": "opcionado",
+        "346": "disponible",
+        "347": "disponible",
+        "348": "opcionado",
+        "349": "disponible"
       },
       "21": {
-        "2101": "disponible",
-        "2102": "disponible",
-        "2103": "opcionado",
-        "2104": "disponible",
-        "2105": "disponible",
-        "2106": "disponible",
-        "2107": "vendido",
-        "2108": "disponible",
-        "2109": "disponible",
-        "2110": "vendido",
-        "2111": "opcionado",
-        "2112": "disponible",
-        "2113": "disponible"
+        "361": "disponible",
+        "362": "disponible",
+        "363": "opcionado",
+        "364": "disponible",
+        "365": "disponible",
+        "366": "disponible",
+        "367": "vendido",
+        "368": "disponible",
+        "369": "disponible",
+        "370": "vendido",
+        "371": "opcionado",
+        "372": "disponible",
+        "373": "disponible"
       },
       "22": {
-        "2201": "vendido",
-        "2202": "opcionado",
-        "2203": "disponible",
-        "2204": "disponible",
-        "2205": "opcionado",
-        "2206": "disponible",
-        "2207": "disponible",
-        "2208": "disponible",
-        "2209": "vendido",
-        "2210": "disponible",
-        "2211": "disponible",
-        "2212": "vendido",
-        "2213": "opcionado"
+        "385": "vendido",
+        "386": "opcionado",
+        "387": "disponible",
+        "388": "disponible",
+        "389": "opcionado",
+        "390": "disponible",
+        "391": "disponible",
+        "392": "disponible",
+        "393": "vendido",
+        "394": "disponible",
+        "395": "disponible",
+        "396": "vendido",
+        "397": "opcionado"
       }
     },
     "2": {
       "6": {
-        "601": "opcionado",
-        "602": "disponible",
-        "603": "disponible",
-        "604": "opcionado",
-        "605": "opcionado",
-        "606": "vendido",
-        "607": "opcionado",
-        "608": "opcionado",
-        "609": "vendido",
-        "610": "opcionado",
-        "611": "opcionado",
-        "612": "opcionado",
-        "613": "disponible"
+        "14": "opcionado",
+        "15": "disponible",
+        "16": "disponible",
+        "17": "opcionado",
+        "18": "opcionado",
+        "19": "vendido",
+        "20": "opcionado",
+        "21": "opcionado",
+        "22": "vendido",
+        "23": "opcionado",
+        "24": "opcionado"
       },
       "7": {
-        "701": "disponible",
-        "702": "opcionado",
-        "703": "opcionado",
-        "704": "disponible",
-        "705": "disponible",
-        "706": "opcionado",
-        "707": "opcionado",
-        "708": "disponible",
-        "709": "opcionado",
-        "710": "opcionado",
-        "711": "vendido",
-        "712": "disponible",
-        "713": "opcionado"
+        "38": "disponible",
+        "39": "opcionado",
+        "40": "opcionado",
+        "41": "disponible",
+        "42": "disponible",
+        "43": "opcionado",
+        "44": "opcionado",
+        "45": "disponible",
+        "46": "opcionado",
+        "47": "opcionado",
+        "48": "vendido"
       },
       "8": {
-        "801": "opcionado",
-        "802": "opcionado",
-        "803": "disponible",
-        "804": "opcionado",
-        "805": "opcionado",
-        "806": "disponible",
-        "807": "disponible",
-        "808": "opcionado",
-        "809": "opcionado",
-        "810": "disponible",
-        "811": "opcionado",
-        "812": "opcionado",
-        "813": "opcionado"
+        "62": "opcionado",
+        "63": "opcionado",
+        "64": "disponible",
+        "65": "opcionado",
+        "66": "opcionado",
+        "67": "disponible",
+        "68": "disponible",
+        "69": "opcionado",
+        "70": "opcionado",
+        "71": "disponible",
+        "72": "opcionado"
       },
       "9": {
-        "901": "disponible",
-        "902": "opcionado",
-        "903": "opcionado",
-        "904": "opcionado",
-        "905": "disponible",
-        "906": "opcionado",
-        "907": "opcionado",
-        "908": "disponible",
-        "909": "disponible",
-        "910": "opcionado",
-        "911": "vendido",
-        "912": "disponible",
-        "913": "opcionado"
+        "86": "disponible",
+        "87": "opcionado",
+        "88": "opcionado",
+        "89": "opcionado",
+        "90": "disponible",
+        "91": "opcionado",
+        "92": "opcionado",
+        "93": "disponible",
+        "94": "disponible",
+        "95": "opcionado",
+        "96": "vendido"
       },
       "10": {
-        "1001": "opcionado",
-        "1002": "opcionado",
-        "1003": "vendido",
-        "1004": "opcionado",
-        "1005": "opcionado",
-        "1006": "opcionado",
-        "1007": "disponible",
-        "1008": "opcionado",
-        "1009": "opcionado",
-        "1010": "disponible",
-        "1011": "disponible",
-        "1012": "opcionado",
-        "1013": "vendido"
+        "110": "opcionado",
+        "111": "opcionado",
+        "112": "vendido",
+        "113": "opcionado",
+        "114": "opcionado",
+        "115": "opcionado",
+        "116": "disponible",
+        "117": "opcionado",
+        "118": "opcionado",
+        "119": "disponible",
+        "120": "disponible"
       },
       "11": {
-        "1101": "disponible",
-        "1102": "disponible",
-        "1103": "opcionado",
-        "1104": "opcionado",
-        "1105": "vendido",
-        "1106": "opcionado",
-        "1107": "opcionado",
-        "1108": "vendido",
-        "1109": "opcionado",
-        "1110": "opcionado",
-        "1111": "opcionado",
-        "1112": "disponible",
-        "1113": "disponible"
+        "134": "disponible",
+        "135": "disponible",
+        "136": "opcionado",
+        "137": "opcionado",
+        "138": "vendido",
+        "139": "opcionado",
+        "140": "opcionado",
+        "141": "vendido",
+        "142": "opcionado",
+        "143": "opcionado",
+        "144": "opcionado"
       },
       "12": {
-        "1201": "opcionado",
-        "1202": "opcionado",
-        "1203": "disponible",
-        "1204": "disponible",
-        "1205": "opcionado",
-        "1206": "opcionado",
-        "1207": "disponible",
-        "1208": "opcionado",
-        "1209": "opcionado",
-        "1210": "vendido",
-        "1211": "disponible",
-        "1212": "opcionado",
-        "1213": "vendido"
+        "158": "opcionado",
+        "159": "opcionado",
+        "160": "disponible",
+        "161": "disponible",
+        "162": "opcionado",
+        "163": "opcionado",
+        "164": "disponible",
+        "165": "opcionado",
+        "166": "opcionado",
+        "167": "vendido",
+        "168": "disponible"
       },
       "13": {
-        "1301": "opcionado",
-        "1302": "disponible",
-        "1303": "opcionado",
-        "1304": "opcionado",
-        "1305": "disponible",
-        "1306": "disponible",
-        "1307": "opcionado",
-        "1308": "opcionado",
-        "1309": "disponible",
-        "1310": "opcionado",
-        "1311": "opcionado",
-        "1312": "opcionado",
-        "1313": "disponible"
+        "182": "opcionado",
+        "183": "disponible",
+        "184": "opcionado",
+        "185": "opcionado",
+        "186": "disponible",
+        "187": "disponible",
+        "188": "opcionado",
+        "189": "opcionado",
+        "190": "disponible",
+        "191": "opcionado",
+        "192": "opcionado"
       },
       "14": {
-        "1401": "opcionado",
-        "1402": "opcionado",
-        "1403": "opcionado",
-        "1404": "disponible",
-        "1405": "opcionado",
-        "1406": "opcionado",
-        "1407": "disponible",
-        "1408": "disponible",
-        "1409": "opcionado",
-        "1410": "vendido",
-        "1411": "disponible",
-        "1412": "opcionado",
-        "1413": "opcionado"
+        "206": "opcionado",
+        "207": "opcionado",
+        "208": "opcionado",
+        "209": "disponible",
+        "210": "opcionado",
+        "211": "opcionado",
+        "212": "disponible",
+        "213": "disponible",
+        "214": "opcionado",
+        "215": "vendido",
+        "216": "disponible"
       },
       "15": {
-        "1501": "opcionado",
-        "1502": "vendido",
-        "1503": "opcionado",
-        "1504": "opcionado",
-        "1505": "opcionado",
-        "1506": "disponible",
-        "1507": "opcionado",
-        "1508": "opcionado",
-        "1509": "disponible",
-        "1510": "disponible",
-        "1511": "opcionado",
-        "1512": "vendido",
-        "1513": "disponible"
+        "230": "opcionado",
+        "231": "vendido",
+        "232": "opcionado",
+        "233": "opcionado",
+        "234": "opcionado",
+        "235": "disponible",
+        "236": "opcionado",
+        "237": "opcionado",
+        "238": "disponible",
+        "239": "disponible",
+        "240": "opcionado"
       },
       "16": {
-        "1601": "disponible",
-        "1602": "opcionado",
-        "1603": "opcionado",
-        "1604": "vendido",
-        "1605": "opcionado",
-        "1606": "opcionado",
-        "1607": "vendido",
-        "1608": "opcionado",
-        "1609": "opcionado",
-        "1610": "opcionado",
-        "1611": "disponible",
-        "1612": "disponible",
-        "1613": "opcionado"
+        "254": "disponible",
+        "255": "opcionado",
+        "256": "opcionado",
+        "257": "vendido",
+        "258": "opcionado",
+        "259": "opcionado",
+        "260": "vendido",
+        "261": "opcionado",
+        "262": "opcionado",
+        "263": "opcionado",
+        "264": "disponible"
       },
       "17": {
-        "1701": "opcionado",
-        "1702": "disponible",
-        "1703": "disponible",
-        "1704": "opcionado",
-        "1705": "opcionado",
-        "1706": "disponible",
-        "1707": "opcionado",
-        "1708": "opcionado",
-        "1709": "vendido",
-        "1710": "disponible",
-        "1711": "opcionado",
-        "1712": "vendido",
-        "1713": "opcionado"
+        "278": "opcionado",
+        "279": "disponible",
+        "280": "disponible",
+        "281": "opcionado",
+        "282": "opcionado",
+        "283": "disponible",
+        "284": "opcionado",
+        "285": "opcionado",
+        "286": "vendido",
+        "287": "disponible",
+        "288": "opcionado"
       },
       "18": {
-        "1801": "disponible",
-        "1802": "opcionado",
-        "1803": "opcionado",
-        "1804": "disponible",
-        "1805": "disponible",
-        "1806": "opcionado",
-        "1807": "opcionado",
-        "1808": "disponible",
-        "1809": "opcionado",
-        "1810": "opcionado",
-        "1811": "opcionado",
-        "1812": "disponible",
-        "1813": "opcionado"
+        "302": "disponible",
+        "303": "opcionado",
+        "304": "opcionado",
+        "305": "disponible",
+        "306": "disponible",
+        "307": "opcionado",
+        "308": "opcionado",
+        "309": "disponible",
+        "310": "opcionado",
+        "311": "opcionado",
+        "312": "opcionado"
       },
       "19": {
-        "1901": "opcionado",
-        "1902": "opcionado",
-        "1903": "disponible",
-        "1904": "opcionado",
-        "1905": "opcionado",
-        "1906": "disponible",
-        "1907": "disponible",
-        "1908": "opcionado",
-        "1909": "vendido",
-        "1910": "disponible",
-        "1911": "opcionado",
-        "1912": "opcionado",
-        "1913": "opcionado"
+        "326": "opcionado",
+        "327": "opcionado",
+        "328": "disponible",
+        "329": "opcionado",
+        "330": "opcionado",
+        "331": "disponible",
+        "332": "disponible",
+        "333": "opcionado",
+        "334": "vendido",
+        "335": "disponible",
+        "336": "opcionado"
       },
       "20": {
-        "2001": "vendido",
-        "2002": "opcionado",
-        "2003": "opcionado",
-        "2004": "opcionado",
-        "2005": "disponible",
-        "2006": "opcionado",
-        "2007": "opcionado",
-        "2008": "disponible",
-        "2009": "disponible",
-        "2010": "opcionado",
-        "2011": "vendido",
-        "2012": "disponible",
-        "2013": "opcionado"
+        "350": "vendido",
+        "351": "opcionado",
+        "352": "opcionado",
+        "353": "opcionado",
+        "354": "disponible",
+        "355": "opcionado",
+        "356": "opcionado",
+        "357": "disponible",
+        "358": "disponible",
+        "359": "opcionado",
+        "360": "vendido"
       },
       "21": {
-        "2101": "opcionado",
-        "2102": "opcionado",
-        "2103": "vendido",
-        "2104": "opcionado",
-        "2105": "opcionado",
-        "2106": "vendido",
-        "2107": "opcionado",
-        "2108": "opcionado",
-        "2109": "opcionado",
-        "2110": "disponible",
-        "2111": "disponible",
-        "2112": "opcionado",
-        "2113": "opcionado"
+        "374": "opcionado",
+        "375": "opcionado",
+        "376": "vendido",
+        "377": "opcionado",
+        "378": "opcionado",
+        "379": "vendido",
+        "380": "opcionado",
+        "381": "opcionado",
+        "382": "opcionado",
+        "383": "disponible",
+        "384": "disponible"
       },
       "22": {
-        "2201": "disponible",
-        "2202": "disponible",
-        "2203": "opcionado",
-        "2204": "opcionado",
-        "2205": "disponible",
-        "2206": "opcionado",
-        "2207": "opcionado",
-        "2208": "vendido",
-        "2209": "disponible",
-        "2210": "opcionado",
-        "2211": "vendido",
-        "2212": "opcionado",
-        "2213": "disponible"
+        "398": "disponible",
+        "399": "disponible",
+        "400": "opcionado",
+        "401": "opcionado",
+        "402": "disponible",
+        "403": "opcionado",
+        "404": "opcionado",
+        "405": "vendido",
+        "406": "disponible",
+        "407": "opcionado",
+        "408": "vendido"
       }
     }
   },

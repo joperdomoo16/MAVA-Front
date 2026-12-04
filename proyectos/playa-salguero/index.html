@@ -12,35 +12,27 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/Variables.css">
-  <link rel="stylesheet" href="styles/Base.css">
-  <link rel="stylesheet" href="styles/unidades.css">
-  <link rel="stylesheet" href="styles/Secciones.css">
-  <link rel="stylesheet" href="styles/fachada-hero.css">
+  <link rel="stylesheet" href="styles/Variables.css?v=20261203j">
+  <link rel="stylesheet" href="styles/Base.css?v=20261203j">
+  <link rel="stylesheet" href="styles/unidades.css?v=20261203j">
+  <link rel="stylesheet" href="styles/Secciones.css?v=20261203j">
+  <link rel="stylesheet" href="styles/fachada-hero.css?v=20261203j">
 </head>
 <body>
   <header class="cabecera" id="cabecera">
     <div class="cabecera-interior">
       <div class="marca-bloque">
         <a href="#inicio" class="logo-ps" aria-label="MAVA Playa Salguero, ir al inicio">
-          <svg viewBox="0 0 186 44" aria-hidden="true">
-            <path d="M4 35 L18 6 L31 27 L44 6 L58 35" fill="none" stroke="#29471E" stroke-width="3.2" stroke-linejoin="miter"/>
-            <path d="M64 35 L78 6 L92 35" fill="none" stroke="#B79071" stroke-width="3.2" stroke-linejoin="miter"/>
-            <path d="M56 32 Q78 21 102 33 T138 30" fill="none" stroke="#B79071" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M100 6 L115 35 L130 6" fill="none" stroke="#29471E" stroke-width="3.2" stroke-linejoin="miter"/>
-            <path d="M136 35 L150 6 L164 35" fill="none" stroke="#B79071" stroke-width="3.2" stroke-linejoin="miter"/>
-          </svg>
-          <span class="logo-ps-sub">Playa Salguero · Santa Marta</span>
+          <img src="../../assets/logos/mava-playa-salguero.svg" alt="MAVA Playa Salguero">
         </a>
         <span class="divisor-marca" aria-hidden="true"></span>
         <a href="../../index.html" class="respaldo-firma" title="Volver a la vitrina general MAVA">
           <span>Con el respaldo de</span>
-          <strong>Constructora Ospina y Asociados</strong>
+          <img src="../../assets/logos/constructora-ospina-asociados.svg" alt="Constructora Ospina y Asociados">
         </a>
       </div>
       <nav class="nav-principal" aria-label="Navegación del proyecto">
         <a href="#inicio" class="activo">Disponibilidad</a>
-        <a href="#unidades">Unidades</a>
         <a href="#zonas-comunes">Zonas comunes</a>
         <a href="#ubicacion">Ubicación</a>
         <a href="#proyecto">Proyecto</a>
@@ -62,7 +54,6 @@
     <a href="#proyecto">Proyecto</a>
     <a href="#zonas-comunes">Zonas comunes</a>
     <a href="#inicio">Disponibilidad interactiva</a>
-    <a href="#unidades">Unidades y planos</a>
     <a href="#contacto">Contacto</a>
     <a href="../../index.html">← Vitrina general MAVA</a>
   </nav>
@@ -91,50 +82,48 @@
               <button type="button" class="fp-btn-portafolio" id="btn-volver-fachada">← Volver a fachada</button>
             </div>
             <div class="planta-marco-svg">
-              <img src="assets/img/planta-tipo.webp" alt="Planta arquitectónica ambientada de apartamentos" width="2400" height="1617">
+              <img id="hero-planta-img" src="assets/img/planta-tipo.webp" alt="Planta arquitectónica ambientada de apartamentos" width="2400" height="1617">
               <svg class="fachada-svg" id="hero-planta-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-label="Unidades del piso"></svg>
+              <div class="planta-pendiente" id="hero-planta-pendiente" hidden>
+                <strong>Torre 2 · planta en actualización</strong>
+                <span>Estamos incorporando la distribución y las tipologías de la Torre 2. La numeración de sus suites ya está disponible en el panel.</span>
+              </div>
             </div>
+          </div>
+          <div class="planta-escenario unidad-escenario" id="hero-vista-unidad" hidden>
+            <div class="planta-barra-top">
+              <span id="hero-unidad-titulo">Torre 1 · Suite 1 · Piso 6</span>
+              <button type="button" class="fp-btn-portafolio" id="btn-volver-planta">← Volver a la planta</button>
+            </div>
+            <div class="unidades-grid unidad-grid-hero">
+              <div>
+                <p class="uni-eyebrow">Suites · MAVA Playa Salguero</p>
+                <h2 class="uni-titulo" id="titulo-unidades">TIPO A · 32 MT²</h2>
+                <p class="uni-subtitulo" id="uni-subtitulo">APARTAESTUDIO CON TERRAZA Y JACUZZI</p>
+                <ul class="uni-lista-espacios" id="uni-lista-espacios"></ul>
+                <div class="uni-cuadro-areas">
+                  <div class="uni-area-fila"><span>Área construida:</span><strong id="uni-area-construida">32,5 M²</strong></div>
+                  <div class="uni-area-fila"><span>Área privada:</span><strong id="uni-area-privada">26,8 M²</strong></div>
+                  <div class="uni-area-fila"><span>Terraza:</span><strong id="uni-area-terraza">5,7 M²</strong></div>
+                </div>
+                <div class="uni-acciones">
+                  <a href="#contacto" class="btn-primario" id="btn-cotizar-tipo">Cotizar Tipo A</a>
+                </div>
+              </div>
+              <div class="uni-visor">
+                <div class="uni-visor-tabs">
+                  <button type="button" class="btn-vista-uni activo" id="btn-vista-plano">Plano arquitectónico</button>
+                  <button type="button" class="btn-vista-uni" id="btn-vista-renders">Ver Interiores</button>
+                </div>
+                <div class="uni-marco-imagen" title="Clic para ampliar imagen">
+                  <img id="uni-imagen-principal" src="assets/img/plano-tipo-a.webp" alt="Plano arquitectónico de la tipología" width="1100" height="950">
+                </div>
+                <div class="uni-miniaturas-render" id="uni-miniaturas" hidden></div>
+              </div>
+            </div>
+            <div class="uni-barra-tipos" id="uni-barra-tipos" role="tablist" aria-label="Seleccionar tipología"></div>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="unidades-seccion" id="unidades" aria-labelledby="titulo-unidades">
-      <div class="unidades-contenedor">
-        <div class="unidad-seleccionada-banner" id="banner-unidad-elegida" hidden>
-          <div>Consultando <strong id="texto-unidad-elegida">Apartamento 1201</strong> · Solicita disponibilidad y cotización directa de esta unidad.</div>
-          <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <a href="#contacto" class="btn-dorado" style="padding:8px 16px; font-size:11px;">Solicitar cotización</a>
-            <button type="button" class="btn-cristal" id="btn-limpiar-unidad" style="padding:8px 14px; font-size:11px;">Ver tipología general</button>
-          </div>
-        </div>
-        <div class="unidades-grid">
-          <div>
-            <p class="uni-eyebrow">Apartamentos · MAVA Playa Salguero</p>
-            <h2 class="uni-titulo" id="titulo-unidades">TIPO A · 32 MT²</h2>
-            <p class="uni-subtitulo" id="uni-subtitulo">APARTAESTUDIO CON TERRAZA Y JACUZZI</p>
-            <ul class="uni-lista-espacios" id="uni-lista-espacios"></ul>
-            <div class="uni-cuadro-areas">
-              <div class="uni-area-fila"><span>Área construida:</span><strong id="uni-area-construida">32,5 M²</strong></div>
-              <div class="uni-area-fila"><span>Área privada:</span><strong id="uni-area-privada">26,8 M²</strong></div>
-              <div class="uni-area-fila"><span>Terraza:</span><strong id="uni-area-terraza">5,7 M²</strong></div>
-            </div>
-            <div class="uni-acciones">
-              <a href="#contacto" class="btn-primario" id="btn-cotizar-tipo">Cotizar Tipo A</a>
-              <button type="button" class="btn-secundario" id="btn-ver-en-planta">Ubicar en planta del piso</button>
-            </div>
-          </div>
-          <div class="uni-visor">
-            <div class="uni-visor-tabs">
-              <button type="button" class="btn-vista-uni activo" id="btn-vista-plano">Plano arquitectónico</button>
-              <button type="button" class="btn-vista-uni" id="btn-vista-renders">Renders interiores</button>
-            </div>
-            <div class="uni-marco-imagen" title="Clic para ampliar imagen">
-              <img id="uni-imagen-principal" src="assets/img/plano-tipo-a.webp" alt="Plano arquitectónico de la tipología" width="1100" height="950">
-            </div>
-            <div class="uni-miniaturas-render" id="uni-miniaturas" hidden></div>
-          </div>
-        </div>
-        <div class="uni-barra-tipos" id="uni-barra-tipos" role="tablist" aria-label="Seleccionar tipología"></div>
       </div>
     </section>
     <section class="zonas-seccion" id="zonas-comunes" aria-label="Zonas comunes">
@@ -254,7 +243,6 @@
         <h4>Explorar</h4>
         <ul class="pie-enlaces">
           <li><a href="#inicio">Disponibilidad por pisos</a></li>
-          <li><a href="#unidades">Tipologías y áreas</a></li>
           <li><a href="#zonas-comunes">3 niveles de amenidades</a></li>
           <li><a href="#ubicacion">Ubicación y cercanías</a></li>
         </ul>
@@ -281,6 +269,6 @@
       <path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01Zm-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"/>
     </svg>
   </a>
-  <script type="module" src="logic/App.js"></script>
+  <script type="module" src="logic/App.js?v=20261203j"></script>
 </body>
 </html>

@@ -1,6 +1,24 @@
-import { InicializarUnidades } from './Unidades.js';
+import { InicializarUnidades } from './Unidades.js?v=20261203j';
 import { InicializarSecciones } from './Secciones.js';
-import { initFachadaHero } from './fachada-hero.js';
+import { initFachadaHero } from './fachada-hero.js?v=20261203j';
+import { iniciarLogoDinamico } from '../../../js/logo-navbar.js';
+
+function ajustarRetornoPortafolio() {
+  if (!document.referrer) return;
+
+  let origen;
+  try {
+    origen = new URL(document.referrer);
+  } catch {
+    return;
+  }
+
+  if (!/\/proyectos\/(?:index\.html)?$/.test(origen.pathname)) return;
+
+  document.querySelectorAll('.fp-btn-portafolio[href], .fachada-volver-flotante[href]').forEach((enlace) => {
+    enlace.setAttribute('href', '../index.html');
+  });
+}
 
 function configurarNavegacionYLightbox() {
   const cabecera = document.getElementById('cabecera');
@@ -76,6 +94,7 @@ function configurarNavegacionYLightbox() {
 }
 
 async function iniciarAplicacion() {
+  ajustarRetornoPortafolio();
   const { abrirLightbox } = configurarNavegacionYLightbox();
 
   try {
@@ -83,14 +102,26 @@ async function iniciarAplicacion() {
     if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
     const datos = await respuesta.json();
 
+    iniciarLogoDinamico({
+      imagen: document.querySelector('.logo-ps img'),
+      enlace: document.querySelector('.logo-ps'),
+      rutaBase: '../../assets/logos/',
+      proyecto: datos.proyecto,
+      secciones: {
+        inicio: null,
+        unidades: null,
+        'zonas-comunes': null,
+        ubicacion: null,
+        proyecto: 'constructora-ospina',
+        contacto: null
+      }
+    });
+
     let fachadaHeroApi = null;
     const seccionesApi = InicializarSecciones(datos, abrirLightbox);
 
     const unidadesApi = InicializarUnidades(datos, {
       abrirLightbox,
-      verTipologiaEnPlanta(idTipo) {
-        if (fachadaHeroApi) fachadaHeroApi.resaltarTipologia(idTipo);
-      },
       alCambiarContextoInteres(textoInteres) {
         seccionesApi.actualizarInteres(textoInteres);
       }
@@ -99,10 +130,12 @@ async function iniciarAplicacion() {
     fachadaHeroApi = initFachadaHero(datos, {
       abrirLightbox,
       onQuote(info) {
-        seccionesApi.actualizarInteres(`Torre ${info.torre} · Apto ${info.numero} (Piso ${info.piso} · ${info.tipologia.titulo})`);
+        const tipo = info.tipologia ? info.tipologia.titulo : 'Tipología por confirmar';
+        seccionesApi.actualizarInteres(`Torre ${info.torre} · Suite ${info.suite} · Piso ${info.piso} (${tipo})`);
         document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
       },
       onViewUnit(info) {
+        if (fachadaHeroApi) fachadaHeroApi.mostrarInfoUnidad(info);
         unidadesApi.mostrarUnidadEspecifica(info);
       },
       onOpenAmenity(idNivel) {

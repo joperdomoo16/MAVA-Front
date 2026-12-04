@@ -213,6 +213,8 @@
 .fp-btn.primario:hover { background: #3A5E2C; transform: translateY(-1px); }
 .fp-btn.secundario { background: transparent; color: #29471E; }
 .fp-btn.secundario:hover { background: rgba(41, 71, 30, 0.07); }
+.fp-btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.fp-btn[disabled]:hover { background: transparent; transform: none; }
 .fp-nota { margin: 14px 0 0; font-size: 11px; font-weight: 400; line-height: 1.45; color: #6B6660; }
 
 .fachada-escenario { display: flex; align-items: center; width: 100%; min-width: 0; }
@@ -330,7 +332,8 @@
   margin-bottom: 14px;
 }
 
-#hero-planta-titulo { font-size: 14px; font-weight: 600; color: #29471E; }
+#hero-planta-titulo,
+#hero-unidad-titulo { font-size: 14px; font-weight: 600; color: #29471E; }
 
 .planta-marco-svg {
   position: relative;
@@ -342,6 +345,23 @@
 }
 
 .planta-marco-svg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.planta-marco-svg img[hidden] { display: none; }
+.planta-pendiente {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 32px;
+  text-align: center;
+  background: #FAF6F0;
+  color: #29471E;
+}
+.planta-pendiente[hidden] { display: none; }
+.planta-pendiente strong { font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.planta-pendiente span { max-width: 480px; font-size: 13px; line-height: 1.5; color: #6B6258; }
 .planta-unidad { cursor: pointer; transition: opacity 0.2s ease; }
 .planta-unidad:focus { outline: none; }
 .planta-unidad.atenuada { opacity: 0.22; pointer-events: none; }
@@ -354,6 +374,33 @@
 .planta-unidad rect { fill: rgba(32, 24, 21, 0.85); }
 .planta-unidad.activo rect { fill: #29471E; stroke: #B79071; stroke-width: 1.5; }
 .planta-unidad text { fill: #FFFFFF; font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+
+/* Vista de la tipología dentro del hero */
+.unidad-escenario { padding: 18px; }
+.unidad-grid-hero {
+  grid-template-columns: minmax(250px, 0.9fr) 1.1fr;
+  gap: clamp(18px, 2.4vw, 32px);
+  align-items: start;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+.unidad-grid-hero .uni-titulo { font-size: clamp(26px, 2.3vw, 38px); margin-bottom: 4px; }
+.unidad-grid-hero .uni-subtitulo { margin-bottom: 16px; }
+.unidad-grid-hero .uni-lista-espacios { gap: 6px; margin-bottom: 18px; }
+.unidad-grid-hero .uni-lista-espacios li { font-size: 13.5px; }
+.unidad-grid-hero .uni-cuadro-areas { padding: 12px 14px; margin-bottom: 18px; }
+.unidad-grid-hero .uni-marco-imagen { min-height: 340px; }
+.unidad-grid-hero .uni-marco-imagen img { max-height: 430px; }
+.unidad-escenario .uni-barra-tipos { margin-top: 18px; }
+
+@media (max-width: 1180px) {
+  .unidad-grid-hero { grid-template-columns: 1fr; }
+  .unidad-grid-hero .uni-marco-imagen { min-height: 280px; }
+  .unidad-grid-hero .uni-marco-imagen img { max-height: 360px; }
+}
 
 @media (min-width: 1024px) and (max-width: 1220px) {
   .hero-fachada.panel-abierto .hero-fachada-grid { grid-template-columns: 350px minmax(0, 1fr); }

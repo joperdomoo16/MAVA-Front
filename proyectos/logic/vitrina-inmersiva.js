@@ -1,8 +1,12 @@
+import { iniciarLogoDinamico } from '../../js/logo-navbar.js';
+
 const portafolio = [
   {
     id: 'playa-salguero',
+    logo: 'playa-salguero',
     nombre: 'MAVA Playa Salguero',
     sub: 'Playa Salguero · Santa Marta',
+    territorio: 'Santa Marta',
     estado: 'En venta · 2 Torres · 23 Pisos',
     imagen: 'playa-salguero/assets/img/fachada-frontal.webp',
     href: 'playa-salguero/index.html',
@@ -10,8 +14,10 @@ const portafolio = [
   },
   {
     id: 'mava-bogota',
+    logo: 'mava-92',
     nombre: 'MAVA 92 · Bogotá',
     sub: 'Chicó · Bogotá D.C.',
+    territorio: 'Bogotá D.C.',
     estado: 'Próximamente',
     imagen: 'playa-salguero/assets/img/fachada-esquina.webp',
     href: 'playa-salguero/index.html#contacto',
@@ -19,8 +25,10 @@ const portafolio = [
   },
   {
     id: 'mava-medellin',
+    logo: 'altos-de-la-frontera',
     nombre: 'Altos de la Frontera',
     sub: 'El Poblado · Medellín',
+    territorio: 'Medellín',
     estado: 'Próximamente',
     imagen: 'playa-salguero/assets/img/zona-rooftop-piscina.webp',
     href: 'playa-salguero/index.html#contacto',
@@ -32,8 +40,10 @@ const lanzamientos = ['MAVA Bogotá', 'MAVA Medellín', 'MAVA Cartagena', 'Lanza
 
 export function initVitrinaInmersiva() {
   const imgEl = document.getElementById('vitrina-fondo');
+  const logoEl = document.getElementById('vitrina-logo');
   const tituloEl = document.getElementById('vitrina-titulo');
   const subEl = document.getElementById('vitrina-sub');
+  const territorioEl = document.getElementById('vitrina-territorio');
   const estadoEl = document.getElementById('vitrina-estado');
   const ctaEl = document.getElementById('btn-explorar-pisos');
   const prevNombreEl = document.getElementById('vitrina-prev-nombre');
@@ -45,6 +55,13 @@ export function initVitrinaInmersiva() {
   const btnLanzNext = document.getElementById('btn-lanz-next');
 
   if (!imgEl || !tituloEl || !ctaEl) return;
+
+  const logoApi = iniciarLogoDinamico({
+    imagen: logoEl,
+    subtitulo: subEl,
+    rutaBase: '../assets/logos/',
+    proyecto: { slug: 'playa-salguero', nombre: 'MAVA Playa Salguero' }
+  });
 
   let indiceProyecto = 0;
   let indiceLanzamiento = 0;
@@ -58,8 +75,10 @@ export function initVitrinaInmersiva() {
 
     imgEl.src = slide.imagen;
     imgEl.alt = `Fachada de ${slide.nombre}`;
+    logoApi?.cambiarProyecto(slide.logo);
     tituloEl.textContent = slide.nombre;
-    subEl.textContent = slide.sub;
+    if (subEl) subEl.textContent = slide.sub;
+    if (territorioEl) territorioEl.textContent = slide.territorio || '';
     estadoEl.textContent = slide.estado;
     prevNombreEl.textContent = prevSlide.nombre;
     nextNombreEl.textContent = nextSlide.nombre;

@@ -45,29 +45,17 @@ body {
 }
 
 .vitrina-marca {
-  background: rgba(32, 24, 21, 0.56);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(183, 144, 113, 0.45);
-  border-radius: 16px;
-  padding: 12px 18px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  align-items: flex-start;
+  gap: 7px;
+  filter: drop-shadow(0 3px 14px rgba(0, 0, 0, 0.55));
 }
 
-.vitrina-marca svg {
-  width: 120px;
-  height: 28px;
+.vitrina-marca img {
+  width: clamp(190px, 20vw, 250px);
+  height: auto;
   display: block;
-}
-
-.vitrina-marca span {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: #B79071;
 }
 
 .vitrina-lanzamientos {
@@ -146,13 +134,23 @@ body {
 }
 
 .vitrina-titulo {
-  margin: 0 0 20px;
+  margin: 0 0 8px;
   font-family: 'Montserrat', sans-serif;
   font-size: clamp(30px, 4.4vw, 56px);
   font-weight: 600;
   line-height: 1.06;
   color: #FFFFFF;
   text-shadow: 0 4px 20px rgba(32, 24, 21, 0.45);
+}
+
+.vitrina-territorio {
+  margin: 0 0 22px;
+  font-size: clamp(12px, 1.15vw, 15px);
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  text-shadow: 0 2px 12px rgba(32, 24, 21, 0.65);
 }
 
 .vitrina-cta {
@@ -237,6 +235,7 @@ body {
 }
 
 @media (max-width: 639px) {
+  .vitrina-marca img { width: 168px; }
   .vitrina-lanz-info { min-width: 112px; }
   .vitrina-nav-btn { padding: 10px 12px; gap: 8px; }
   .vitrina-nav-btn strong { font-size: 11.5px; }
