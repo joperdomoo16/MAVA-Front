@@ -1,8 +1,8 @@
-import { createFachadaPanel } from './fachada-panel.js?v=20261205p';
-import { renderPlantaSvg } from './fachada-planta.js?v=20261205p';
-import { enlazarSotanos } from './fachada-sotanos.js?v=20261205p';
-import { nombrePiso, numeroSuite, obtenerConfigTorre, obtenerPlantilla, tieneTipologias } from './unidades-torre.js?v=20261205p';
-import { rutaSegura } from './texto-seguro.js?v=20261205p';
+import { createFachadaPanel } from './fachada-panel.js?v=20261205u';
+import { renderPlantaSvg } from './fachada-planta.js?v=20261205u';
+import { enlazarSotanos } from './fachada-sotanos.js?v=20261205u';
+import { nombrePiso, numeroSuite, obtenerConfigTorre, obtenerPlantilla, tieneTipologias } from './unidades-torre.js?v=20261205u';
+import { rutaSegura } from './texto-seguro.js?v=20261205u';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const TEXTO_BASE = 'Pasa el cursor o toca un piso';

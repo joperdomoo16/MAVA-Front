@@ -1,10 +1,10 @@
-import { InicializarUnidades } from './Unidades.js?v=20261205p';
-import { InicializarSecciones } from './Secciones.js?v=20261205p';
-import { initFachadaHero } from './fachada-hero.js?v=20261205p';
-import { iniciarLlegadaCinematica } from './llegada-cinematica.js?v=20261205p';
-import { iniciarCabeceraInmersiva } from './cabecera-inmersiva.js?v=20261205p';
-import { iniciarRevelado } from './revelado.js?v=20261205p';
-import { rutaSegura } from './texto-seguro.js?v=20261205p';
+import { InicializarUnidades } from './Unidades.js?v=20261205u';
+import { InicializarSecciones } from './Secciones.js?v=20261205u';
+import { initFachadaHero } from './fachada-hero.js?v=20261205u';
+import { iniciarLlegadaCinematica } from './llegada-cinematica.js?v=20261205u';
+import { iniciarCabeceraInmersiva } from './cabecera-inmersiva.js?v=20261205u';
+import { iniciarRevelado } from './revelado.js?v=20261205u';
+import { rutaSegura } from './texto-seguro.js?v=20261205u';
 
 const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
 const movimientoReducido = matchMedia('(prefers-reduced-motion: reduce)');
@@ -103,7 +103,7 @@ async function iniciarAplicacion() {
   const { abrirLightbox } = configurarNavegacionYLightbox();
 
   try {
-    const respuesta = await fetch('./datos/proyecto.json?v=20261205p');
+    const respuesta = await fetch('./datos/proyecto.json?v=20261205u');
     if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
     const datos = await respuesta.json();
 

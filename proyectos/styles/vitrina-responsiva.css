@@ -63,6 +63,16 @@
     left: 6vw;
     width: 88vw;
   }
+
+  .vitrina-escenario ~ .asistente {
+    --asistente-tam: 54px;
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(8px, env(safe-area-inset-bottom));
+  }
+
+  .vitrina-escenario ~ .asistente .asistente-texto {
+    padding-block: 8px;
+  }
 }
 
 @media (max-width: 959px) and (max-height: 700px) {
@@ -74,6 +84,14 @@
 }
 
 @media (max-width: 480px) {
+  .vitrina-barra {
+    gap: var(--espacio-2);
+  }
+
+  .lanzamientos {
+    flex: none;
+  }
+
   .barra-volver .micro-etiqueta {
     position: absolute;
     width: 1px;
@@ -95,7 +113,8 @@
 
   .lanz-eyebrow {
     font-size: 0.5625rem;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.12em;
+    white-space: nowrap;
   }
 
   .lanz-ventana {
@@ -105,12 +124,32 @@
   .proyecto-accion {
     min-width: 0;
   }
+
+  .proyecto-pie {
+    padding-inline: var(--margen-pagina);
+  }
+
+  .proyecto-dato {
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 10px;
+    row-gap: 2px;
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+  }
+
+  .proyecto-dato > span {
+    white-space: nowrap;
+  }
 }
 
 @media (max-width: 359px) {
+  .vitrina-escenario {
+    --margen-pagina: 14px;
+  }
+
   .lanz-eyebrow {
-    letter-spacing: 0.08em;
-    white-space: nowrap;
+    letter-spacing: 0.06em;
   }
 
   .lanz-texto {

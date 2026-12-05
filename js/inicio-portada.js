@@ -1,5 +1,5 @@
-import { emitir } from '../proyectos/logic/bus-vitrina.js?v=20261205p';
-import { dosFrames, esperar, precargarImagen } from '../proyectos/logic/coreografia.js?v=20261205p';
+import { emitir } from '../proyectos/logic/bus-vitrina.js?v=20261205u';
+import { dosFrames, esperar, precargarImagen } from '../proyectos/logic/coreografia.js?v=20261205u';
 
 const umbralVisible = 0.16;
 

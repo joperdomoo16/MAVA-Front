@@ -25,6 +25,16 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
+main {
+  overflow-x: clip;
+}
+
+@supports not (overflow-x: clip) {
+  main {
+    overflow-x: hidden;
+  }
+}
+
 img,
 svg,
 video {

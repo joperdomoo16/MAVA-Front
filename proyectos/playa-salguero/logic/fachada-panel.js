@@ -1,5 +1,5 @@
-import { nombrePiso, numeroSuite, obtenerConfigTorre, obtenerPlantilla } from './unidades-torre.js?v=20261205p';
-import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205p';
+import { nombrePiso, numeroSuite, obtenerConfigTorre, obtenerPlantilla } from './unidades-torre.js?v=20261205u';
+import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205u';
 
 const etiquetasEstado = {
   disponible: 'Disponible',

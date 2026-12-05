@@ -340,6 +340,16 @@ body:has(.hero-fachada.panel-abierto) .asistente[data-compacto] {
   }
 }
 
+@media (max-width: 1023px) and (orientation: landscape) {
+  .hero-fachada .fachada-torre-tag {
+    bottom: 8px;
+    padding: 4px 10px;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .fachada-ambiente img,
   .fachada-ficha,

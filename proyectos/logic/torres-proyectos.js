@@ -1,5 +1,5 @@
-import { emitir, escuchar } from './bus-vitrina.js?v=20261205p';
-import { dosFrames, esperar, esperarTransicion, movimientoReducido } from './coreografia.js?v=20261205p';
+import { emitir, escuchar } from './bus-vitrina.js?v=20261205u';
+import { dosFrames, esperar, esperarTransicion, movimientoReducido } from './coreografia.js?v=20261205u';
 
 const consultaAmplia = matchMedia('(min-width: 960px)');
 const umbralDeslizar = 44;

@@ -1,5 +1,5 @@
-import { escuchar } from './bus-vitrina.js?v=20261205p';
-import { movimientoReducido } from './coreografia.js?v=20261205p';
+import { escuchar } from './bus-vitrina.js?v=20261205u';
+import { movimientoReducido } from './coreografia.js?v=20261205u';
 
 export function crearParalaje({ escenario, capas, luz }) {
   const punteroFino = matchMedia('(hover: hover) and (pointer: fine)');
