@@ -1,0 +1,96 @@
+@keyframes cinta {
+  to {
+    translate: -50% 0;
+  }
+}
+
+.lanzamientos-seccion {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: clamp(560px, 88svh, 900px);
+  padding: var(--seccion-vertical) var(--margen-pagina);
+  overflow: hidden;
+}
+
+.cinta {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(20px, 6svh, 72px);
+  pointer-events: none;
+}
+
+.cinta-fila {
+  display: flex;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+}
+
+.cinta-pista {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: clamp(28px, 4vw, 72px);
+  padding-right: clamp(28px, 4vw, 72px);
+  animation: cinta 52s var(--curva-continua) infinite;
+  will-change: translate;
+}
+
+.cinta-fila[data-inversa] .cinta-pista {
+  animation-direction: reverse;
+  animation-duration: 64s;
+}
+
+.cinta-nombre {
+  font-size: var(--texto-gigante);
+  font-weight: var(--peso-titular);
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  color: transparent;
+  background: linear-gradient(180deg, var(--color-marfil) 0%, var(--color-arena-clara) 52%, var(--color-arena) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  opacity: 0.86;
+}
+
+.cinta-fila[data-inversa] .cinta-nombre {
+  background: none;
+  -webkit-text-stroke: 1px var(--color-arena-60);
+  opacity: 1;
+}
+
+.cinta-separador {
+  flex: none;
+  width: 0.16em;
+  height: 0.16em;
+  font-size: var(--texto-gigante);
+  border: 1px solid var(--color-arena-60);
+  rotate: 45deg;
+}
+
+.lanzamientos-panel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: var(--espacio-5);
+  max-width: 36rem;
+  padding: clamp(36px, 5vw, 64px) clamp(28px, 5vw, 72px);
+  text-align: center;
+  border-radius: var(--radio-tarjeta);
+  background: rgba(25, 21, 19, 0.56);
+  -webkit-backdrop-filter: blur(26px) saturate(140%);
+  backdrop-filter: blur(26px) saturate(140%);
+  box-shadow: inset 0 0 0 1px var(--color-marfil-08), var(--sombra-tarjeta);
+}
+
+.lanzamientos-titulo {
+  margin-bottom: var(--espacio-3);
+}

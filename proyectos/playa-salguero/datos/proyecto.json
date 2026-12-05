@@ -10,978 +10,417 @@
     "sector": "Playa Salguero",
     "logoSvg": "../../assets/logos/mava-playa-salguero.svg",
     "pisosTotales": 23,
-    "pisosResidenciales": [
-      6,
-      22
-    ],
+    "pisosResidenciales": [6, 23],
     "rangoAreas": "32 m² a 93 m²",
     "amenidadesM2": "3.000 m² aprox.",
-    "nivelesAmenidades": "Piso 4, Piso 5 y Terraza Rooftop",
+    "nivelesAmenidades": "Piso 4, piso 5 de la Torre 2 y terrazas de ambas torres",
     "whatsapp": "573000000000",
-    "notaLegal": "Las imágenes, planos ambientados y renders son representaciones artísticas de referencia. Las áreas construidas, áreas privadas, áreas de terraza, distribución por pisos, disponibilidad y condiciones comerciales están sujetas a validación con la ficha técnica vigente. El constructor podrá realizar ajustes técnicos o arquitectónicos conforme a la normativa aplicable.",
+    "notaLegal": "Las imágenes, planos ambientados y renders son representaciones artísticas de referencia. Las áreas construidas, áreas privadas, áreas de balcón, distribución por pisos, disponibilidad y condiciones comerciales están sujetas a validación con la ficha técnica vigente. El constructor podrá realizar ajustes técnicos o arquitectónicos conforme a la normativa aplicable.",
     "torres": 2,
     "torresNombres": {
       "1": "Torre 1",
       "2": "Torre 2"
+    },
+    "terraza": true,
+    "parqueaderos": 115,
+    "depositos": 136,
+    "locales": {
+      "total": 4,
+      "porCalle": 2,
+      "areaMinima": "36,52",
+      "areaMaxima": "91,41"
     }
   },
   "pisosFachada": [
     {
+      "id": "T2-TZ",
+      "torre": 2,
+      "piso": 24,
+      "rotulo": "Terraza",
+      "tipo": "amenidad",
+      "nivelAmenidad": "terraza-t2",
+      "etiqueta": "Torre 2 · Terraza · 2 piscinas y zona de descanso",
+      "resumen": "Dos piscinas y una zona de descanso en la cubierta de la Torre 2.",
+      "pts": [[218, 12], [487, 12], [486.9, 47], [216, 47]]
+    },
+    {
+      "id": "T1-TZ",
+      "torre": 1,
+      "piso": 24,
+      "rotulo": "Terraza",
+      "tipo": "amenidad",
+      "nivelAmenidad": "terraza-t1",
+      "etiqueta": "Torre 1 · Terraza · Piscina larga, jacuzzis y BBQ",
+      "resumen": "Piscina larga, zona de jacuzzis y área BBQ en la cubierta de la Torre 1.",
+      "pts": [[543, 12], [811, 12], [813, 47], [543.2, 47]]
+    },
+    {
       "id": "T2-P23",
       "torre": 2,
       "piso": 23,
-      "tipo": "amenidad",
-      "nivelAmenidad": "rooftop",
-      "etiqueta": "TORRE 2 · TERRAZA ROOFTOP · PISO 23",
-      "resumen": "Piscinas panorámicas, jacuzzis, bar lounge, zona BBQ y solárium frente al mar Caribe",
-      "pts": [
-        [
-          218,
-          22
-        ],
-        [
-          487.0,
-          22
-        ],
-        [
-          486.9,
-          47
-        ],
-        [
-          216,
-          47
-        ]
-      ]
+      "tipo": "residencial",
+      "etiqueta": "Torre 2 · Piso 23",
+      "pts": [[216, 47], [486.9, 47], [486.7, 72.5], [212.4, 72.5]]
     },
     {
       "id": "T1-P23",
       "torre": 1,
       "piso": 23,
-      "tipo": "amenidad",
-      "nivelAmenidad": "rooftop",
-      "etiqueta": "TORRE 1 · TERRAZA ROOFTOP · PISO 23",
-      "resumen": "Piscinas panorámicas, jacuzzis, bar lounge, zona BBQ y solárium frente al mar Caribe",
-      "pts": [
-        [
-          543.0,
-          22
-        ],
-        [
-          811,
-          22
-        ],
-        [
-          813,
-          47
-        ],
-        [
-          543.2,
-          47
-        ]
-      ]
+      "tipo": "residencial",
+      "etiqueta": "Torre 1 · Piso 23",
+      "pts": [[543.2, 47], [813, 47], [816.8, 72.5], [543.4, 72.5]]
     },
     {
       "id": "T2-P22",
       "torre": 2,
       "piso": 22,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 22",
-      "pts": [
-        [
-          216.0,
-          47
-        ],
-        [
-          486.9,
-          47
-        ],
-        [
-          486.7,
-          74
-        ],
-        [
-          212.2,
-          74
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 22",
+      "pts": [[212.4, 72.5], [486.7, 72.5], [486.6, 98.9], [208.6, 98.9]]
     },
     {
       "id": "T1-P22",
       "torre": 1,
       "piso": 22,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 22",
-      "pts": [
-        [
-          543.2,
-          47
-        ],
-        [
-          813.0,
-          47
-        ],
-        [
-          817.0,
-          74
-        ],
-        [
-          543.4,
-          74
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 22",
+      "pts": [[543.4, 72.5], [816.8, 72.5], [820.6, 98.9], [543.6, 98.9]]
     },
     {
       "id": "T2-P21",
       "torre": 2,
       "piso": 21,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 21",
-      "pts": [
-        [
-          212.2,
-          74
-        ],
-        [
-          486.7,
-          74
-        ],
-        [
-          486.6,
-          102
-        ],
-        [
-          208.2,
-          102
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 21",
+      "pts": [[208.6, 98.9], [486.6, 98.9], [486.4, 125.3], [205, 125.3]]
     },
     {
       "id": "T1-P21",
       "torre": 1,
       "piso": 21,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 21",
-      "pts": [
-        [
-          543.4,
-          74
-        ],
-        [
-          817.0,
-          74
-        ],
-        [
-          821.1,
-          102
-        ],
-        [
-          543.6,
-          102
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 21",
+      "pts": [[543.6, 98.9], [820.6, 98.9], [824.5, 125.3], [543.8, 125.3]]
     },
     {
       "id": "T2-P20",
       "torre": 2,
       "piso": 20,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 20",
-      "pts": [
-        [
-          208.2,
-          102
-        ],
-        [
-          486.6,
-          102
-        ],
-        [
-          486.4,
-          130
-        ],
-        [
-          204.3,
-          130
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 20",
+      "pts": [[205, 125.3], [486.4, 125.3], [486.3, 152.6], [201, 152.6]]
     },
     {
       "id": "T1-P20",
       "torre": 1,
       "piso": 20,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 20",
-      "pts": [
-        [
-          543.6,
-          102
-        ],
-        [
-          821.1,
-          102
-        ],
-        [
-          825.2,
-          130
-        ],
-        [
-          543.8,
-          130
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 20",
+      "pts": [[543.8, 125.3], [824.5, 125.3], [828.5, 152.6], [544, 152.6]]
     },
     {
       "id": "T2-P19",
       "torre": 2,
       "piso": 19,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 19",
-      "pts": [
-        [
-          204.3,
-          130
-        ],
-        [
-          486.4,
-          130
-        ],
-        [
-          486.3,
-          159
-        ],
-        [
-          200.1,
-          159
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 19",
+      "pts": [[201, 152.6], [486.3, 152.6], [486.2, 179.9], [197.1, 179.9]]
     },
     {
       "id": "T1-P19",
       "torre": 1,
       "piso": 19,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 19",
-      "pts": [
-        [
-          543.8,
-          130
-        ],
-        [
-          825.2,
-          130
-        ],
-        [
-          829.5,
-          159
-        ],
-        [
-          544.0,
-          159
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 19",
+      "pts": [[544, 152.6], [828.5, 152.6], [832.5, 179.9], [544.1, 179.9]]
     },
     {
       "id": "T2-P18",
       "torre": 2,
       "piso": 18,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 18",
-      "pts": [
-        [
-          200.1,
-          159
-        ],
-        [
-          486.3,
-          159
-        ],
-        [
-          486.1,
-          188
-        ],
-        [
-          196.0,
-          188
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 18",
+      "pts": [[197.1, 179.9], [486.2, 179.9], [486, 208], [193.2, 208]]
     },
     {
       "id": "T1-P18",
       "torre": 1,
       "piso": 18,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 18",
-      "pts": [
-        [
-          544.0,
-          159
-        ],
-        [
-          829.5,
-          159
-        ],
-        [
-          833.7,
-          188
-        ],
-        [
-          544.2,
-          188
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 18",
+      "pts": [[544.1, 179.9], [832.5, 179.9], [836.6, 208], [544.3, 208]]
     },
     {
       "id": "T2-P17",
       "torre": 2,
       "piso": 17,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 17",
-      "pts": [
-        [
-          196.0,
-          188
-        ],
-        [
-          486.1,
-          188
-        ],
-        [
-          486.0,
-          218
-        ],
-        [
-          191.8,
-          218
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 17",
+      "pts": [[193.2, 208], [486, 208], [485.9, 236.9], [189.1, 236.9]]
     },
     {
       "id": "T1-P17",
       "torre": 1,
       "piso": 17,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 17",
-      "pts": [
-        [
-          544.2,
-          188
-        ],
-        [
-          833.7,
-          188
-        ],
-        [
-          838.1,
-          218
-        ],
-        [
-          544.4,
-          218
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 17",
+      "pts": [[544.3, 208], [836.6, 208], [840.9, 236.9], [544.5, 236.9]]
     },
     {
       "id": "T2-P16",
       "torre": 2,
       "piso": 16,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 16",
-      "pts": [
-        [
-          191.8,
-          218
-        ],
-        [
-          486.0,
-          218
-        ],
-        [
-          485.8,
-          249
-        ],
-        [
-          187.4,
-          249
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 16",
+      "pts": [[189.1, 236.9], [485.9, 236.9], [485.7, 266.8], [184.9, 266.8]]
     },
     {
       "id": "T1-P16",
       "torre": 1,
       "piso": 16,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 16",
-      "pts": [
-        [
-          544.4,
-          218
-        ],
-        [
-          838.1,
-          218
-        ],
-        [
-          842.7,
-          249
-        ],
-        [
-          544.6,
-          249
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 16",
+      "pts": [[544.5, 236.9], [840.9, 236.9], [845.3, 266.8], [544.7, 266.8]]
     },
     {
       "id": "T2-P15",
       "torre": 2,
       "piso": 15,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 15",
-      "pts": [
-        [
-          187.4,
-          249
-        ],
-        [
-          485.8,
-          249
-        ],
-        [
-          485.7,
-          281
-        ],
-        [
-          182.9,
-          281
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 15",
+      "pts": [[184.9, 266.8], [485.7, 266.8], [485.6, 297], [180.6, 297]]
     },
     {
       "id": "T1-P15",
       "torre": 1,
       "piso": 15,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 15",
-      "pts": [
-        [
-          544.6,
-          249
-        ],
-        [
-          842.7,
-          249
-        ],
-        [
-          847.4,
-          281
-        ],
-        [
-          544.8,
-          281
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 15",
+      "pts": [[544.7, 266.8], [845.3, 266.8], [849.8, 297], [544.9, 297]]
     },
     {
       "id": "T2-P14",
       "torre": 2,
       "piso": 14,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 14",
-      "pts": [
-        [
-          182.9,
-          281
-        ],
-        [
-          485.7,
-          281
-        ],
-        [
-          485.5,
-          313
-        ],
-        [
-          178.3,
-          313
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 14",
+      "pts": [[180.6, 297], [485.6, 297], [485.4, 327.7], [176.3, 327.7]]
     },
     {
       "id": "T1-P14",
       "torre": 1,
       "piso": 14,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 14",
-      "pts": [
-        [
-          544.8,
-          281
-        ],
-        [
-          847.4,
-          281
-        ],
-        [
-          852.1,
-          313
-        ],
-        [
-          545.0,
-          313
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 14",
+      "pts": [[544.9, 297], [849.8, 297], [854.3, 327.7], [545.1, 327.7]]
     },
     {
       "id": "T2-P13",
       "torre": 2,
       "piso": 13,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 13",
-      "pts": [
-        [
-          178.3,
-          313
-        ],
-        [
-          485.5,
-          313
-        ],
-        [
-          485.3,
-          346
-        ],
-        [
-          173.7,
-          346
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 13",
+      "pts": [[176.3, 327.7], [485.4, 327.7], [485.2, 359.2], [171.8, 359.2]]
     },
     {
       "id": "T1-P13",
       "torre": 1,
       "piso": 13,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 13",
-      "pts": [
-        [
-          545.0,
-          313
-        ],
-        [
-          852.1,
-          313
-        ],
-        [
-          857.0,
-          346
-        ],
-        [
-          545.2,
-          346
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 13",
+      "pts": [[545.1, 327.7], [854.3, 327.7], [858.9, 359.2], [545.3, 359.2]]
     },
     {
       "id": "T2-P12",
       "torre": 2,
       "piso": 12,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 12",
-      "pts": [
-        [
-          173.7,
-          346
-        ],
-        [
-          485.3,
-          346
-        ],
-        [
-          485.1,
-          380
-        ],
-        [
-          168.9,
-          380
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 12",
+      "pts": [[171.8, 359.2], [485.2, 359.2], [485.1, 391.7], [167.2, 391.7]]
     },
     {
       "id": "T1-P12",
       "torre": 1,
       "piso": 12,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 12",
-      "pts": [
-        [
-          545.2,
-          346
-        ],
-        [
-          857.0,
-          346
-        ],
-        [
-          862.0,
-          380
-        ],
-        [
-          545.5,
-          380
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 12",
+      "pts": [[545.3, 359.2], [858.9, 359.2], [863.7, 391.7], [545.6, 391.7]]
     },
     {
       "id": "T2-P11",
       "torre": 2,
       "piso": 11,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 11",
-      "pts": [
-        [
-          168.9,
-          380
-        ],
-        [
-          485.1,
-          380
-        ],
-        [
-          485.0,
-          415
-        ],
-        [
-          163.9,
-          415
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 11",
+      "pts": [[167.2, 391.7], [485.1, 391.7], [484.9, 424.7], [162.5, 424.7]]
     },
     {
       "id": "T1-P11",
       "torre": 1,
       "piso": 11,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 11",
-      "pts": [
-        [
-          545.5,
-          380
-        ],
-        [
-          862.0,
-          380
-        ],
-        [
-          867.1,
-          415
-        ],
-        [
-          545.7,
-          415
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 11",
+      "pts": [[545.6, 391.7], [863.7, 391.7], [868.5, 424.7], [545.8, 424.7]]
     },
     {
       "id": "T2-P10",
       "torre": 2,
       "piso": 10,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 10",
-      "pts": [
-        [
-          163.9,
-          415
-        ],
-        [
-          485.0,
-          415
-        ],
-        [
-          484.8,
-          450
-        ],
-        [
-          159.0,
-          450
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 10",
+      "pts": [[162.5, 424.7], [484.9, 424.7], [484.8, 458], [157.9, 458]]
     },
     {
       "id": "T1-P10",
       "torre": 1,
       "piso": 10,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 10",
-      "pts": [
-        [
-          545.7,
-          415
-        ],
-        [
-          867.1,
-          415
-        ],
-        [
-          872.2,
-          450
-        ],
-        [
-          546.0,
-          450
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 10",
+      "pts": [[545.8, 424.7], [868.5, 424.7], [873.4, 458], [546, 458]]
     },
     {
       "id": "T2-P9",
       "torre": 2,
       "piso": 9,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 9",
-      "pts": [
-        [
-          159.0,
-          450
-        ],
-        [
-          484.8,
-          450
-        ],
-        [
-          484.6,
-          486
-        ],
-        [
-          153.9,
-          486
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 9",
+      "pts": [[157.9, 458], [484.8, 458], [484.6, 492], [153.1, 492]]
     },
     {
       "id": "T1-P9",
       "torre": 1,
       "piso": 9,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 9",
-      "pts": [
-        [
-          546.0,
-          450
-        ],
-        [
-          872.2,
-          450
-        ],
-        [
-          877.5,
-          486
-        ],
-        [
-          546.2,
-          486
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 9",
+      "pts": [[546, 458], [873.4, 458], [878.4, 492], [546.3, 492]]
     },
     {
       "id": "T2-P8",
       "torre": 2,
       "piso": 8,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 8",
-      "pts": [
-        [
-          153.9,
-          486
-        ],
-        [
-          484.6,
-          486
-        ],
-        [
-          484.4,
-          522
-        ],
-        [
-          148.8,
-          522
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 8",
+      "pts": [[153.1, 492], [484.6, 492], [484.4, 526.2], [148.2, 526.2]]
     },
     {
       "id": "T1-P8",
       "torre": 1,
       "piso": 8,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 8",
-      "pts": [
-        [
-          546.2,
-          486
-        ],
-        [
-          877.5,
-          486
-        ],
-        [
-          882.8,
-          522
-        ],
-        [
-          546.5,
-          522
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 8",
+      "pts": [[546.3, 492], [878.4, 492], [883.4, 526.2], [546.5, 526.2]]
     },
     {
       "id": "T2-P7",
       "torre": 2,
       "piso": 7,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 7",
-      "pts": [
-        [
-          148.8,
-          522
-        ],
-        [
-          484.4,
-          522
-        ],
-        [
-          484.2,
-          560
-        ],
-        [
-          143.4,
-          560
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 7",
+      "pts": [[148.2, 526.2], [484.4, 526.2], [484.2, 562.1], [143.1, 562.1]]
     },
     {
       "id": "T1-P7",
       "torre": 1,
       "piso": 7,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 7",
-      "pts": [
-        [
-          546.5,
-          522
-        ],
-        [
-          882.8,
-          522
-        ],
-        [
-          888.4,
-          560
-        ],
-        [
-          546.7,
-          560
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 7",
+      "pts": [[546.5, 526.2], [883.4, 526.2], [888.7, 562.1], [546.7, 562.1]]
     },
     {
       "id": "T2-P6",
       "torre": 2,
       "piso": 6,
       "tipo": "residencial",
-      "etiqueta": "TORRE 2 · PISO 6",
-      "pts": [
-        [
-          143.4,
-          560
-        ],
-        [
-          484.2,
-          560
-        ],
-        [
-          484.0,
-          598
-        ],
-        [
-          138.0,
-          598
-        ]
-      ]
+      "etiqueta": "Torre 2 · Piso 6",
+      "pts": [[143.1, 562.1], [484.2, 562.1], [484, 598], [138, 598]]
     },
     {
       "id": "T1-P6",
       "torre": 1,
       "piso": 6,
       "tipo": "residencial",
-      "etiqueta": "TORRE 1 · PISO 6",
-      "pts": [
-        [
-          546.7,
-          560
-        ],
-        [
-          888.4,
-          560
-        ],
-        [
-          894.0,
-          598
-        ],
-        [
-          547.0,
-          598
-        ]
-      ]
+      "etiqueta": "Torre 1 · Piso 6",
+      "pts": [[546.7, 562.1], [888.7, 562.1], [894, 598], [547, 598]]
     },
     {
-      "id": "P5",
-      "torre": null,
+      "id": "T2-P5",
+      "torre": 2,
       "piso": 5,
       "tipo": "amenidad",
-      "nivelAmenidad": "piso5",
-      "etiqueta": "PISO 5 · BIENESTAR Y COWORKING",
-      "resumen": "Coworking, gimnasio dotado, sauna, baño turco y zonas de bienestar",
-      "pts": [
-        [
-          138,
-          598
-        ],
-        [
-          894,
-          598
-        ],
-        [
-          898,
-          652
-        ],
-        [
-          128,
-          652
-        ]
-      ]
+      "nivelAmenidad": "piso5-t2",
+      "etiqueta": "Torre 2 · Piso 5 · Coworking, gimnasio y restaurante",
+      "resumen": "Coworking, gimnasio de 250 m² y restaurante.",
+      "pts": [[138, 598], [515, 598], [515, 652], [128, 652]]
     },
     {
-      "id": "P4",
-      "torre": null,
+      "id": "T1-P5",
+      "torre": 1,
+      "piso": 5,
+      "tipo": "residencial",
+      "etiqueta": "Torre 1 · Piso 5 · Suites 501 a 513",
+      "pts": [[515, 598], [894, 598], [898, 652], [515, 652]]
+    },
+    {
+      "id": "T2-P4",
+      "torre": 2,
       "piso": 4,
       "tipo": "amenidad",
-      "nivelAmenidad": "piso4",
-      "etiqueta": "PISO 4 · RECREACIÓN Y SOCIAL",
-      "resumen": "Zona BBQ piso 4, cinema, salón de juegos adultos, salón infantil y lavandería",
-      "pts": [
-        [
-          128,
-          652
-        ],
-        [
-          898,
-          652
-        ],
-        [
-          875,
-          718
-        ],
-        [
-          120,
-          718
-        ]
+      "nivelAmenidad": "piso4-t2",
+      "etiqueta": "Torre 2 · Piso 4 · Piscina, turco, sauna y jacuzzis",
+      "resumen": "Piscina, baño turco, sauna, circuito de duchas, asoleadoras, jacuzzis y mini-bar.",
+      "pts": [[128, 652], [515, 652], [515, 718], [120, 718]]
+    },
+    {
+      "id": "T1-P4",
+      "torre": 1,
+      "piso": 4,
+      "tipo": "amenidad",
+      "nivelAmenidad": "piso4-t1",
+      "etiqueta": "Torre 1 · Piso 4 · Cine, juegos y restaurante",
+      "resumen": "Cine, salones de juegos para niños y adultos y restaurante.",
+      "pts": [[515, 652], [898, 652], [875, 718], [515, 718]]
+    },
+    {
+      "id": "P1",
+      "torre": null,
+      "piso": 1,
+      "tipo": "plataforma",
+      "antetitulo": "Primer piso · Nivel de calle",
+      "etiqueta": "Piso 1 · Locales comerciales",
+      "titulo": "Locales comerciales",
+      "resumen": "Cuatro locales comerciales a nivel de calle, dos sobre cada vía, junto al acceso vehicular a los sótanos.",
+      "consulta": "Locales comerciales · Piso 1",
+      "cifras": [
+        {
+          "valor": "4",
+          "texto": "locales comerciales, 2 por cada calle"
+        },
+        {
+          "valor": "36,52 a 91,41 m²",
+          "texto": "área de los locales"
+        }
+      ],
+      "pts": [[88, 842], [893, 842], [895, 945], [86, 945]]
+    },
+    {
+      "id": "S",
+      "torre": null,
+      "piso": 0,
+      "tipo": "sotano",
+      "rotulo": "Sótanos",
+      "antetitulo": "Bajo el nivel de la calle",
+      "etiqueta": "Sótanos 1 a 3 · Parqueaderos",
+      "titulo": "Parqueaderos en sótanos",
+      "resumen": "Los 115 parqueaderos están en tres sótanos, con acceso vehicular desde el primer piso.",
+      "cifras": [
+        {
+          "valor": "115",
+          "texto": "parqueaderos en 3 sótanos"
+        },
+        {
+          "valor": "136",
+          "texto": "depósitos en total"
+        }
       ]
     }
   ],
@@ -992,374 +431,96 @@
         {
           "sufijo": "1",
           "tipo": "C",
-          "label": [
-            70,
-            210
-          ],
-          "pts": [
-            [
-              3,
-              4
-            ],
-            [
-              138,
-              4
-            ],
-            [
-              138,
-              408
-            ],
-            [
-              3,
-              408
-            ]
-          ]
+          "label": [70, 210],
+          "pts": [[3, 4], [138, 4], [138, 408], [3, 408]]
         },
         {
           "sufijo": "2",
           "tipo": "A",
-          "label": [
-            192,
-            210
-          ],
-          "pts": [
-            [
-              138,
-              4
-            ],
-            [
-              247,
-              4
-            ],
-            [
-              247,
-              408
-            ],
-            [
-              138,
-              408
-            ]
-          ]
+          "label": [192, 210],
+          "pts": [[138, 4], [247, 4], [247, 408], [138, 408]]
         },
         {
           "sufijo": "3",
           "tipo": "A",
-          "label": [
-            301,
-            210
-          ],
-          "pts": [
-            [
-              247,
-              4
-            ],
-            [
-              356,
-              4
-            ],
-            [
-              356,
-              408
-            ],
-            [
-              247,
-              408
-            ]
-          ]
+          "label": [301, 210],
+          "pts": [[247, 4], [356, 4], [356, 408], [247, 408]]
         },
         {
           "sufijo": "4",
           "tipo": "A",
-          "label": [
-            411,
-            210
-          ],
-          "pts": [
-            [
-              356,
-              4
-            ],
-            [
-              466,
-              4
-            ],
-            [
-              466,
-              408
-            ],
-            [
-              356,
-              408
-            ]
-          ]
+          "label": [411, 210],
+          "pts": [[356, 4], [466, 4], [466, 408], [356, 408]]
         },
         {
           "sufijo": "5",
           "tipo": "A",
-          "label": [
-            521,
-            210
-          ],
-          "pts": [
-            [
-              466,
-              4
-            ],
-            [
-              576,
-              4
-            ],
-            [
-              576,
-              408
-            ],
-            [
-              466,
-              408
-            ]
-          ]
+          "label": [521, 210],
+          "pts": [[466, 4], [576, 4], [576, 408], [466, 408]]
         },
         {
           "sufijo": "6",
           "tipo": "A",
-          "label": [
-            630,
-            210
-          ],
-          "pts": [
-            [
-              576,
-              4
-            ],
-            [
-              685,
-              4
-            ],
-            [
-              685,
-              408
-            ],
-            [
-              576,
-              408
-            ]
-          ]
+          "label": [630, 210],
+          "pts": [[576, 4], [685, 4], [685, 408], [576, 408]]
         },
         {
           "sufijo": "7",
           "tipo": "A1",
-          "label": [
-            740,
-            210
-          ],
-          "pts": [
-            [
-              685,
-              4
-            ],
-            [
-              796,
-              4
-            ],
-            [
-              796,
-              408
-            ],
-            [
-              685,
-              408
-            ]
-          ]
+          "label": [740, 210],
+          "pts": [[685, 4], [796, 4], [796, 408], [685, 408]]
         },
         {
           "sufijo": "8",
           "tipo": "E",
-          "label": [
-            896,
-            240
-          ],
-          "pts": [
-            [
-              796,
-              4
-            ],
-            [
-              997,
-              4
-            ],
-            [
-              997,
-              459
-            ],
-            [
-              796,
-              459
-            ]
-          ]
+          "label": [896, 240],
+          "pts": [[796, 4], [997, 4], [997, 459], [796, 459]]
         },
         {
           "sufijo": "9",
           "tipo": "F",
-          "label": [
-            855,
-            735
-          ],
-          "pts": [
-            [
-              796,
-              459
-            ],
-            [
-              997,
-              459
-            ],
-            [
-              997,
-              996
-            ],
-            [
-              758,
-              996
-            ],
-            [
-              758,
-              504
-            ],
-            [
-              796,
-              504
-            ]
-          ]
+          "label": [855, 735],
+          "pts": [[796, 459], [997, 459], [997, 996], [758, 996], [758, 504], [796, 504]]
         },
         {
           "sufijo": "10",
           "tipo": "B",
-          "label": [
-            703,
-            750
-          ],
-          "pts": [
-            [
-              649,
-              504
-            ],
-            [
-              758,
-              504
-            ],
-            [
-              758,
-              996
-            ],
-            [
-              649,
-              996
-            ]
-          ]
+          "label": [703, 750],
+          "pts": [[649, 504], [758, 504], [758, 996], [649, 996]]
         },
         {
           "sufijo": "11",
           "tipo": "D",
-          "label": [
-            535,
-            780
-          ],
-          "pts": [
-            [
-              566,
-              504
-            ],
-            [
-              649,
-              504
-            ],
-            [
-              649,
-              996
-            ],
-            [
-              351,
-              996
-            ],
-            [
-              351,
-              730
-            ],
-            [
-              433,
-              730
-            ],
-            [
-              433,
-              600
-            ],
-            [
-              566,
-              600
-            ]
-          ]
+          "label": [535, 780],
+          "pts": [[566, 504], [649, 504], [649, 996], [351, 996], [351, 730], [433, 730], [433, 600], [566, 600]]
         },
         {
           "sufijo": "12",
           "tipo": "B",
-          "label": [
-            296,
-            750
-          ],
-          "pts": [
-            [
-              242,
-              504
-            ],
-            [
-              351,
-              504
-            ],
-            [
-              351,
-              996
-            ],
-            [
-              242,
-              996
-            ]
-          ]
+          "label": [296, 750],
+          "pts": [[242, 504], [351, 504], [351, 996], [242, 996]]
         },
         {
           "sufijo": "13",
           "tipo": "G",
-          "label": [
-            122,
-            750
-          ],
-          "pts": [
-            [
-              3,
-              504
-            ],
-            [
-              242,
-              504
-            ],
-            [
-              242,
-              996
-            ],
-            [
-              3,
-              996
-            ]
-          ]
+          "label": [122, 750],
+          "pts": [[3, 504], [242, 504], [242, 996], [3, 996]],
+          "lockOff": true
         }
-      ]
+      ],
+      "pisos": [5, 23],
+      "notasPorPiso": {
+        "5": "Las suites del piso 5 tienen numeración propia, de la 501 a la 513."
+      }
     },
     "2": {
       "planta": null,
-      "nota": "Torre 2: distribución y tipologías en actualización. La numeración de suites avanza por piso: piso 6 → 14–24, piso 7 → 38–48, y así hasta el piso 22.",
+      "nota": "Torre 2: distribución y tipologías en actualización. La numeración de suites avanza por piso: piso 6 → 14–24, piso 7 → 38–48, y así hasta el piso 23.",
       "unidades": [
         {
           "sufijo": "14",
-          "tipo": null
+          "tipo": null,
+          "lockOff": true
         },
         {
           "sufijo": "15",
@@ -1401,15 +562,16 @@
           "sufijo": "24",
           "tipo": null
         }
-      ]
+      ],
+      "pisos": [6, 23]
     }
   },
   "tipologias": [
     {
       "id": "A",
-      "titulo": "TIPO A · 32 MT²",
-      "subtitulo": "APARTAESTUDIO CON TERRAZA Y JACUZZI",
-      "etiquetaCorta": "TIPO A - 1 AMBIENTE",
+      "titulo": "Tipo A · 32 m²",
+      "subtitulo": "Apartaestudio con balcón y jacuzzi",
+      "etiquetaCorta": "Tipo A · 1 ambiente",
       "alcobas": 1,
       "areaConstruida": "32,5",
       "areaPrivada": "26,8",
@@ -1417,7 +579,7 @@
       "espacios": [
         "1 Ambiente integrado",
         "1 Baño completo",
-        "Terraza privada con jacuzzi",
+        "Balcón con jacuzzi",
         "Zona social y escritorio",
         "Cocina abierta"
       ],
@@ -1430,9 +592,9 @@
     },
     {
       "id": "A1",
-      "titulo": "TIPO A1 · 35 MT²",
-      "subtitulo": "APARTAESTUDIO PLUS CON JACUZZI",
-      "etiquetaCorta": "TIPO A1 - 1 AMBIENTE",
+      "titulo": "Tipo A1 · 35 m²",
+      "subtitulo": "Apartaestudio plus con balcón y jacuzzi",
+      "etiquetaCorta": "Tipo A1 · 1 ambiente",
       "alcobas": 1,
       "areaConstruida": "35,0",
       "areaPrivada": "28,9",
@@ -1440,7 +602,7 @@
       "espacios": [
         "1 Ambiente amplio",
         "1 Baño completo",
-        "Terraza privada con jacuzzi",
+        "Balcón con jacuzzi",
         "Sala y barra funcional",
         "Cocina abierta"
       ],
@@ -1453,9 +615,9 @@
     },
     {
       "id": "B",
-      "titulo": "TIPO B · 37 MT²",
-      "subtitulo": "SUITE CONTEMPORÁNEA CON TERRAZA",
-      "etiquetaCorta": "TIPO B - 1 AMBIENTE",
+      "titulo": "Tipo B · 37 m²",
+      "subtitulo": "Suite contemporánea con balcón y jacuzzi",
+      "etiquetaCorta": "Tipo B · 1 ambiente",
       "alcobas": 1,
       "areaConstruida": "36,8",
       "areaPrivada": "30,4",
@@ -1463,7 +625,7 @@
       "espacios": [
         "1 Ambiente longitudinal",
         "1 Baño completo",
-        "Terraza con jacuzzi",
+        "Balcón con jacuzzi",
         "Sala y estación de trabajo",
         "Cocina lineal"
       ],
@@ -1476,9 +638,9 @@
     },
     {
       "id": "C",
-      "titulo": "TIPO C · 47 MT²",
-      "subtitulo": "SUITE ESQUINERA CON SALA Y JACUZZI",
-      "etiquetaCorta": "TIPO C - ESQUINERO",
+      "titulo": "Tipo C · 47 m²",
+      "subtitulo": "Suite esquinera con balcón y jacuzzi",
+      "etiquetaCorta": "Tipo C · esquinero",
       "alcobas": 1,
       "areaConstruida": "46,5",
       "areaPrivada": "38,2",
@@ -1486,7 +648,7 @@
       "espacios": [
         "Zona de alcoba amplia",
         "1 Baño independiente",
-        "Terraza esquinera con jacuzzi",
+        "Balcón esquinero con jacuzzi",
         "Sala de estar y escritorio",
         "Cocina en L"
       ],
@@ -1499,9 +661,9 @@
     },
     {
       "id": "D",
-      "titulo": "TIPO D · 72 MT²",
-      "subtitulo": "2 ALCOBAS CON BARRA AMERICANA Y JACUZZI",
-      "etiquetaCorta": "TIPO D - 2 ALCOBAS",
+      "titulo": "Tipo D · 72 m²",
+      "subtitulo": "Dos alcobas con barra, balcón y jacuzzi",
+      "etiquetaCorta": "Tipo D · 2 alcobas",
       "alcobas": 2,
       "areaConstruida": "72,0",
       "areaPrivada": "61,6",
@@ -1509,7 +671,7 @@
       "espacios": [
         "2 Alcobas (principal con baño)",
         "2 Baños completos",
-        "Terraza privada con jacuzzi",
+        "Balcón con jacuzzi",
         "Sala y comedor independiente",
         "Cocina abierta con barra"
       ],
@@ -1523,9 +685,9 @@
     },
     {
       "id": "E",
-      "titulo": "TIPO E · 76 MT²",
-      "subtitulo": "ESQUINERO 2 ALCOBAS Y GRAN ZONA SOCIAL",
-      "etiquetaCorta": "TIPO E - 2 ALCOBAS",
+      "titulo": "Tipo E · 76 m²",
+      "subtitulo": "Esquinero de dos alcobas con balcón y jacuzzi",
+      "etiquetaCorta": "Tipo E · 2 alcobas",
       "alcobas": 2,
       "areaConstruida": "76,0",
       "areaPrivada": "67,5",
@@ -1533,6 +695,7 @@
       "espacios": [
         "2 Alcobas con clóset",
         "2 Baños completos",
+        "Balcón con jacuzzi",
         "Ventanales esquineros panorámicos",
         "Sala en L y comedor de 6 puestos",
         "Cocina abierta con barra"
@@ -1547,9 +710,9 @@
     },
     {
       "id": "F",
-      "titulo": "TIPO F · 85 MT²",
-      "subtitulo": "ESQUINERO 2 ALCOBAS CON GRAN TERRAZA",
-      "etiquetaCorta": "TIPO F - 2 ALCOBAS",
+      "titulo": "Tipo F · 85 m²",
+      "subtitulo": "Esquinero de dos alcobas con gran balcón y jacuzzi",
+      "etiquetaCorta": "Tipo F · 2 alcobas",
       "alcobas": 2,
       "areaConstruida": "84,5",
       "areaPrivada": "71,2",
@@ -1557,7 +720,7 @@
       "espacios": [
         "2 Alcobas amplias",
         "2 Baños completos",
-        "Gran terraza con jacuzzi y asoleadoras",
+        "Gran balcón con jacuzzi y asoleadoras",
         "Sala y comedor de 6 puestos",
         "Cocina abierta con península"
       ],
@@ -1571,9 +734,9 @@
     },
     {
       "id": "G",
-      "titulo": "TIPO G · 93 MT²",
-      "subtitulo": "FAMILIAR ESQUINERO DE 3 ALCOBAS",
-      "etiquetaCorta": "TIPO G - 3 ALCOBAS",
+      "titulo": "Tipo G · 93 m²",
+      "subtitulo": "Familiar esquinero de tres alcobas con balcón y jacuzzi",
+      "etiquetaCorta": "Tipo G · 3 alcobas",
       "alcobas": 3,
       "areaConstruida": "93,0",
       "areaPrivada": "81,4",
@@ -1581,7 +744,7 @@
       "espacios": [
         "3 Alcobas con iluminación natural",
         "2 Baños completos",
-        "Terraza privada con jacuzzi",
+        "Balcón con jacuzzi",
         "Sala y comedor de 6 puestos",
         "Cocina abierta con barra"
       ],
@@ -2080,88 +1243,136 @@
     "corteIsometrico": "assets/img/terraza-corte.webp",
     "niveles": [
       {
-        "id": "rooftop",
-        "nombre": "Terraza Rooftop · Piso 23",
-        "descripcion": "Un mirador costero en lo más alto de la torre con piscinas, jacuzzis, solárium de asoleadoras, bar lounge y estaciones BBQ.",
+        "id": "terraza-t1",
+        "nombre": "Terraza · Torre 1",
+        "descripcion": "La cubierta de la Torre 1 reúne una piscina larga, una zona de jacuzzis y un área BBQ al aire libre.",
+        "amenidades": [
+          "Piscina larga",
+          "Zona de jacuzzis",
+          "Área BBQ"
+        ],
         "items": [
           {
-            "titulo": "Piscina y Solárium Rooftop",
-            "categoria": "Terraza",
+            "titulo": "Piscina larga",
+            "categoria": "Terraza · Torre 1",
             "imagen": "assets/img/zona-rooftop-piscina.webp"
           },
           {
-            "titulo": "Bar Lounge Panorámico",
-            "categoria": "Terraza",
-            "imagen": "assets/img/zona-lounge-terraza.webp"
-          },
-          {
-            "titulo": "Asoleadoras y Sky Bar",
-            "categoria": "Terraza",
-            "imagen": "assets/img/zona-rooftop-bar.webp"
-          },
-          {
-            "titulo": "Terraza BBQ y Piscina",
-            "categoria": "Terraza",
+            "titulo": "Área BBQ",
+            "categoria": "Terraza · Torre 1",
             "imagen": "assets/img/zona-rooftop-bbq.webp"
+          },
+          {
+            "titulo": "Planta ambientada de las terrazas",
+            "categoria": "Terrazas",
+            "imagen": "assets/img/terraza-corte.webp"
           }
         ]
       },
       {
-        "id": "piso5",
-        "nombre": "Bienestar y Productividad · Piso 5",
-        "descripcion": "Espacios diseñados para teletrabajar frente a la brisa marina, entrenar a diario y renovar energías con sauna y baño turco.",
+        "id": "terraza-t2",
+        "nombre": "Terraza · Torre 2",
+        "descripcion": "La cubierta de la Torre 2 tiene dos piscinas y una zona de descanso con vista al mar Caribe.",
+        "amenidades": [
+          "2 piscinas",
+          "Zona de descanso"
+        ],
         "items": [
           {
-            "titulo": "Sala de Coworking Principal",
-            "categoria": "Piso 5",
+            "titulo": "Piscinas",
+            "categoria": "Terraza · Torre 2",
+            "imagen": "assets/img/zona-rooftop-bar.webp"
+          },
+          {
+            "titulo": "Zona de descanso",
+            "categoria": "Terraza · Torre 2",
+            "imagen": "assets/img/zona-lounge-terraza.webp"
+          },
+          {
+            "titulo": "Planta ambientada de las terrazas",
+            "categoria": "Terrazas",
+            "imagen": "assets/img/terraza-corte.webp"
+          }
+        ]
+      },
+      {
+        "id": "piso5-t2",
+        "nombre": "Piso 5 · Torre 2",
+        "descripcion": "Un piso para trabajar y entrenar sin salir del edificio: coworking, gimnasio de 250 m² y restaurante.",
+        "amenidades": [
+          "Coworking",
+          "Gimnasio de 250 m²",
+          "Restaurante"
+        ],
+        "items": [
+          {
+            "titulo": "Coworking",
+            "categoria": "Piso 5 · Torre 2",
             "imagen": "assets/img/zona-coworking-1.webp"
           },
           {
-            "titulo": "Estaciones Colaborativas Coworking",
-            "categoria": "Piso 5",
+            "titulo": "Coworking · zona colaborativa",
+            "categoria": "Piso 5 · Torre 2",
             "imagen": "assets/img/zona-coworking-2.webp"
           },
           {
-            "titulo": "Gimnasio · Zona de Fuerza",
-            "categoria": "Piso 5",
+            "titulo": "Gimnasio · zona de fuerza",
+            "categoria": "Piso 5 · Torre 2",
             "imagen": "assets/img/zona-gimnasio-pesas.webp"
           },
           {
-            "titulo": "Gimnasio · Zona Cardio",
-            "categoria": "Piso 5",
+            "titulo": "Gimnasio · zona cardio",
+            "categoria": "Piso 5 · Torre 2",
             "imagen": "assets/img/zona-gimnasio-cardio.webp"
           }
         ]
       },
       {
-        "id": "piso4",
-        "nombre": "Encuentro y Recreación · Piso 4",
-        "descripcion": "Terrazas sociales con BBQ, sala de cine privada, salones de juegos para adultos y niños, y zona de lavandería.",
+        "id": "piso4-t1",
+        "nombre": "Piso 4 · Torre 1",
+        "descripcion": "Entretenimiento para toda la familia: cine, salones de juegos para niños y para adultos, y restaurante.",
+        "amenidades": [
+          "Cine",
+          "Salón de juegos para niños",
+          "Salón de juegos para adultos",
+          "Restaurante"
+        ],
         "items": [
           {
-            "titulo": "Terraza Social y BBQ · Piso 4",
-            "categoria": "Piso 4",
-            "imagen": "assets/img/zona-piso4-bbq.webp"
-          },
-          {
-            "titulo": "Sala de Cinema Privada",
-            "categoria": "Piso 4",
+            "titulo": "Cine",
+            "categoria": "Piso 4 · Torre 1",
             "imagen": "assets/img/zona-cinema.webp"
           },
           {
-            "titulo": "Salón de Juegos Adultos",
-            "categoria": "Piso 4",
+            "titulo": "Salón de juegos para adultos",
+            "categoria": "Piso 4 · Torre 1",
             "imagen": "assets/img/zona-juegos-mesas.webp"
           },
           {
-            "titulo": "Lounge de Juegos y TV",
-            "categoria": "Piso 4",
+            "titulo": "Salón de juegos y TV",
+            "categoria": "Piso 4 · Torre 1",
             "imagen": "assets/img/zona-juegos-tv.webp"
-          },
+          }
+        ]
+      },
+      {
+        "id": "piso4-t2",
+        "nombre": "Piso 4 · Torre 2",
+        "descripcion": "Bienestar junto a la piscina: baño turco, sauna, circuito de duchas, zona de asoleadoras, jacuzzis y mini-bar.",
+        "amenidades": [
+          "Piscina",
+          "Baño turco",
+          "Sauna",
+          "Circuito de duchas",
+          "Zona de asoleadoras",
+          "Jacuzzis",
+          "Mini-bar"
+        ],
+        "items": [
           {
-            "titulo": "Zona de Lavandería",
-            "categoria": "Piso 4",
-            "imagen": "assets/img/zona-lavanderia.webp"
+            "titulo": "Terraza y mini-bar",
+            "categoria": "Piso 4 · Torre 2",
+            "imagen": "assets/img/zona-piso4-bbq.webp"
           }
         ]
       }
@@ -2225,5 +1436,9 @@
         "icono": "avion"
       }
     ]
+  },
+  "lockOff": {
+    "titulo": "Suite lock off",
+    "descripcion": "Se puede dividir con un muro en dos unidades independientes y arrendarlas por separado."
   }
 }

@@ -39,7 +39,46 @@
   --sombra-flotante: 0 20px 45px rgba(32, 24, 21, 0.14);
   --sombra-suave: 0 10px 28px rgba(32, 24, 21, 0.07);
   --curva: cubic-bezier(0.22, 0.61, 0.36, 1);
-  --altura-header: 78px;
+  --curva-foco: cubic-bezier(0.22, 1, 0.36, 1);
+  --curva-resorte: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --curva-salida: cubic-bezier(0.16, 1, 0.3, 1);
+  --altura-header: 88px;
+
+  --ps-texto-titulo: clamp(1.625rem, 1.15rem + 1.3vw, 2.375rem);
+  --ps-texto-cifra: clamp(1.75rem, 1.3rem + 1.2vw, 2.5rem);
+  --ps-texto-subtitulo: clamp(1.0625rem, 0.95rem + 0.35vw, 1.3125rem);
+  --ps-texto-cuerpo: 0.9375rem;
+  --ps-texto-pequeno: 0.8125rem;
+  --ps-texto-micro: 0.6875rem;
+  --ps-tracking-titular: -0.02em;
+
+  --ps-carbon-950: #110E0D;
+  --ps-carbon-900: #191513;
+  --ps-carbon-850: #1D1816;
+  --ps-carbon-800: #201815;
+  --ps-verde-noche: #132210;
+  --ps-verde-luz: #A9C597;
+  --ps-marfil: #F4EEE7;
+  --ps-marfil-80: rgba(244, 238, 231, 0.8);
+  --ps-marfil-72: rgba(244, 238, 231, 0.72);
+  --ps-marfil-56: rgba(244, 238, 231, 0.56);
+  --ps-marfil-28: rgba(244, 238, 231, 0.28);
+  --ps-marfil-14: rgba(244, 238, 231, 0.14);
+  --ps-marfil-08: rgba(244, 238, 231, 0.08);
+  --ps-marfil-04: rgba(244, 238, 231, 0.04);
+  --ps-estado-disponible: #8DB577;
+  --ps-estado-opcionado: #CDA582;
+  --ps-estado-vendido: #77716B;
+  --ps-seccion: clamp(88px, 10vw, 168px);
+  --ps-sombra-vidrio:
+    inset 0 1px 0 rgba(244, 238, 231, 0.08),
+    0 1px 2px rgba(10, 7, 6, 0.24),
+    0 10px 28px -6px rgba(10, 7, 6, 0.42),
+    0 28px 60px -22px rgba(10, 7, 6, 0.55);
+  --ps-sombra-tarjeta:
+    0 1px 2px rgba(10, 7, 6, 0.3),
+    0 8px 18px rgba(10, 7, 6, 0.24),
+    0 28px 52px -12px rgba(10, 7, 6, 0.5);
 }
 *, *::before, *::after {
   box-sizing: border-box;
@@ -53,8 +92,8 @@ html {
 
 body {
   margin: 0;
-  background-color: var(--ps-arena-clara);
-  color: var(--ps-texto);
+  background-color: var(--ps-carbon-900);
+  color: var(--ps-marfil);
   font-family: var(--fuente-cuerpo);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;

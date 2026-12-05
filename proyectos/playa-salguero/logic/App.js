@@ -1,7 +1,12 @@
-import { InicializarUnidades } from './Unidades.js?v=20261203j';
-import { InicializarSecciones } from './Secciones.js';
-import { initFachadaHero } from './fachada-hero.js?v=20261203j';
-import { iniciarLogoDinamico } from '../../../js/logo-navbar.js';
+import { InicializarUnidades } from './Unidades.js?v=20261205g';
+import { InicializarSecciones } from './Secciones.js?v=20261205g';
+import { initFachadaHero } from './fachada-hero.js?v=20261205g';
+import { iniciarLlegadaCinematica } from './llegada-cinematica.js?v=20261205g';
+import { iniciarCabeceraInmersiva } from './cabecera-inmersiva.js?v=20261205g';
+import { iniciarRevelado } from './revelado.js?v=20261205g';
+
+const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
+const movimientoReducido = matchMedia('(prefers-reduced-motion: reduce)');
 
 function ajustarRetornoPortafolio() {
   if (!document.referrer) return;
@@ -21,30 +26,14 @@ function ajustarRetornoPortafolio() {
 }
 
 function configurarNavegacionYLightbox() {
-  const cabecera = document.getElementById('cabecera');
-  const btnMenu = document.getElementById('btn-menu-movil');
-  const menuMovil = document.getElementById('menu-movil');
   const enlacesNav = document.querySelectorAll('.nav-principal a');
 
-  window.addEventListener(
-    'scroll',
-    () => {
-      cabecera.classList.toggle('con-sombra', window.scrollY > 12);
-    },
-    { passive: true }
-  );
-
-  btnMenu.addEventListener('click', () => {
-    const abierto = !menuMovil.hidden;
-    menuMovil.hidden = abierto;
-    btnMenu.setAttribute('aria-expanded', String(!abierto));
-  });
-
-  menuMovil.querySelectorAll('a').forEach((enlace) => {
-    enlace.addEventListener('click', () => {
-      menuMovil.hidden = true;
-      btnMenu.setAttribute('aria-expanded', 'false');
-    });
+  iniciarCabeceraInmersiva({
+    cabecera: document.getElementById('cabecera'),
+    boton: document.getElementById('btn-menu-movil'),
+    menu: document.getElementById('menu-movil'),
+    flotante: document.getElementById('wa-flotante'),
+    pie: document.querySelector('.pie-ps')
   });
 
   const idsSecciones = ['inicio', 'unidades', 'zonas-comunes', 'ubicacion', 'proyecto', 'contacto'];
@@ -80,6 +69,9 @@ function configurarNavegacionYLightbox() {
     lbImg.alt = descripcion;
     lbPie.textContent = descripcion;
     lightbox.hidden = false;
+    if (movimientoReducido.matches) return;
+    lightbox.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: CURVA });
+    lbImg.animate([{ opacity: 0, scale: '0.96' }, { opacity: 1, scale: '1' }], { duration: 560, easing: CURVA });
   }
 
   lbCerrar.addEventListener('click', cerrarLightbox);
@@ -94,28 +86,14 @@ function configurarNavegacionYLightbox() {
 }
 
 async function iniciarAplicacion() {
+  const llegada = iniciarLlegadaCinematica();
   ajustarRetornoPortafolio();
   const { abrirLightbox } = configurarNavegacionYLightbox();
 
   try {
-    const respuesta = await fetch('./datos/proyecto.json');
+    const respuesta = await fetch('./datos/proyecto.json?v=20261205g');
     if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
     const datos = await respuesta.json();
-
-    iniciarLogoDinamico({
-      imagen: document.querySelector('.logo-ps img'),
-      enlace: document.querySelector('.logo-ps'),
-      rutaBase: '../../assets/logos/',
-      proyecto: datos.proyecto,
-      secciones: {
-        inicio: null,
-        unidades: null,
-        'zonas-comunes': null,
-        ubicacion: null,
-        proyecto: 'constructora-ospina',
-        contacto: null
-      }
-    });
 
     let fachadaHeroApi = null;
     const seccionesApi = InicializarSecciones(datos, abrirLightbox);
@@ -131,7 +109,12 @@ async function iniciarAplicacion() {
       abrirLightbox,
       onQuote(info) {
         const tipo = info.tipologia ? info.tipologia.titulo : 'Tipología por confirmar';
-        seccionesApi.actualizarInteres(`Torre ${info.torre} · Suite ${info.suite} · Piso ${info.piso} (${tipo})`);
+        const lockOff = info.lockOff ? ' · Suite lock off' : '';
+        seccionesApi.actualizarInteres(`Torre ${info.torre} · Suite ${info.suite} · Piso ${info.piso} (${tipo})${lockOff}`);
+        document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+      },
+      onConsult(texto) {
+        seccionesApi.actualizarInteres(texto);
         document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
       },
       onViewUnit(info) {
@@ -142,8 +125,21 @@ async function iniciarAplicacion() {
         seccionesApi.irANivelAmenidad(idNivel);
       }
     });
+    llegada.pisosListos(document.getElementById('hero-fachada-svg'));
+
+    document.querySelectorAll('[data-abrir-planta]').forEach((enlace) => {
+      enlace.addEventListener('click', (evento) => {
+        const [torre, piso] = enlace.dataset.abrirPlanta.split(',').map(Number);
+        if (!fachadaHeroApi) return;
+        evento.preventDefault();
+        fachadaHeroApi.abrirPlanta(torre, piso);
+        document.getElementById('inicio').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
   } catch (err) {
     console.error('Error cargando inventario de MAVA Playa Salguero:', err);
+  } finally {
+    iniciarRevelado();
   }
 }
 

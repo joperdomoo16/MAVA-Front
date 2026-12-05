@@ -1,141 +1,163 @@
-// Zonas comunes (3 niveles), Ubicación interactiva, Lightbox y Formulario Ley 1581 + WhatsApp
+import { crearZonasComunes } from './zonas-comunes.js?v=20261205g';
+import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205g';
 
-export function InicializarSecciones(datos, abrirLightbox) {
-  // 1. Zonas Comunes por niveles
-  const tabsZonas = document.getElementById('zonas-tabs-niveles');
-  const descZona = document.getElementById('zonas-descripcion-nivel');
-  const galeriaZonas = document.getElementById('zonas-galeria-grid');
+const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
+const movimientoReducido = matchMedia('(prefers-reduced-motion: reduce)');
+const patronLugar = /^(.*?)(?:\s*\((.*)\))?$/;
 
-  let nivelActivo = datos.zonasComunes.niveles[0].id;
+function pintarCercanias(lista, cercanias) {
+  if (!lista) return;
+  const maximo = Math.max(...cercanias.map((c) => parseFloat(c.tiempo) || 0), 1);
+  lista.innerHTML = cercanias
+    .map((cercania, indice) => {
+      const [, nombre, nota] = cercania.lugar.match(patronLugar);
+      const minutos = parseFloat(cercania.tiempo) || 0;
+      return `
+        <li class="cercania-item" style="--orden: ${indice}; --proporcion: ${(minutos / maximo).toFixed(3)}">
+          <span class="cercania-lugar">${nombre}${nota ? `<small>${nota}</small>` : ''}</span>
+          <span class="cercania-tiempo"><strong>${minutos}</strong>min</span>
+          <span class="cercania-barra" aria-hidden="true"></span>
+        </li>`;
+    })
+    .join('');
+}
 
-  function renderizarNivelZona(idNivel) {
-    const nivel = datos.zonasComunes.niveles.find((n) => n.id === idNivel) || datos.zonasComunes.niveles[0];
-    nivelActivo = nivel.id;
+function crearVisorUbicacion(abrirLightbox) {
+  const visor = document.getElementById('ubicacion-visor');
+  const selector = document.getElementById('ubicacion-selector-medios');
+  if (!visor || !selector) return;
+  const botones = [...selector.querySelectorAll('[data-src]')];
+  const indicador = crearIndicador(selector);
+  let turno = 0;
 
-    tabsZonas.innerHTML = '';
-    datos.zonasComunes.niveles.forEach((n) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = `btn-nivel-zona ${n.id === nivelActivo ? 'activo' : ''}`;
-      btn.textContent = n.nombre;
-      btn.addEventListener('click', () => renderizarNivelZona(n.id));
-      tabsZonas.appendChild(btn);
-    });
+  const plazo = (ms) => new Promise((resolver) => setTimeout(resolver, ms));
 
-    descZona.textContent = nivel.descripcion;
-    galeriaZonas.innerHTML = '';
-
-    nivel.items.forEach((item) => {
-      const card = document.createElement('article');
-      card.className = 'zona-card';
-      card.innerHTML = `
-        <div class="zona-card-img">
-          <img src="${item.imagen}" alt="${item.titulo} - MAVA Playa Salguero" loading="lazy">
-        </div>
-        <div class="zona-card-pie">
-          <strong>${item.titulo}</strong>
-          <span>${item.categoria}</span>
-        </div>
-      `;
-      card.addEventListener('click', () => abrirLightbox(item.imagen, `${item.titulo} · ${nivel.nombre}`));
-      galeriaZonas.appendChild(card);
-    });
+  function crearMedio({ tipo, src }, titulo) {
+    if (tipo === 'video') {
+      const video = document.createElement('video');
+      video.muted = true;
+      video.loop = true;
+      video.autoplay = true;
+      video.playsInline = true;
+      video.setAttribute('playsinline', '');
+      video.poster = 'assets/img/entorno-playa-1.webp';
+      video.src = src;
+      const listo = new Promise((resolver) => {
+        video.addEventListener('loadeddata', resolver, { once: true });
+        video.addEventListener('error', resolver, { once: true });
+      });
+      return { medio: video, listo };
+    }
+    const imagen = document.createElement('img');
+    imagen.alt = titulo;
+    imagen.decoding = 'async';
+    imagen.src = src;
+    imagen.addEventListener('click', () => abrirLightbox(src, titulo));
+    return { medio: imagen, listo: imagen.decode().catch(() => {}) };
   }
 
-  renderizarNivelZona(nivelActivo);
+  async function mostrar(boton) {
+    if (boton.classList.contains('activo')) return;
+    const miTurno = ++turno;
+    marcarPestana(botones, boton);
+    indicador.mover(boton);
+    visor.dataset.cargando = '';
+    const { medio, listo } = crearMedio(boton.dataset, boton.textContent.trim());
+    await Promise.race([listo, plazo(3200)]);
+    if (miTurno !== turno) return;
+    delete visor.dataset.cargando;
+    visor.append(medio);
+    const retirar = () => {
+      if (miTurno !== turno) return;
+      [...visor.children].forEach((otro) => otro !== medio && otro.remove());
+    };
+    if (movimientoReducido.matches) {
+      retirar();
+      return;
+    }
+    medio
+      .animate([{ opacity: 0, scale: '1.04' }, { opacity: 1, scale: '1' }], { duration: 720, easing: CURVA })
+      .finished.then(retirar, retirar);
+  }
 
-  // 2. Ubicación y Cercanías
-  const listaCercanias = document.getElementById('cercanias-lista');
-  const visorUbi = document.getElementById('ubicacion-visor');
-  const botonesUbi = document.querySelectorAll('#ubicacion-selector-medios [data-src]');
+  botones.forEach((boton) => boton.addEventListener('click', () => mostrar(boton)));
+  indicador.mover(botones.find((boton) => boton.classList.contains('activo')) || botones[0]);
+}
 
-  listaCercanias.innerHTML = datos.ubicacion.cercanias
-    .map(
-      (c) => `
-      <div class="cercania-item">
-        <span>${c.lugar}</span>
-        <strong>${c.tiempo}</strong>
-      </div>
-    `
-    )
-    .join('');
-
-  botonesUbi.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      botonesUbi.forEach((b) => b.classList.toggle('activo', b === btn));
-      const tipo = btn.dataset.tipo;
-      const src = btn.dataset.src;
-      if (tipo === 'video') {
-        visorUbi.innerHTML = `<video src="${src}" autoplay muted loop playsinline poster="assets/img/entorno-playa-1.webp"></video>`;
-      } else {
-        visorUbi.innerHTML = `<img src="${src}" alt="${btn.textContent}" style="cursor:zoom-in;">`;
-        visorUbi.querySelector('img').addEventListener('click', () => abrirLightbox(src, btn.textContent));
-      }
-    });
-  });
-
-  // 3. Formulario Ley 1581 + Sincronización con WhatsApp
+function crearFormulario(datos) {
   const form = document.getElementById('form-contacto');
   const campoInteres = document.getElementById('campo-interes');
   const btnFormWa = document.getElementById('btn-form-whatsapp');
-  const waFlotante = document.getElementById('wa-flotante');
   const msgExito = document.getElementById('mensaje-exito-form');
-  const notaLegal = document.getElementById('nota-legal-pie');
-
-  if (notaLegal && datos.proyecto.notaLegal) {
-    notaLegal.textContent = datos.proyecto.notaLegal;
-  }
+  const error = document.getElementById('contacto-error');
 
   function construirUrlWhatsApp(detalleInteres) {
-    const num = datos.proyecto.whatsapp;
     const texto = `Hola, deseo información comercial de *MAVA Playa Salguero* (Santa Marta). Mi interés es: *${detalleInteres}*.`;
-    return `https://wa.me/${num}?text=${encodeURIComponent(texto)}`;
+    return `https://wa.me/${datos.proyecto.whatsapp}?text=${encodeURIComponent(texto)}`;
   }
 
   function actualizarInteres(textoInteres) {
-    const valor = `MAVA Playa Salguero · ${textoInteres}`;
-    campoInteres.value = valor;
+    campoInteres.value = `MAVA Playa Salguero · ${textoInteres}`;
     const urlWa = construirUrlWhatsApp(textoInteres);
-    waFlotante.href = urlWa;
     btnFormWa.href = urlWa;
+    document.querySelectorAll('[data-whatsapp-proyecto]').forEach((enlace) => {
+      enlace.href = urlWa;
+    });
   }
 
-  actualizarInteres('Información general');
+  function limpiarError() {
+    error.hidden = true;
+    form.querySelectorAll('[data-error]').forEach((campo) => campo.removeAttribute('data-error'));
+  }
 
-  form.addEventListener('submit', (ev) => {
-    ev.preventDefault();
-    const nombre = document.getElementById('campo-nombre').value.trim();
-    const telLimpio = document.getElementById('campo-telefono').value.replace(/\D/g, '');
-    const correo = document.getElementById('campo-correo').value.trim();
-    const autorizaLey = document.getElementById('campo-ley').checked;
+  function avisar(entrada, mensaje) {
+    limpiarError();
+    error.textContent = mensaje;
+    error.hidden = false;
+    entrada.closest('.campo')?.setAttribute('data-error', '');
+    entrada.focus();
+  }
 
-    if (nombre.length < 3) {
-      alert('Por favor ingresa tu nombre completo.');
-      return;
-    }
-    if (telLimpio.length < 10) {
-      alert('Por favor ingresa un número de celular válido de 10 dígitos.');
-      return;
-    }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) {
-      alert('Por favor ingresa un correo electrónico válido.');
-      return;
-    }
-    if (!autorizaLey) {
-      alert('Debes aceptar la autorización de tratamiento de datos personales (Ley 1581 de 2012).');
-      return;
-    }
+  form.addEventListener('input', limpiarError);
+  form.addEventListener('submit', (evento) => {
+    evento.preventDefault();
+    const nombre = document.getElementById('campo-nombre');
+    const telefono = document.getElementById('campo-telefono');
+    const correo = document.getElementById('campo-correo');
+    const ley = document.getElementById('campo-ley');
 
-    // Listo para conectar al endpoint PHP/MySQL + Google Sheets en Colhost 4
+    if (nombre.value.trim().length < 3) return avisar(nombre, 'Escribe tu nombre completo.');
+    if (telefono.value.replace(/\D/g, '').length < 10) return avisar(telefono, 'Escribe un celular de 10 dígitos.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo.value.trim())) return avisar(correo, 'Escribe un correo electrónico válido.');
+    if (!ley.checked) return avisar(ley, 'Para continuar, autoriza el tratamiento de datos personales (Ley 1581 de 2012).');
+
+    const interes = campoInteres.value;
+    msgExito.textContent = `Gracias, ${nombre.value.trim()}. Recibimos tu solicitud sobre "${interes}". Te contactaremos muy pronto.`;
     msgExito.hidden = false;
-    msgExito.textContent = `¡Gracias, ${nombre}! Hemos registrado tu solicitud sobre "${campoInteres.value}". Un asesor disponible de MAVA Playa Salguero se comunicará contigo muy pronto.`;
+    if (!movimientoReducido.matches) {
+      msgExito.animate([{ opacity: 0, translate: '0 10px' }, { opacity: 1, translate: '0 0' }], { duration: 520, easing: CURVA });
+    }
     form.reset();
     campoInteres.value = 'MAVA Playa Salguero · Información general';
   });
 
+  actualizarInteres('Información general');
+  return actualizarInteres;
+}
+
+export function InicializarSecciones(datos, abrirLightbox) {
+  const zonas = crearZonasComunes({ niveles: datos.zonasComunes.niveles, abrirLightbox });
+  pintarCercanias(document.getElementById('cercanias-lista'), datos.ubicacion.cercanias);
+  crearVisorUbicacion(abrirLightbox);
+
+  const notaLegal = document.getElementById('nota-legal-pie');
+  if (notaLegal && datos.proyecto.notaLegal) notaLegal.textContent = datos.proyecto.notaLegal;
+
+  const actualizarInteres = crearFormulario(datos);
+
   return {
     irANivelAmenidad(idNivel) {
-      renderizarNivelZona(idNivel);
+      zonas.seleccionar(idNivel, true);
       document.getElementById('zonas-comunes').scrollIntoView({ behavior: 'smooth' });
     },
     actualizarInteres

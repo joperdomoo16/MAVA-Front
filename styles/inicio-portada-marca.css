@@ -1,0 +1,156 @@
+.portada-marca {
+  position: absolute;
+  z-index: 2;
+  top: var(--tope-escena);
+  bottom: var(--alto-suelo);
+  left: var(--margen-pagina);
+  display: flex;
+  align-items: center;
+  width: min(33vw, 500px);
+  pointer-events: none;
+  will-change: translate;
+}
+
+.marca-bloque {
+  pointer-events: auto;
+  translate: 0 calc(var(--avance) * -56px);
+  opacity: calc(1 - var(--avance) * 1.5);
+}
+
+.marca-titulo {
+  position: relative;
+  width: clamp(200px, min(20vw, 34svh), 300px);
+  overflow: hidden;
+  padding-bottom: 6px;
+}
+
+.marca-logo {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 18px 36px rgba(10, 7, 6, 0.5));
+  transition:
+    translate 1500ms var(--curva-escena) 200ms,
+    opacity 900ms var(--curva-suave) 200ms;
+}
+
+.marca-brillo {
+  position: absolute;
+  inset: 0 0 6px;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask: url('../assets/logos/mava-proyectos-inmobiliarios.webp') center / 100% 100% no-repeat;
+  mask: url('../assets/logos/mava-proyectos-inmobiliarios.webp') center / 100% 100% no-repeat;
+}
+
+.marca-brillo::before {
+  content: '';
+  position: absolute;
+  inset: -20% 0;
+  background: linear-gradient(105deg, rgba(255, 250, 240, 0) 30%, rgba(255, 250, 240, 0.78) 48%, rgba(255, 250, 240, 0) 64%);
+  translate: -140% 0;
+}
+
+body[data-fase='entrada'] .marca-brillo::before {
+  animation: brillo-logo 1900ms var(--curva-barrido) 1500ms both;
+}
+
+body:not([data-fase]) .marca-titulo:hover .marca-brillo::before {
+  animation: brillo-logo 1500ms var(--curva-barrido) both;
+}
+
+.marca-lema {
+  max-width: 24ch;
+  margin-top: var(--espacio-6);
+  font-size: var(--texto-cuerpo-grande);
+  line-height: 1.5;
+  color: var(--color-texto-suave);
+}
+
+.marca-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-3);
+  margin-top: var(--espacio-7);
+}
+
+.portada-firma,
+.portada-descenso {
+  position: absolute;
+  z-index: 2;
+  bottom: clamp(20px, 3.4svh, 36px);
+}
+
+.portada-firma {
+  left: var(--margen-pagina);
+}
+
+.portada-descenso {
+  right: var(--margen-pagina);
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  letter-spacing: var(--tracking-micro);
+  text-transform: uppercase;
+  color: var(--color-texto-suave);
+  text-decoration: none;
+}
+
+.descenso-linea {
+  position: relative;
+  width: 56px;
+  height: 1px;
+  overflow: hidden;
+  background: var(--color-marfil-28);
+}
+
+.descenso-linea::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--color-arena-clara);
+  animation: descenso 2600ms var(--curva-escena) infinite;
+}
+
+[data-entrada] {
+  transition:
+    opacity 900ms var(--curva-suave) calc(var(--entrada, 0) * 140ms + 900ms),
+    translate 1200ms var(--curva-entrada) calc(var(--entrada, 0) * 140ms + 900ms);
+}
+
+body[data-fase='carga'] [data-entrada] {
+  opacity: 0;
+  translate: 0 18px;
+}
+
+body[data-fase='carga'] .marca-logo {
+  opacity: 0;
+  translate: 0 104%;
+}
+
+body[data-fase='carga'] .silueta-pieza {
+  translate: 0 101%;
+}
+
+body[data-fase='carga'] .portada-suelo::after {
+  opacity: 0;
+}
+
+body[data-fase='carga'] .suelo-linea {
+  scale: 0 1;
+}
+
+body[data-fase='carga'] .suelo-luz {
+  opacity: 0;
+  scale: 0.6;
+}
+
+body[data-fase='entrada'] .silueta-pieza {
+  transition: translate 1800ms var(--curva-escena) calc(300ms + var(--orden) * 170ms);
+}
+
+body[data-fase='entrada'] .silueta-barrido {
+  animation: barrido-silueta 2100ms var(--curva-barrido) calc(1500ms + var(--orden) * 240ms) both;
+}

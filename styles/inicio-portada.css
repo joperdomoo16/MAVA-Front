@@ -1,0 +1,327 @@
+@keyframes barrido-silueta {
+  0% {
+    opacity: 0;
+    translate: 0 62%;
+  }
+
+  9% {
+    opacity: 1;
+  }
+
+  78% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    translate: 0 -78%;
+  }
+}
+
+@keyframes brillo-logo {
+  from {
+    translate: -140% 0;
+  }
+
+  to {
+    translate: 140% 0;
+  }
+}
+
+@keyframes descenso {
+  0% {
+    translate: -101% 0;
+  }
+
+  55% {
+    translate: 0 0;
+  }
+
+  100% {
+    translate: 101% 0;
+  }
+}
+
+.portada {
+  --alto-suelo: clamp(116px, 17svh, 180px);
+  --tope-escena: clamp(96px, 13svh, 132px);
+  --avance: 0;
+  position: relative;
+  isolation: isolate;
+  min-height: max(660px, 100svh);
+  overflow: hidden;
+  background:
+    radial-gradient(120% 78% at 72% -6%, var(--color-carbon-700) 0%, transparent 60%),
+    var(--color-fondo-principal);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.portada-fondo {
+  position: absolute;
+  inset: -5%;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(52% 50% at 66% 64%, rgba(183, 144, 113, 0.13) 0%, rgba(183, 144, 113, 0) 72%);
+  will-change: translate;
+}
+
+.portada-fondo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(90% 80% at 60% 62%, rgba(17, 14, 13, 0) 0%, rgba(17, 14, 13, 0.74) 100%),
+    linear-gradient(180deg, rgba(17, 14, 13, 0.6) 0%, rgba(17, 14, 13, 0) 38%);
+}
+
+.portada-luz {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  width: 80vmax;
+  height: 80vmax;
+  margin: -40vmax 0 0 -40vmax;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(216, 188, 162, 0.14) 0%, rgba(183, 144, 113, 0.05) 46%, rgba(183, 144, 113, 0) 100%);
+  opacity: 0;
+  translate: 64vw 70svh;
+  pointer-events: none;
+  transition: opacity 1200ms var(--curva-suave);
+  will-change: translate;
+}
+
+.portada[data-luz-activa] .portada-luz {
+  opacity: 1;
+}
+
+.portada-suelo {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 0;
+  height: var(--alto-suelo);
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(58, 49, 44, 0.52) 0%, rgba(29, 24, 22, 0.34) 36%, rgba(17, 14, 13, 0) 100%);
+}
+
+.portada-suelo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.17;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 200' preserveAspectRatio='none'%3E%3Cpath d='M660 0L-1590 200M660 0L-1340 200M660 0L-1090 200M660 0L-840 200M660 0L-590 200M660 0L-340 200M660 0L-90 200M660 0L160 200M660 0L410 200M660 0L660 200M660 0L910 200M660 0L1160 200M660 0L1410 200M660 0L1660 200M660 0L1910 200M660 0L2160 200M660 0L2410 200M660 0L2660 200M660 0L2910 200M0 6H1000M0 15H1000M0 28H1000M0 46H1000M0 70H1000M0 102H1000M0 146H1000M0 199H1000' fill='none' stroke='%23D8BCA2' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  -webkit-mask-image: radial-gradient(64% 130% at 66% 0%, #000 0%, rgba(0, 0, 0, 0.45) 50%, transparent 84%);
+  mask-image: radial-gradient(64% 130% at 66% 0%, #000 0%, rgba(0, 0, 0, 0.45) 50%, transparent 84%);
+  transition: opacity 2000ms var(--curva-suave) 600ms;
+}
+
+.suelo-luz {
+  position: absolute;
+  left: 20%;
+  right: -16%;
+  top: -32svh;
+  height: 64svh;
+  background: radial-gradient(closest-side, rgba(216, 188, 162, 0.16) 0%, rgba(183, 144, 113, 0.06) 48%, rgba(183, 144, 113, 0) 100%);
+  transition:
+    opacity 2200ms var(--curva-suave) 200ms,
+    scale 2800ms var(--curva-entrada) 200ms;
+}
+
+.suelo-linea {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(244, 238, 231, 0) 0%, rgba(244, 238, 231, 0.22) 22%, rgba(216, 188, 162, 0.62) 66%, rgba(244, 238, 231, 0.26) 90%, rgba(244, 238, 231, 0) 100%);
+  transform-origin: 66% 50%;
+  transition: scale 1800ms var(--curva-escena) 100ms;
+}
+
+.portada-escena {
+  position: absolute;
+  z-index: 1;
+  top: var(--tope-escena);
+  right: max(8px, calc(var(--margen-pagina) - 56px));
+  bottom: var(--alto-suelo);
+  width: min(62vw, 980px);
+  pointer-events: none;
+  will-change: translate;
+}
+
+.skyline {
+  position: absolute;
+  inset: 0;
+  translate: 0 calc(var(--avance) * 90px);
+}
+
+.silueta {
+  --alto: var(--alto-amplio);
+  --x: var(--x-amplio);
+  --suelo: 0%;
+  position: absolute;
+  z-index: var(--capa, 1);
+  left: var(--x);
+  bottom: calc(var(--suelo) - (1 - var(--base)) * var(--alto) / var(--base));
+  height: calc(var(--alto) / var(--base));
+  aspect-ratio: var(--aspecto);
+}
+
+.silueta-frente {
+  --suelo: -6%;
+}
+
+.silueta-recorte {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(-40% -60% 0 -60%);
+  pointer-events: none;
+}
+
+.silueta-pieza {
+  position: absolute;
+  inset: 0;
+  transition: translate 900ms var(--curva-entrada);
+}
+
+.silueta-halo {
+  position: absolute;
+  left: -40%;
+  right: -40%;
+  top: 22%;
+  bottom: -2%;
+  background: radial-gradient(closest-side, rgba(216, 188, 162, 0.2) 0%, rgba(183, 144, 113, 0.07) 54%, rgba(183, 144, 113, 0) 100%);
+  transition:
+    opacity 900ms var(--curva-suave),
+    scale 1200ms var(--curva-entrada);
+}
+
+.silueta-imagen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 30px 40px rgba(10, 7, 6, 0.45));
+}
+
+.silueta-penumbra,
+.silueta-escaneo {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.silueta-penumbra {
+  background: var(--color-carbon-950);
+  opacity: 0.36;
+  transition: opacity 800ms var(--curva-suave);
+}
+
+.silueta-frente .silueta-penumbra {
+  opacity: 0;
+}
+
+.silueta-escaneo {
+  overflow: hidden;
+}
+
+.silueta-barrido {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  translate: 0 62%;
+  background: linear-gradient(
+    180deg,
+    rgba(157, 190, 134, 0) 0%,
+    rgba(157, 190, 134, 0) 37.6%,
+    rgba(244, 238, 231, 0.95) 38%,
+    rgba(157, 190, 134, 0.82) 39%,
+    rgba(157, 190, 134, 0.38) 47%,
+    rgba(41, 71, 30, 0.26) 60%,
+    rgba(41, 71, 30, 0) 76%
+  );
+}
+
+.silueta-barrido::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(180deg, rgba(244, 238, 231, 0) 0 6px, rgba(244, 238, 231, 0.2) 6px 7px);
+  -webkit-mask-image: linear-gradient(180deg, transparent 38%, #000 40%, transparent 72%);
+  mask-image: linear-gradient(180deg, transparent 38%, #000 40%, transparent 72%);
+}
+
+.silueta-tapa {
+  position: absolute;
+  z-index: 2;
+  left: 14%;
+  right: 14%;
+  top: calc(var(--cima) * 100%);
+  bottom: calc((1 - var(--base)) * 100%);
+  border-radius: 8px;
+  pointer-events: auto;
+}
+
+.silueta-tapa:focus-visible {
+  outline-offset: 6px;
+}
+
+body:not([data-fase]) .silueta-tapa:is(:hover, :focus-visible) ~ .silueta-recorte .silueta-pieza {
+  translate: 0 -10px;
+}
+
+body:not([data-fase]) .silueta-tapa:is(:hover, :focus-visible) ~ .silueta-recorte .silueta-penumbra {
+  opacity: 0;
+}
+
+body:not([data-fase]) .silueta-tapa:is(:hover, :focus-visible) ~ .silueta-recorte .silueta-halo {
+  scale: 1.1;
+}
+
+body:not([data-fase]) .silueta-tapa:is(:hover, :focus-visible) ~ .silueta-recorte .silueta-barrido {
+  animation: barrido-silueta 1700ms var(--curva-barrido) both;
+}
+
+body:not([data-fase]) .skyline:has(.silueta-tapa:hover) .silueta:not(:has(.silueta-tapa:hover)) .silueta-penumbra {
+  opacity: 0.58;
+}
+
+.silueta-rotulo {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--base) * 100% + 16px);
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  text-align: center;
+  white-space: nowrap;
+  translate: -50% 0;
+  pointer-events: none;
+  text-shadow: 0 2px 12px rgba(10, 7, 6, 0.8);
+}
+
+.silueta-ciudad {
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  letter-spacing: var(--tracking-micro);
+  text-transform: uppercase;
+  color: var(--color-arena-clara);
+}
+
+.silueta-nombre {
+  font-size: var(--texto-pequeno);
+  font-weight: var(--peso-titular);
+  color: var(--color-texto);
+  opacity: 0;
+  translate: 0 -6px;
+  transition:
+    opacity var(--duracion-corta) var(--curva-suave),
+    translate var(--duracion-media) var(--curva-entrada);
+}
+
+.silueta-tapa:is(:hover, :focus-visible) ~ .silueta-rotulo .silueta-nombre {
+  opacity: 1;
+  translate: 0 0;
+}

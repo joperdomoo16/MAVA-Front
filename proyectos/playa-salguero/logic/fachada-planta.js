@@ -1,6 +1,12 @@
-import { numeroSuite, obtenerPlantilla } from './unidades-torre.js?v=20261203j';
+import { numeroSuite, obtenerPlantilla } from './unidades-torre.js?v=20261205g';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
+
+function crear(etiqueta, atributos) {
+  const nodo = document.createElementNS(SVG_NS, etiqueta);
+  Object.entries(atributos).forEach(([clave, valor]) => nodo.setAttribute(clave, String(valor)));
+  return nodo;
+}
 
 export function renderPlantaSvg({ svgEl, data, torre, piso, estados, sufijoActivo, tipoResaltado, onSelectUnit }) {
   if (!svgEl) return;
@@ -15,32 +21,30 @@ export function renderPlantaSvg({ svgEl, data, torre, piso, estados, sufijoActiv
     const estado = estados[suite] || 'disponible';
     const activo = sufijoActivo === unidad.sufijo;
     const atenuada = Boolean(tipoResaltado && unidad.tipo !== tipoResaltado);
+    const clases = ['planta-unidad', estado, activo && 'activo', atenuada && 'atenuada', unidad.lockOff && 'lock-off'].filter(Boolean);
 
-    const g = document.createElementNS(SVG_NS, 'g');
-    g.setAttribute('class', `planta-unidad ${estado}${activo ? ' activo' : ''}${atenuada ? ' atenuada' : ''}`);
-    g.setAttribute('data-sufijo', unidad.sufijo);
-    g.setAttribute('tabindex', atenuada ? '-1' : '0');
-    g.setAttribute('role', 'button');
-    g.setAttribute('aria-label', `Suite ${suite}, tipo ${unidad.tipo || 'por confirmar'}, ${estado}`);
+    const g = crear('g', {
+      class: clases.join(' '),
+      'data-sufijo': unidad.sufijo,
+      tabindex: atenuada ? '-1' : '0',
+      role: 'button',
+      'aria-label': `Suite ${suite}, tipo ${unidad.tipo || 'por confirmar'}, ${estado}${unidad.lockOff ? ', lock off' : ''}`
+    });
 
-    const poly = document.createElementNS(SVG_NS, 'polygon');
-    poly.setAttribute('points', unidad.pts.map((pt) => `${pt[0]},${pt[1]}`).join(' '));
-    g.appendChild(poly);
+    g.appendChild(crear('polygon', { points: unidad.pts.map((pt) => `${pt[0]},${pt[1]}`).join(' ') }));
 
     const [lx, ly] = unidad.label;
-    const rect = document.createElementNS(SVG_NS, 'rect');
-    rect.setAttribute('x', String(lx - 26));
-    rect.setAttribute('y', String(ly - 13));
-    rect.setAttribute('width', '52');
-    rect.setAttribute('height', '26');
-    rect.setAttribute('rx', '6');
-    g.appendChild(rect);
-
-    const txt = document.createElementNS(SVG_NS, 'text');
-    txt.setAttribute('x', String(lx));
-    txt.setAttribute('y', String(ly));
+    g.appendChild(crear('rect', { x: lx - 26, y: ly - 13, width: 52, height: 26, rx: 6 }));
+    const txt = crear('text', { x: lx, y: ly });
     txt.textContent = suite;
     g.appendChild(txt);
+
+    if (unidad.lockOff) {
+      g.appendChild(crear('rect', { class: 'planta-lock-fondo', x: lx - 34, y: ly + 17, width: 68, height: 18, rx: 9 }));
+      const sello = crear('text', { class: 'planta-lock', x: lx, y: ly + 26 });
+      sello.textContent = 'LOCK OFF';
+      g.appendChild(sello);
+    }
 
     g.addEventListener('click', () => onSelectUnit(unidad.sufijo));
     g.addEventListener('keydown', (ev) => {

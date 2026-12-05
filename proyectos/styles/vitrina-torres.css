@@ -1,0 +1,289 @@
+.carrusel {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  touch-action: pan-y;
+}
+
+.carrusel::before {
+  content: '';
+  position: absolute;
+  left: calc(50% - min(32vw, 540px));
+  bottom: calc(var(--suelo-centro) - 64px);
+  width: min(64vw, 1080px);
+  height: 128px;
+  background: radial-gradient(closest-side, rgba(216, 188, 162, 0.17) 0%, rgba(183, 144, 113, 0.07) 52%, rgba(183, 144, 113, 0) 100%);
+  pointer-events: none;
+  transition:
+    opacity 1600ms var(--curva-suave) 900ms,
+    scale 2200ms var(--curva-entrada) 900ms;
+}
+
+body[data-fase='carga'] .carrusel::before {
+  opacity: 0;
+  scale: 0.4 1;
+}
+
+.carrusel-pista {
+  position: absolute;
+  inset: 0;
+  will-change: translate;
+}
+
+.proyecto {
+  --lado: 0;
+  --alto-figura: min(calc(var(--alto-disponible) / var(--base)), calc(var(--ancho-maximo-figura) / var(--aspecto)));
+  --ancho-figura: calc(var(--alto-figura) * var(--aspecto));
+  --alto-logo: calc(var(--alto-titulo) * var(--talla-logo));
+  --ancho-logo: calc(var(--alto-logo) * var(--aspecto-logo));
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.proyecto-marca {
+  position: absolute;
+  z-index: 3;
+  top: calc(var(--techo-titulo) + (var(--alto-titulo) - var(--alto-logo)) / 2);
+  left: calc(50% - var(--ancho-logo) / 2);
+  width: var(--ancho-logo);
+  height: var(--alto-logo);
+  line-height: 0;
+  transform-origin: 50% 100%;
+}
+
+.proyecto-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 28px rgba(10, 7, 6, 0.55));
+}
+
+.proyecto-figura {
+  position: absolute;
+  left: calc(50% - var(--ancho-figura) / 2);
+  bottom: calc(var(--suelo-centro) - (1 - var(--base)) * var(--alto-figura));
+  width: var(--ancho-figura);
+  height: var(--alto-figura);
+  transform-origin: 50% calc(var(--base) * 100%);
+}
+
+.proyecto-recorte {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(-40% -50% 0 -50%);
+}
+
+.proyecto-pieza {
+  position: absolute;
+  inset: 0;
+}
+
+.proyecto-halo {
+  position: absolute;
+  left: -45%;
+  right: -45%;
+  top: 18%;
+  bottom: -4%;
+  background: radial-gradient(closest-side, rgba(216, 188, 162, 0.22) 0%, rgba(183, 144, 113, 0.08) 54%, rgba(183, 144, 113, 0) 100%);
+  pointer-events: none;
+}
+
+.proyecto-imagen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.proyecto-penumbra,
+.proyecto-escaneo {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.proyecto-penumbra {
+  background: var(--color-carbon-950);
+  opacity: 0;
+}
+
+.proyecto-escaneo {
+  overflow: hidden;
+}
+
+.proyecto-barrido {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  translate: 0 62%;
+  background: linear-gradient(
+    180deg,
+    rgba(157, 190, 134, 0) 0%,
+    rgba(157, 190, 134, 0) 37.6%,
+    rgba(244, 238, 231, 0.95) 38%,
+    rgba(157, 190, 134, 0.82) 39%,
+    rgba(157, 190, 134, 0.38) 47%,
+    rgba(41, 71, 30, 0.26) 60%,
+    rgba(41, 71, 30, 0) 76%
+  );
+}
+
+.proyecto-barrido::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(180deg, rgba(244, 238, 231, 0) 0 6px, rgba(244, 238, 231, 0.2) 6px 7px);
+  -webkit-mask-image: linear-gradient(180deg, transparent 38%, #000 40%, transparent 72%);
+  mask-image: linear-gradient(180deg, transparent 38%, #000 40%, transparent 72%);
+}
+
+.proyecto-tapa {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: calc(var(--cima) * 100%);
+  bottom: calc((1 - var(--base)) * 100%);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.proyecto-pie {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc((var(--alto-pie) - 48px) / 2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-3);
+  pointer-events: none;
+}
+
+.proyecto-pie > * {
+  pointer-events: auto;
+}
+
+.proyecto-dato {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  letter-spacing: var(--tracking-etiqueta);
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--color-texto-suave);
+}
+
+.proyecto-estado {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-2);
+  color: var(--color-acento-claro);
+}
+
+.proyecto-estado::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 3px var(--color-arena-18);
+}
+
+.proyecto[data-estado='venta'] .proyecto-estado {
+  color: var(--color-verde-luz);
+}
+
+.proyecto[data-estado='venta'] .proyecto-estado::before {
+  box-shadow: 0 0 0 3px var(--color-verde-luz-18), 0 0 12px var(--color-verde-luz-40);
+}
+
+.proyecto-ciudad {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-3);
+}
+
+.proyecto-ciudad::before {
+  content: '';
+  width: 18px;
+  height: 1px;
+  background: var(--color-linea-fuerte);
+}
+
+.proyecto-accion {
+  min-width: 15.5rem;
+}
+
+.carrusel-flecha {
+  position: absolute;
+  z-index: 4;
+  top: calc(52% - 36px);
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--color-marfil);
+  background: transparent;
+  cursor: pointer;
+  isolation: isolate;
+}
+
+.carrusel-flecha[data-paso='-1'] {
+  left: clamp(4px, calc(var(--margen-pagina) - 52px), 72px);
+}
+
+.carrusel-flecha[data-paso='1'] {
+  right: clamp(4px, calc(var(--margen-pagina) - 52px), 72px);
+}
+
+.carrusel-flecha::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--color-vidrio);
+  box-shadow: var(--sombra-vidrio), inset 0 0 0 1px var(--color-marfil-14);
+  backdrop-filter: var(--desenfoque-vidrio);
+  -webkit-backdrop-filter: var(--desenfoque-vidrio);
+  opacity: 0;
+  scale: 0.6;
+  transition:
+    opacity var(--duracion-corta) var(--curva-suave),
+    scale var(--duracion-media) var(--curva-entrada);
+}
+
+.carrusel-flecha svg {
+  width: 21px;
+  height: 36px;
+  filter: drop-shadow(0 2px 10px rgba(10, 7, 6, 0.6));
+  transition: translate var(--duracion-corta) var(--curva-entrada);
+}
+
+.carrusel-flecha:hover::before,
+.carrusel-flecha:focus-visible::before {
+  opacity: 1;
+  scale: 1;
+}
+
+.carrusel-flecha[data-paso='-1']:hover svg {
+  translate: -4px 0;
+}
+
+.carrusel-flecha[data-paso='1']:hover svg {
+  translate: 4px 0;
+}
+
+.carrusel-flecha:active svg {
+  scale: 0.9;
+}

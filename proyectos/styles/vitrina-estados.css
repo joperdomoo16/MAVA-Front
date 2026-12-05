@@ -1,0 +1,210 @@
+@keyframes barrido-torre {
+  0% {
+    opacity: 0;
+    translate: 0 62%;
+  }
+
+  9% {
+    opacity: 1;
+  }
+
+  78% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    translate: 0 -78%;
+  }
+}
+
+.proyecto[data-posicion='centro'] {
+  z-index: 3;
+}
+
+.proyecto[data-posicion^='fuera'] {
+  z-index: 1;
+}
+
+.proyecto[data-posicion='izquierda'] {
+  --lado: -1;
+}
+
+.proyecto[data-posicion='derecha'] {
+  --lado: 1;
+}
+
+.proyecto[data-posicion='fuera-izquierda'] {
+  --lado: -1.6;
+}
+
+.proyecto[data-posicion='fuera-derecha'] {
+  --lado: 1.6;
+}
+
+.proyecto-figura,
+.proyecto-marca {
+  transition:
+    translate var(--duracion-carrusel) var(--curva-carrusel),
+    scale var(--duracion-carrusel) var(--curva-carrusel),
+    opacity 760ms var(--curva-suave);
+}
+
+.proyecto:not([data-posicion='centro']) .proyecto-figura {
+  translate: calc(var(--lado) * var(--desvio-lado)) calc(var(--suelo-centro) - var(--linea-horizonte));
+  scale: var(--escala-lado);
+}
+
+.proyecto:not([data-posicion='centro']) .proyecto-marca {
+  translate:
+    calc(var(--lado) * var(--desvio-lado))
+    calc(var(--alto-escena) - var(--linea-horizonte) - var(--escala-lado) * (var(--base) - var(--cima)) * var(--alto-figura) - var(--hueco-logo-lado) - var(--techo-titulo) - (var(--alto-titulo) + var(--alto-logo)) / 2);
+  scale: var(--escala-logo-lado);
+  opacity: 0.78;
+}
+
+.proyecto[data-posicion^='fuera'] :is(.proyecto-figura, .proyecto-marca) {
+  opacity: 0;
+  transition:
+    translate 520ms var(--curva-salida),
+    scale 520ms var(--curva-salida),
+    opacity 360ms var(--curva-suave);
+}
+
+.proyecto[data-entrando] :is(.proyecto-figura, .proyecto-marca) {
+  transition:
+    translate 1000ms var(--curva-entrada) 140ms,
+    scale 1000ms var(--curva-entrada) 140ms,
+    opacity 760ms var(--curva-suave) 200ms;
+}
+
+.proyecto[data-instantaneo] :is(.proyecto-figura, .proyecto-marca, .proyecto-pie, .proyecto-penumbra, .proyecto-halo),
+.proyecto[data-instantaneo] .proyecto-logo {
+  transition: none !important;
+}
+
+.proyecto-halo {
+  transition:
+    opacity 1000ms var(--curva-suave),
+    scale 1400ms var(--curva-entrada);
+}
+
+.proyecto:not([data-posicion='centro']) .proyecto-halo {
+  opacity: 0.4;
+  scale: 0.86;
+}
+
+.proyecto-penumbra {
+  transition: opacity 900ms var(--curva-suave);
+}
+
+.proyecto:not([data-posicion='centro']) .proyecto-penumbra {
+  opacity: 0.52;
+}
+
+body:not([data-fase]) .proyecto:not([data-posicion='centro']):has(.proyecto-tapa:hover) .proyecto-penumbra {
+  opacity: 0.16;
+}
+
+body:not([data-fase]) .proyecto:not([data-posicion='centro']):has(.proyecto-tapa:hover) .proyecto-marca {
+  opacity: 1;
+}
+
+.proyecto-pieza {
+  transition: translate 900ms var(--curva-entrada);
+}
+
+body:not([data-fase]) .proyecto[data-posicion='centro']:has(.proyecto-tapa:hover) .proyecto-pieza {
+  translate: 0 -10px;
+}
+
+body:not([data-fase]) .proyecto[data-posicion='centro']:has(.proyecto-tapa:hover) .proyecto-halo {
+  scale: 1.08;
+}
+
+.proyecto[data-posicion='centro'] .proyecto-barrido {
+  animation: barrido-torre 1800ms var(--curva-barrido) 640ms both;
+}
+
+.proyecto-logo {
+  transition:
+    opacity 700ms var(--curva-suave),
+    translate 900ms var(--curva-entrada);
+}
+
+.proyecto-pie {
+  transition:
+    opacity 640ms var(--curva-suave) 560ms,
+    translate 900ms var(--curva-entrada) 560ms;
+}
+
+.proyecto:not([data-posicion='centro']) .proyecto-pie {
+  opacity: 0;
+  translate: 0 12px;
+  transition-duration: 280ms, 360ms;
+  transition-delay: 0ms;
+  transition-timing-function: var(--curva-salida);
+}
+
+.carrusel-pista[data-inmersion] .proyecto:not([data-inmersa]) :is(.proyecto-figura, .proyecto-marca) {
+  opacity: 0;
+}
+
+.carrusel-pista[data-inmersion] :is(.proyecto-pie, .proyecto[data-inmersa] .proyecto-marca) {
+  opacity: 0;
+  translate: 0 -10px;
+  transition-delay: 0ms;
+}
+
+.proyecto[data-inmersa] .proyecto-figura {
+  scale: 1.12;
+}
+
+.carrusel-pista[data-inmersion] ~ .carrusel-flecha {
+  opacity: 0;
+  pointer-events: none;
+}
+
+body[data-fase='carga'] .proyecto-pieza {
+  translate: 0 101%;
+}
+
+body[data-fase='carga'] .proyecto-logo {
+  opacity: 0;
+  translate: 0 16px;
+}
+
+body[data-fase='carga'] .proyecto-pie {
+  opacity: 0;
+  translate: 0 14px;
+}
+
+body[data-fase='carga'] .proyecto[data-posicion] .proyecto-barrido {
+  animation: none;
+}
+
+body[data-fase='entrada'] .proyecto-pieza {
+  transition: translate 1900ms var(--curva-escena) 260ms;
+}
+
+body[data-fase='entrada'] .proyecto:not([data-posicion='centro']) .proyecto-pieza {
+  transition-delay: 720ms;
+}
+
+body[data-fase='entrada'] .proyecto-logo {
+  transition:
+    opacity 900ms var(--curva-suave) 1250ms,
+    translate 1100ms var(--curva-entrada) 1250ms;
+}
+
+body[data-fase='entrada'] .proyecto:not([data-posicion='centro']) .proyecto-logo {
+  transition-delay: 1600ms;
+}
+
+body[data-fase='entrada'] .proyecto-pie {
+  transition-delay: 1800ms;
+}
+
+body[data-fase='entrada'] .proyecto[data-posicion='centro'] .proyecto-barrido {
+  animation: barrido-torre 2100ms var(--curva-barrido) 1350ms both;
+}

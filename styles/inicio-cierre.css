@@ -1,0 +1,324 @@
+.cifras {
+  max-width: calc(var(--ancho-maximo) + var(--margen-pagina) * 2);
+  margin: 0 auto;
+}
+
+.cifras-lista {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: end;
+  gap: clamp(24px, 3vw, 56px);
+  margin: var(--espacio-9) 0 0;
+}
+
+.cifra {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--espacio-4);
+  margin-bottom: calc(var(--i) * clamp(18px, 2.6vw, 44px));
+  padding-top: var(--espacio-5);
+  border-top: 1px solid var(--color-linea);
+}
+
+.cifra-valor {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+  font-size: var(--texto-cifra);
+  font-weight: var(--peso-titular);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+  color: transparent;
+  background: linear-gradient(180deg, var(--color-marfil) 0%, var(--color-arena-clara) 48%, var(--color-arena) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.cifra-signo {
+  margin-right: 0.04em;
+  font-size: 0.56em;
+  line-height: 1.3;
+}
+
+.cifra-numero {
+  display: inline-block;
+  min-width: calc(var(--digitos, 1) * 0.62em);
+  font-variant-numeric: tabular-nums;
+}
+
+.cifra-etiqueta {
+  max-width: 16ch;
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  line-height: 1.5;
+  letter-spacing: var(--tracking-etiqueta);
+  text-transform: uppercase;
+  color: var(--color-texto-suave);
+}
+
+.contacto {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(40px, 7vw, 140px);
+  padding: var(--seccion-vertical) var(--margen-pagina);
+  overflow: hidden;
+  background:
+    radial-gradient(110% 90% at 88% 0%, rgba(157, 190, 134, 0.16) 0%, rgba(157, 190, 134, 0) 56%),
+    linear-gradient(160deg, var(--color-verde) 0%, var(--color-verde-profundo) 56%, var(--color-verde-noche) 100%);
+}
+
+.contacto::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  z-index: -1;
+  height: 46%;
+  opacity: 0.2;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 200' preserveAspectRatio='none'%3E%3Cpath d='M500 0L-1750 200M500 0L-1500 200M500 0L-1250 200M500 0L-1000 200M500 0L-750 200M500 0L-500 200M500 0L-250 200M500 0L0 200M500 0L250 200M500 0L500 200M500 0L750 200M500 0L1000 200M500 0L1250 200M500 0L1500 200M500 0L1750 200M500 0L2000 200M500 0L2250 200M500 0L2500 200M500 0L2750 200M0 6H1000M0 15H1000M0 28H1000M0 46H1000M0 70H1000M0 102H1000M0 146H1000M0 199H1000' fill='none' stroke='%239DBE86' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 30%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 30%);
+}
+
+.contacto .seccion-etiqueta {
+  color: var(--color-arena-clara);
+}
+
+.contacto-titulo {
+  max-width: 12ch;
+  margin-top: var(--espacio-5);
+  font-size: var(--texto-titulo);
+  font-weight: var(--peso-titular);
+  line-height: var(--interlineado-titular);
+  letter-spacing: var(--tracking-titular);
+}
+
+.contacto-detalle {
+  max-width: 30ch;
+  margin-top: var(--espacio-5);
+  font-size: var(--texto-cuerpo-grande);
+  line-height: 1.55;
+  color: var(--color-marfil-80);
+}
+
+.compositor {
+  display: grid;
+  gap: var(--espacio-6);
+  padding: clamp(24px, 3.2vw, 44px);
+  border-radius: var(--radio-tarjeta);
+  background: rgba(19, 34, 16, 0.5);
+  -webkit-backdrop-filter: var(--desenfoque-vidrio);
+  backdrop-filter: var(--desenfoque-vidrio);
+  box-shadow: inset 0 0 0 1px rgba(244, 238, 231, 0.12), var(--sombra-tarjeta);
+}
+
+.compositor-opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-3);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.compositor-pregunta {
+  float: left;
+  width: 100%;
+  margin-bottom: var(--espacio-4);
+  padding: 0;
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  letter-spacing: var(--tracking-micro);
+  text-transform: uppercase;
+  color: var(--color-arena-clara);
+}
+
+.opcion {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+}
+
+.opcion input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.opcion span {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: var(--radio-pildora);
+  font-size: var(--texto-pequeno);
+  font-weight: var(--peso-titular);
+  color: var(--color-marfil);
+  box-shadow: inset 0 0 0 1px rgba(244, 238, 231, 0.34);
+}
+
+.opcion span::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--color-marfil);
+  opacity: 0;
+  scale: 0.88;
+  transition:
+    opacity var(--duracion-corta) var(--curva-suave),
+    scale var(--duracion-media) var(--curva-resorte);
+}
+
+.opcion input:hover + span::before {
+  opacity: 0.12;
+  scale: 1;
+}
+
+.opcion input:checked + span {
+  color: var(--color-verde);
+}
+
+.opcion input:checked + span::before {
+  opacity: 1;
+  scale: 1;
+}
+
+.opcion input:focus-visible + span {
+  outline: 2px solid var(--color-arena-clara);
+  outline-offset: 3px;
+}
+
+.compositor-accion {
+  justify-self: start;
+}
+
+.pie {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: var(--espacio-10) var(--margen-pagina) var(--espacio-6);
+  background: var(--color-fondo-profundo);
+}
+
+.pie-superior {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+  gap: var(--espacio-8);
+  max-width: var(--ancho-maximo);
+  margin: 0 auto;
+}
+
+.pie-marca {
+  display: block;
+  width: clamp(150px, 14vw, 210px);
+  align-self: start;
+}
+
+.pie-marca img {
+  width: 100%;
+  height: auto;
+}
+
+.pie-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--espacio-6);
+}
+
+.pie-titulo {
+  margin-bottom: var(--espacio-4);
+  color: var(--color-arena-clara);
+}
+
+.pie-nav ul {
+  display: grid;
+  gap: var(--espacio-1);
+}
+
+.pie-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-size: var(--texto-pequeno);
+  color: var(--color-texto-suave);
+  text-decoration: none;
+  transition: color var(--duracion-micro) var(--curva-suave);
+}
+
+.pie-nav a:hover,
+.pie-nav a:focus-visible {
+  color: var(--color-texto);
+}
+
+.pie-ciudades {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  font-size: var(--texto-pequeno);
+  color: var(--color-texto-tenue);
+}
+
+.pie-inferior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-5);
+  max-width: var(--ancho-maximo);
+  margin: var(--espacio-10) auto 0;
+  padding-top: var(--espacio-5);
+  border-top: 1px solid var(--color-linea);
+}
+
+.pie-legal {
+  font-size: var(--texto-micro);
+  letter-spacing: 0.06em;
+  color: var(--color-texto-tenue);
+}
+
+.pie-subir {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  letter-spacing: var(--tracking-micro);
+  text-transform: uppercase;
+  color: var(--color-texto-suave);
+  text-decoration: none;
+}
+
+.pie-subir svg {
+  width: 14px;
+  height: 14px;
+  transition: translate var(--duracion-media) var(--curva-entrada);
+}
+
+.pie-subir:hover svg,
+.pie-subir:focus-visible svg {
+  translate: 0 -3px;
+}
+
+.pie-horizonte {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: -1;
+  height: 46%;
+  opacity: 0.1;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 200' preserveAspectRatio='none'%3E%3Cpath d='M500 0L-1750 200M500 0L-1500 200M500 0L-1250 200M500 0L-1000 200M500 0L-750 200M500 0L-500 200M500 0L-250 200M500 0L0 200M500 0L250 200M500 0L500 200M500 0L750 200M500 0L1000 200M500 0L1250 200M500 0L1500 200M500 0L1750 200M500 0L2000 200M500 0L2250 200M500 0L2500 200M500 0L2750 200M0 6H1000M0 15H1000M0 28H1000M0 46H1000M0 70H1000M0 102H1000M0 146H1000M0 199H1000' fill='none' stroke='%23D8BCA2' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 50%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 50%);
+}

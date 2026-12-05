@@ -1,120 +1,74 @@
-import { iniciarLogoDinamico } from '../../js/logo-navbar.js';
+import { lanzamientos, proyectos } from './portafolio-datos.js?v=20261205g';
+import { emitir, escuchar } from './bus-vitrina.js?v=20261205g';
+import { dosFrames, esperar, precargarImagen } from './coreografia.js?v=20261205g';
+import { crearTorres } from './torres-proyectos.js?v=20261205g';
+import { crearParalaje } from './paralaje-escena.js?v=20261205g';
+import { crearTicker } from './ticker-lanzamientos.js?v=20261205g';
+import { crearCursorExplorar } from './cursor-explorar.js?v=20261205g';
+import { crearIntro } from './intro-cinematica.js?v=20261205g';
 
-const portafolio = [
-  {
-    id: 'playa-salguero',
-    logo: 'playa-salguero',
-    nombre: 'MAVA Playa Salguero',
-    sub: 'Playa Salguero · Santa Marta',
-    territorio: 'Santa Marta',
-    estado: 'En venta · 2 Torres · 23 Pisos',
-    imagen: 'playa-salguero/assets/img/fachada-frontal.webp',
-    href: 'playa-salguero/index.html',
-    cta: 'Explorar Pisos y Disponibilidad'
-  },
-  {
-    id: 'mava-bogota',
-    logo: 'mava-92',
-    nombre: 'MAVA 92 · Bogotá',
-    sub: 'Chicó · Bogotá D.C.',
-    territorio: 'Bogotá D.C.',
-    estado: 'Próximamente',
-    imagen: 'playa-salguero/assets/img/fachada-esquina.webp',
-    href: 'playa-salguero/index.html#contacto',
-    cta: 'Solicitar Información'
-  },
-  {
-    id: 'mava-medellin',
-    logo: 'altos-de-la-frontera',
-    nombre: 'Altos de la Frontera',
-    sub: 'El Poblado · Medellín',
-    territorio: 'Medellín',
-    estado: 'Próximamente',
-    imagen: 'playa-salguero/assets/img/zona-rooftop-piscina.webp',
-    href: 'playa-salguero/index.html#contacto',
-    cta: 'Solicitar Información'
-  }
-];
+const seleccionar = (selector) => document.querySelector(selector);
 
-const lanzamientos = ['MAVA Bogotá', 'MAVA Medellín', 'MAVA Cartagena', 'Lanzamiento Cota'];
-
-export function initVitrinaInmersiva() {
-  const imgEl = document.getElementById('vitrina-fondo');
-  const logoEl = document.getElementById('vitrina-logo');
-  const tituloEl = document.getElementById('vitrina-titulo');
-  const subEl = document.getElementById('vitrina-sub');
-  const territorioEl = document.getElementById('vitrina-territorio');
-  const estadoEl = document.getElementById('vitrina-estado');
-  const ctaEl = document.getElementById('btn-explorar-pisos');
-  const prevNombreEl = document.getElementById('vitrina-prev-nombre');
-  const nextNombreEl = document.getElementById('vitrina-next-nombre');
-  const lanzNombreEl = document.getElementById('vitrina-lanz-nombre');
-  const btnProyPrev = document.getElementById('btn-proy-prev');
-  const btnProyNext = document.getElementById('btn-proy-next');
-  const btnLanzPrev = document.getElementById('btn-lanz-prev');
-  const btnLanzNext = document.getElementById('btn-lanz-next');
-
-  if (!imgEl || !tituloEl || !ctaEl) return;
-
-  const logoApi = iniciarLogoDinamico({
-    imagen: logoEl,
-    subtitulo: subEl,
-    rutaBase: '../assets/logos/',
-    proyecto: { slug: 'playa-salguero', nombre: 'MAVA Playa Salguero' }
-  });
-
-  let indiceProyecto = 0;
-  let indiceLanzamiento = 0;
-
-  const modulo = (i, total) => (i + total) % total;
-
-  function renderSlide() {
-    const slide = portafolio[indiceProyecto];
-    const prevSlide = portafolio[modulo(indiceProyecto - 1, portafolio.length)];
-    const nextSlide = portafolio[modulo(indiceProyecto + 1, portafolio.length)];
-
-    imgEl.src = slide.imagen;
-    imgEl.alt = `Fachada de ${slide.nombre}`;
-    logoApi?.cambiarProyecto(slide.logo);
-    tituloEl.textContent = slide.nombre;
-    if (subEl) subEl.textContent = slide.sub;
-    if (territorioEl) territorioEl.textContent = slide.territorio || '';
-    estadoEl.textContent = slide.estado;
-    prevNombreEl.textContent = prevSlide.nombre;
-    nextNombreEl.textContent = nextSlide.nombre;
-    ctaEl.href = slide.href;
-    ctaEl.textContent = slide.cta;
-  }
-
-  function renderLanzamiento() {
-    lanzNombreEl.textContent = lanzamientos[indiceLanzamiento];
-  }
-
-  const moverProyecto = (delta) => {
-    indiceProyecto = modulo(indiceProyecto + delta, portafolio.length);
-    renderSlide();
-  };
-
-  btnProyPrev.addEventListener('click', () => moverProyecto(-1));
-  btnProyNext.addEventListener('click', () => moverProyecto(1));
-
-  btnLanzPrev.addEventListener('click', () => {
-    indiceLanzamiento = modulo(indiceLanzamiento - 1, lanzamientos.length);
-    renderLanzamiento();
-  });
-
-  btnLanzNext.addEventListener('click', () => {
-    indiceLanzamiento = modulo(indiceLanzamiento + 1, lanzamientos.length);
-    renderLanzamiento();
-  });
-
-  document.addEventListener('keydown', (ev) => {
-    if (ev.key === 'ArrowLeft') moverProyecto(-1);
-    if (ev.key === 'ArrowRight') moverProyecto(1);
-  });
-
-  renderSlide();
-  renderLanzamiento();
+async function coreografiarEntrada(cuerpo) {
+  const recortes = proyectos.map((proyecto) => precargarImagen(proyecto.recorte));
+  await Promise.race([Promise.all(recortes), esperar(2400)]);
+  await dosFrames();
+  cuerpo.dataset.fase = 'entrada';
+  await esperar(3900);
+  if (cuerpo.dataset.fase === 'entrada') delete cuerpo.dataset.fase;
 }
 
-initVitrinaInmersiva();
+function iniciarVitrina() {
+  const cuerpo = document.body;
+  const escenario = seleccionar('[data-escenario]');
+  if (!escenario) return;
+
+  const torres = crearTorres({
+    escenario,
+    carrusel: seleccionar('[data-carrusel]'),
+    pista: seleccionar('[data-pista]'),
+    flechas: [...document.querySelectorAll('.carrusel-flecha')],
+    anuncio: seleccionar('[data-anuncio]'),
+    proyectos
+  });
+  crearTicker({ raiz: seleccionar('[data-lanzamientos]'), lanzamientos });
+  crearCursorExplorar({ cursor: seleccionar('[data-cursor-flotante]'), escenario });
+  crearParalaje({
+    escenario,
+    luz: seleccionar('[data-luz]'),
+    capas: [
+      { elemento: seleccionar('[data-paralaje="fondo"]'), x: -14, y: -8 },
+      { elemento: seleccionar('[data-paralaje="torres"]'), x: -9, y: -4 }
+    ].filter((capa) => capa.elemento)
+  });
+  const intro = crearIntro({ escena: torres, escenario });
+
+  escuchar('intro:inicio', () => {
+    escenario.dataset.modo = 'intro';
+  });
+  escuchar('intro:cierre', () => {
+    delete escenario.dataset.modo;
+  });
+
+  addEventListener('pageshow', async (evento) => {
+    if (!evento.persisted) return;
+    cuerpo.dataset.fase = 'salto';
+    intro.reiniciar();
+    delete escenario.dataset.modo;
+    emitir('vitrina:bloqueo', { activo: false });
+    await torres.reiniciar();
+    await dosFrames();
+    delete cuerpo.dataset.fase;
+  });
+
+  torres.irAHash();
+  coreografiarEntrada(cuerpo).then(() => {
+    const conIntro = proyectos.find((proyecto) => proyecto.intro);
+    const calentar = () => intro.calentar(conIntro, 'metadata');
+    if (!conIntro) return;
+    if ('requestIdleCallback' in window) requestIdleCallback(calentar, { timeout: 2000 });
+    else calentar();
+  });
+}
+
+iniciarVitrina();

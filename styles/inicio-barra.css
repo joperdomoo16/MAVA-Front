@@ -1,0 +1,328 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+.saltar {
+  position: fixed;
+  left: 16px;
+  top: 12px;
+  z-index: var(--capa-modal);
+  padding: 12px 18px;
+  border-radius: var(--radio-pildora);
+  font-size: var(--texto-pequeno);
+  font-weight: var(--peso-titular);
+  color: var(--color-negro-mava);
+  text-decoration: none;
+  background: var(--color-marfil);
+  translate: 0 -180%;
+  transition: translate var(--duracion-corta) var(--curva-entrada);
+}
+
+.saltar:focus-visible {
+  translate: 0 0;
+}
+
+.inicio-barra {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: var(--capa-flotante);
+  display: flex;
+  justify-content: center;
+  padding: clamp(12px, 2svh, 22px) var(--margen-pagina) 0;
+  pointer-events: none;
+  transition:
+    translate 720ms var(--curva-entrada),
+    opacity 480ms var(--curva-suave);
+}
+
+.inicio-barra[data-oculta] {
+  translate: 0 calc(-100% - 16px);
+  opacity: 0;
+  transition-duration: 460ms, 320ms;
+  transition-timing-function: var(--curva-salida), var(--curva-suave);
+}
+
+body[data-fase='carga'] .inicio-barra {
+  translate: 0 -24px;
+  opacity: 0;
+}
+
+body[data-fase='entrada'] .inicio-barra {
+  transition-delay: 1100ms;
+  transition-duration: 1200ms, 900ms;
+}
+
+.barra-pildora {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-5);
+  width: min(100%, 1060px);
+  min-height: 64px;
+  padding: 8px 8px 8px 22px;
+  border-radius: var(--radio-pildora);
+  pointer-events: auto;
+}
+
+.barra-pildora::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--color-vidrio);
+  -webkit-backdrop-filter: var(--desenfoque-vidrio);
+  backdrop-filter: var(--desenfoque-vidrio);
+  box-shadow: var(--sombra-vidrio), inset 0 0 0 1px var(--color-marfil-08);
+}
+
+.barra-pildora::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--color-vidrio-denso);
+  opacity: 0;
+  transition: opacity 600ms var(--curva-suave);
+}
+
+.inicio-barra[data-solida] .barra-pildora::after {
+  opacity: 1;
+}
+
+.barra-marca {
+  display: block;
+  flex: none;
+  width: 68px;
+  border-radius: 6px;
+}
+
+.barra-marca img {
+  width: 100%;
+  height: auto;
+}
+
+.barra-enlaces {
+  display: flex;
+  align-items: center;
+  gap: clamp(4px, 1.4vw, 24px);
+  margin: 0 auto;
+}
+
+.barra-enlaces a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--espacio-3);
+  font-size: var(--texto-pequeno);
+  font-weight: var(--peso-titular);
+  letter-spacing: 0.02em;
+  color: var(--color-texto-suave);
+  text-decoration: none;
+  transition: color var(--duracion-micro) var(--curva-suave);
+}
+
+.barra-enlaces a::after {
+  content: '';
+  position: absolute;
+  left: var(--espacio-3);
+  right: var(--espacio-3);
+  bottom: 9px;
+  height: 1px;
+  background: var(--color-arena-clara);
+  scale: 0 1;
+  transform-origin: 100% 50%;
+  transition: scale var(--duracion-media) var(--curva-entrada);
+}
+
+.barra-enlaces a:hover,
+.barra-enlaces a:focus-visible {
+  color: var(--color-texto);
+}
+
+.barra-enlaces a:hover::after,
+.barra-enlaces a:focus-visible::after {
+  scale: 1 1;
+  transform-origin: 0 50%;
+}
+
+.barra-whatsapp {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 48px;
+  min-height: 48px;
+  padding: 0;
+  border-radius: var(--radio-pildora);
+  color: var(--color-marfil);
+  text-decoration: none;
+  background: var(--color-verde);
+  box-shadow: inset 0 0 0 1px var(--color-verde-luz-18), var(--sombra-flotante);
+}
+
+.barra-whatsapp::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--color-verde-hover);
+  opacity: 0;
+  scale: 0.9 0.8;
+  transition:
+    opacity var(--duracion-corta) var(--curva-suave),
+    scale var(--duracion-media) var(--curva-entrada);
+}
+
+.barra-whatsapp:hover::before,
+.barra-whatsapp:focus-visible::before {
+  opacity: 1;
+  scale: 1;
+}
+
+.barra-whatsapp svg {
+  width: 20px;
+  height: 20px;
+}
+
+.barra-menu {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--radio-pildora);
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  letter-spacing: var(--tracking-etiqueta);
+  text-transform: uppercase;
+  background: var(--color-marfil-08);
+  box-shadow: inset 0 0 0 1px var(--color-marfil-14);
+  cursor: pointer;
+}
+
+.barra-menu-lineas {
+  position: relative;
+  width: 16px;
+  height: 8px;
+}
+
+.barra-menu-lineas::before,
+.barra-menu-lineas::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  border-radius: 2px;
+  background: currentColor;
+  transition:
+    translate var(--duracion-media) var(--curva-entrada),
+    scale var(--duracion-media) var(--curva-entrada);
+}
+
+.barra-menu-lineas::before {
+  top: 0;
+}
+
+.barra-menu-lineas::after {
+  bottom: 0;
+  scale: 0.62 1;
+  transform-origin: 0 50%;
+}
+
+.barra-pildora[data-abierta] .barra-menu-lineas::before {
+  translate: 0 3.25px;
+}
+
+.barra-pildora[data-abierta] .barra-menu-lineas::after {
+  translate: 0 -3.25px;
+  scale: 1 1;
+}
+
+.firma {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  font-size: var(--texto-micro);
+  font-weight: var(--peso-titular);
+  letter-spacing: 0.08em;
+  color: var(--color-texto-tenue);
+}
+
+.firma-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: var(--color-marfil);
+  box-shadow: inset 0 0 0 1px rgba(32, 24, 21, 0.06), var(--sombra-flotante);
+}
+
+.firma-chip img {
+  width: auto;
+  height: 21px;
+}
+
+.whatsapp-flotante {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: var(--capa-flotante);
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  color: var(--color-marfil);
+  background: var(--color-verde);
+  box-shadow: inset 0 0 0 1px var(--color-verde-luz-40), var(--sombra-flotante);
+  opacity: 0;
+  scale: 0.6;
+  translate: 0 14px;
+  pointer-events: none;
+  transition:
+    opacity 360ms var(--curva-suave),
+    scale 620ms var(--curva-resorte),
+    translate 620ms var(--curva-entrada);
+}
+
+.whatsapp-flotante[data-visible] {
+  opacity: 1;
+  scale: 1;
+  translate: 0 0;
+  pointer-events: auto;
+}
+
+.whatsapp-flotante:hover,
+.whatsapp-flotante:focus-visible {
+  scale: 1.06;
+}
+
+.whatsapp-flotante svg {
+  width: 26px;
+  height: 26px;
+}
+
+[data-revelar] {
+  opacity: 0;
+  translate: 0 40px;
+  transition:
+    opacity 1000ms var(--curva-suave) var(--retraso, 0ms),
+    translate 1300ms var(--curva-entrada) var(--retraso, 0ms);
+}
+
+[data-revelar][data-revelado] {
+  opacity: 1;
+  translate: 0 0;
+}
