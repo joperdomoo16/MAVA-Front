@@ -1,11 +1,11 @@
-import { lanzamientos, proyectos } from './portafolio-datos.js?v=20261205g';
-import { emitir, escuchar } from './bus-vitrina.js?v=20261205g';
-import { dosFrames, esperar, precargarImagen } from './coreografia.js?v=20261205g';
-import { crearTorres } from './torres-proyectos.js?v=20261205g';
-import { crearParalaje } from './paralaje-escena.js?v=20261205g';
-import { crearTicker } from './ticker-lanzamientos.js?v=20261205g';
-import { crearCursorExplorar } from './cursor-explorar.js?v=20261205g';
-import { crearIntro } from './intro-cinematica.js?v=20261205g';
+import { lanzamientos, proyectos } from './portafolio-datos.js?v=20261205n';
+import { emitir, escuchar } from './bus-vitrina.js?v=20261205n';
+import { dosFrames, esperar, precargarImagen } from './coreografia.js?v=20261205n';
+import { crearTorres } from './torres-proyectos.js?v=20261205n';
+import { crearParalaje } from './paralaje-escena.js?v=20261205n';
+import { crearTicker } from './ticker-lanzamientos.js?v=20261205n';
+import { crearCursorExplorar } from './cursor-explorar.js?v=20261205n';
+import { crearIntro } from './intro-cinematica.js?v=20261205n';
 
 const seleccionar = (selector) => document.querySelector(selector);
 

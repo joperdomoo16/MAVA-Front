@@ -1,5 +1,5 @@
-import { emitir, escuchar } from './bus-vitrina.js?v=20261205g';
-import { dosFrames, esperar, esperarTransicion, movimientoReducido } from './coreografia.js?v=20261205g';
+import { emitir, escuchar } from './bus-vitrina.js?v=20261205n';
+import { dosFrames, esperar, esperarTransicion, movimientoReducido } from './coreografia.js?v=20261205n';
 
 const consultaAmplia = matchMedia('(min-width: 960px)');
 const umbralDeslizar = 44;
@@ -155,7 +155,18 @@ export function crearTorres({ escenario, carrusel, pista, flechas, anuncio, proy
     gesto = null;
   });
 
-  const indiceHash = () => articulos.findIndex((articulo) => articulo.id === decodeURIComponent(location.hash.slice(1)));
+  const leerHash = () => {
+    try {
+      return decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return '';
+    }
+  };
+
+  const indiceHash = () => {
+    const id = leerHash();
+    return id ? articulos.findIndex((articulo) => articulo.id === id) : -1;
+  };
 
   function irAHash() {
     const indice = indiceHash();

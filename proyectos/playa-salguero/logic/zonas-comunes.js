@@ -1,4 +1,5 @@
-import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205g';
+import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205n';
+import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205n';
 
 const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
 const CURVA_SALIDA = 'cubic-bezier(0.64, 0, 0.78, 0)';
@@ -30,7 +31,7 @@ export function crearZonasComunes({ niveles, abrirLightbox }) {
     boton.className = 'ps-pestana btn-nivel-zona';
     boton.setAttribute('role', 'tab');
     boton.setAttribute('aria-selected', 'false');
-    boton.innerHTML = `<strong>${principal}</strong>${torre ? `<span>${torre}</span>` : ''}`;
+    boton.innerHTML = `<strong>${escaparHtml(principal)}</strong>${torre ? `<span>${escaparHtml(torre)}</span>` : ''}`;
     boton.addEventListener('click', () => seleccionar(nivel.id, true));
     tabs.append(boton);
     botones.set(nivel.id, boton);
@@ -40,10 +41,11 @@ export function crearZonasComunes({ niveles, abrirLightbox }) {
     const boton = document.createElement('button');
     boton.type = 'button';
     boton.className = 'zona-card';
+    const titulo = escaparHtml(item.titulo);
     boton.innerHTML = `
-      <img src="${item.imagen}" alt="${item.titulo} · MAVA Playa Salguero" loading="lazy" decoding="async">
+      <img src="${escaparHtml(rutaSegura(item.imagen))}" alt="${titulo} · MAVA Playa Salguero" loading="lazy" decoding="async">
       <span class="zona-card-pie">
-        <span><strong>${item.titulo}</strong><small>${item.categoria}</small></span>
+        <span><strong>${titulo}</strong><small>${escaparHtml(item.categoria)}</small></span>
         <span class="zona-card-lupa">${lupa}</span>
       </span>`;
     boton.addEventListener('click', () => abrirLightbox(item.imagen, `${item.titulo} · ${nivel.nombre}`));
@@ -52,7 +54,7 @@ export function crearZonasComunes({ niveles, abrirLightbox }) {
 
   function pintar(nivel) {
     descripcion.textContent = nivel.descripcion;
-    amenidades.innerHTML = (nivel.amenidades || []).map((item) => `<li>${item}</li>`).join('');
+    amenidades.innerHTML = (nivel.amenidades || []).map((item) => `<li>${escaparHtml(item)}</li>`).join('');
     galeria.dataset.cantidad = String(nivel.items.length);
     galeria.replaceChildren(...nivel.items.map((item) => tarjeta(item, nivel)));
   }

@@ -1,16 +1,22 @@
 .hero-fachada {
   --alto-sotanos: clamp(46px, 4.4vw, 58px);
+  --respiro-superior: clamp(10px, 1.2vw, 18px);
+  --respiro-inferior: clamp(26px, 2.6vw, 40px);
+  --ancho-marco: min(94vw, clamp(680px, calc((100svh - var(--altura-header) - var(--respiro-superior) - var(--respiro-inferior) - var(--alto-sotanos)) * 4 / 3), 1480px));
+  position: relative;
+  isolation: isolate;
   background:
     radial-gradient(58% 46% at 50% 0%, rgba(183, 144, 113, 0.2), transparent 72%),
     radial-gradient(42% 54% at 0% 100%, rgba(41, 71, 30, 0.24), transparent 74%),
     linear-gradient(180deg, #2B211C 0%, #1D1613 100%);
-  padding: calc(var(--altura-header) + clamp(12px, 1.6vw, 22px)) 0 calc(clamp(32px, 4vw, 52px) + 28px);
+  min-height: 100svh;
+  padding: calc(var(--altura-header) + var(--respiro-superior)) 0 var(--respiro-inferior);
   color: var(--ps-marfil);
   font-family: var(--fuente-cuerpo);
 }
 
 .hero-fachada-grid {
-  width: min(94vw, clamp(680px, calc((100svh - var(--altura-header) - 56px - var(--alto-sotanos)) * 4 / 3), 1320px));
+  width: var(--ancho-marco);
   margin: 0 auto;
   display: grid;
   grid-template-columns: 0px minmax(0, 1fr);
@@ -114,42 +120,6 @@
   pointer-events: none;
   backdrop-filter: blur(8px);
 }
-
-.fachada-volver-flotante {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  isolation: isolate;
-  padding: 8px 16px 8px 12px;
-  border-radius: 999px;
-  background: rgba(32, 24, 21, 0.82);
-  border: 1px solid rgba(183, 144, 113, 0.55);
-  color: #FFFFFF;
-  font-size: 12px;
-  font-weight: 600;
-  text-decoration: none;
-  backdrop-filter: blur(8px);
-  transition: opacity 0.25s var(--curva-foco);
-}
-
-.fachada-volver-flotante::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background: var(--mava-verde);
-  opacity: 0;
-  transition: opacity 240ms var(--curva-foco);
-}
-
-.fachada-volver-flotante svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.fachada-volver-flotante:is(:hover, :focus-visible)::before { opacity: 1; }
-.hero-fachada.panel-abierto .fachada-volver-flotante { opacity: 0; pointer-events: none; }
 
 .fachada-torre-tag {
   position: absolute;
@@ -349,5 +319,4 @@
 @media (max-width: 520px) {
   .fp-chips { grid-template-columns: repeat(4, 1fr); }
   .fachada-etiqueta { top: 10px; left: 10px; max-width: calc(100% - 20px); padding: 6px 12px; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .fachada-volver-flotante { display: none; }
 }

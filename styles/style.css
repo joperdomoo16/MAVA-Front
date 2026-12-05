@@ -47,6 +47,7 @@
 
   --fuente-titular: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --fuente-cuerpo: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --peso-ligero: 300;
   --peso-cuerpo: 400;
   --peso-titular: 600;
   --peso-enfasis: 700;
@@ -62,6 +63,8 @@
   --texto-gigante: clamp(2rem, 1.2rem + 2.8vw, 3.75rem);
   --texto-indice: clamp(1.5rem, 1.1rem + 1.4vw, 2.375rem);
   --texto-cifra: clamp(2.25rem, 1.5rem + 2vw, 3.5rem);
+  --texto-editorial: clamp(2.375rem, 1.3rem + 3.6vw, 5.25rem);
+  --texto-ficha: clamp(1.0625rem, 0.98rem + 0.3vw, 1.25rem);
 
   --interlineado-display: 0.86;
   --interlineado-titular: 0.98;

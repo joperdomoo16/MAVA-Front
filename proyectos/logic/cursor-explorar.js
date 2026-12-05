@@ -1,5 +1,5 @@
-import { escuchar } from './bus-vitrina.js?v=20261205g';
-import { movimientoReducido } from './coreografia.js?v=20261205g';
+import { escuchar } from './bus-vitrina.js?v=20261205n';
+import { movimientoReducido } from './coreografia.js?v=20261205n';
 
 export function crearCursorExplorar({ cursor, escenario }) {
   if (!cursor || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;

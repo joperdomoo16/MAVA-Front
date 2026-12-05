@@ -28,20 +28,6 @@
   }
 }
 
-@keyframes descenso {
-  0% {
-    translate: -101% 0;
-  }
-
-  55% {
-    translate: 0 0;
-  }
-
-  100% {
-    translate: 101% 0;
-  }
-}
-
 .portada {
   --alto-suelo: clamp(116px, 17svh, 180px);
   --tope-escena: clamp(96px, 13svh, 132px);
@@ -146,6 +132,7 @@
   width: min(62vw, 980px);
   pointer-events: none;
   will-change: translate;
+  container-type: size;
 }
 
 .skyline {
@@ -158,6 +145,7 @@
   --alto: var(--alto-amplio);
   --x: var(--x-amplio);
   --suelo: 0%;
+  --desfase-rotulo: 6cqh;
   position: absolute;
   z-index: var(--capa, 1);
   left: var(--x);
@@ -168,6 +156,7 @@
 
 .silueta-frente {
   --suelo: -6%;
+  --desfase-rotulo: 0px;
 }
 
 .silueta-recorte {
@@ -291,10 +280,11 @@ body:not([data-fase]) .skyline:has(.silueta-tapa:hover) .silueta:not(:has(.silue
 .silueta-rotulo {
   position: absolute;
   left: 50%;
-  top: calc(var(--base) * 100% + 16px);
+  top: calc(var(--base) * 100% + 18px + var(--desfase-rotulo));
   display: grid;
   justify-items: center;
-  gap: 4px;
+  gap: 6px;
+  line-height: 1;
   text-align: center;
   white-space: nowrap;
   translate: -50% 0;

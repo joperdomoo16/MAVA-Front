@@ -1,4 +1,4 @@
-import { numeroSuite, obtenerPlantilla } from './unidades-torre.js?v=20261205g';
+import { numeroSuite, obtenerPlantilla } from './unidades-torre.js?v=20261205n';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 

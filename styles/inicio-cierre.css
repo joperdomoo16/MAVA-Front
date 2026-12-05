@@ -87,12 +87,12 @@
 }
 
 .contacto-titulo {
-  max-width: 12ch;
+  max-width: 13ch;
   margin-top: var(--espacio-5);
-  font-size: var(--texto-titulo);
-  font-weight: var(--peso-titular);
-  line-height: var(--interlineado-titular);
-  letter-spacing: var(--tracking-titular);
+  font-size: clamp(2.25rem, 1.3rem + 2.8vw, 4.25rem);
+  font-weight: var(--peso-ligero);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
 }
 
 .contacto-detalle {

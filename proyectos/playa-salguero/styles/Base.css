@@ -53,32 +53,6 @@
 .btn-primario:active,
 .btn-secundario:active { translate: 0 1px; }
 
-.wa-flotante {
-  position: fixed;
-  right: max(22px, env(safe-area-inset-right));
-  bottom: max(28px, env(safe-area-inset-bottom));
-  z-index: 70;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: #1FA855;
-  color: #FFFFFF;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.25) inset, 0 12px 28px rgba(10, 7, 6, 0.42), 0 2px 6px rgba(10, 7, 6, 0.24);
-  transition: opacity 320ms var(--curva-foco), scale 420ms var(--curva-resorte), translate 420ms var(--curva-resorte);
-}
-
-.wa-flotante:hover { scale: 1.07; translate: 0 -2px; }
-
-.wa-flotante[data-oculto] {
-  opacity: 0;
-  scale: 0.82;
-  translate: 0 12px;
-  pointer-events: none;
-}
-
 .franja-legal-fija {
   padding: 12px 4vw 14px;
   background: var(--ps-carbon-950);
@@ -251,13 +225,18 @@ html[data-revelado] [data-revelar]:not([data-visible]) .ps-rotulo::before { scal
 .lightbox-cerrar:hover { scale: 1.06; }
 .lightbox-cerrar svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 
-@media (max-width: 640px) {
-  .wa-flotante {
-    right: 16px;
-    bottom: 20px;
-    width: 50px;
-    height: 50px;
-  }
+.solo-lector {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
 
+@media (max-width: 640px) {
   .ps-rotulo span:last-child { display: none; }
 }

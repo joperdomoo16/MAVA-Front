@@ -2,7 +2,7 @@ const consultaCompacta = matchMedia('(max-width: 1080px)');
 const umbralSolida = 24;
 const umbralGesto = 6;
 
-export function iniciarCabeceraInmersiva({ cabecera, boton, menu, flotante, pie }) {
+export function iniciarCabeceraInmersiva({ cabecera, boton, menu, flotante, pie, portada }) {
   if (!cabecera) return;
   const textoBoton = boton?.querySelector('[data-menu-texto]');
   let ultimoY = scrollY;
@@ -68,6 +68,13 @@ export function iniciarCabeceraInmersiva({ cabecera, boton, menu, flotante, pie 
       },
       { rootMargin: '0px 0px -22% 0px' }
     ).observe(pie);
+  }
+
+  if (portada && flotante) {
+    new IntersectionObserver(
+      ([entrada]) => flotante.toggleAttribute('data-compacto', entrada.intersectionRatio > 0.42),
+      { threshold: [0, 0.42, 1] }
+    ).observe(portada);
   }
 
   abrir(false);

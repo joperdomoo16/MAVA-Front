@@ -1,10 +1,9 @@
-import { crearParalaje } from '../proyectos/logic/paralaje-escena.js?v=20261205g';
-import { crearEncabezado } from './inicio-encabezado.js?v=20261205g';
-import { crearPortada } from './inicio-portada.js?v=20261205g';
-import { crearRevelado } from './inicio-revelado.js?v=20261205g';
-import { crearIndice } from './inicio-indice.js?v=20261205g';
-import { crearCifras } from './inicio-cifras.js?v=20261205g';
-import { crearCompositor } from './inicio-contacto.js?v=20261205g';
+import { crearParalaje } from '../proyectos/logic/paralaje-escena.js?v=20261205n';
+import { crearEncabezado, crearAnclasCentradas } from './inicio-encabezado.js?v=20261205n';
+import { crearPortada } from './inicio-portada.js?v=20261205n';
+import { crearRevelado } from './inicio-revelado.js?v=20261205n';
+import { crearCifras } from './inicio-cifras.js?v=20261205n';
+import { crearCompositor } from './inicio-contacto.js?v=20261205n';
 
 const seleccionar = (selector) => document.querySelector(selector);
 const seleccionarTodos = (selector) => [...document.querySelectorAll(selector)];
@@ -18,6 +17,7 @@ function iniciarInicio() {
     flotante: seleccionar('[data-flotante-whatsapp]'),
     pie: seleccionar('.pie')
   });
+  crearAnclasCentradas();
   crearPortada({ cuerpo: document.body, portada });
   crearParalaje({
     escenario: portada,
@@ -32,7 +32,6 @@ function iniciarInicio() {
     elementos: seleccionarTodos('[data-revelar]'),
     manifiesto: seleccionar('[data-manifiesto]')
   });
-  crearIndice({ seccion: seleccionar('[data-indice]') });
   crearCifras({ numeros: seleccionarTodos('[data-contador]') });
   crearCompositor({ raiz: seleccionar('[data-compositor]') });
 }

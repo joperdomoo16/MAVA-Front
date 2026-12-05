@@ -252,66 +252,25 @@ body[data-fase='entrada'] .inicio-barra {
 .firma {
   display: inline-flex;
   align-items: center;
-  gap: var(--espacio-3);
-  font-size: var(--texto-micro);
-  font-weight: var(--peso-titular);
-  letter-spacing: 0.08em;
-  color: var(--color-texto-tenue);
+  gap: clamp(14px, 1.3vw, 22px);
+  margin: 0;
+  font-size: clamp(0.8125rem, 0.74rem + 0.22vw, 0.96875rem);
+  font-weight: var(--peso-enfasis);
+  letter-spacing: 0.015em;
+  color: rgba(244, 238, 231, 0.56);
+  white-space: nowrap;
 }
 
-.firma-chip {
-  display: inline-flex;
-  align-items: center;
-  height: 40px;
-  padding: 0 12px;
-  border-radius: 10px;
-  background: var(--color-marfil);
-  box-shadow: inset 0 0 0 1px rgba(32, 24, 21, 0.06), var(--sombra-flotante);
+.firma-divisor {
+  width: 1px;
+  height: clamp(30px, 2.7vw, 42px);
+  background: linear-gradient(180deg, transparent, rgba(216, 188, 162, 0.62) 22%, rgba(216, 188, 162, 0.62) 78%, transparent);
 }
 
-.firma-chip img {
+.firma-logo {
   width: auto;
-  height: 21px;
-}
-
-.whatsapp-flotante {
-  position: fixed;
-  right: max(18px, env(safe-area-inset-right));
-  bottom: max(18px, env(safe-area-inset-bottom));
-  z-index: var(--capa-flotante);
-  display: grid;
-  place-items: center;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  color: var(--color-marfil);
-  background: var(--color-verde);
-  box-shadow: inset 0 0 0 1px var(--color-verde-luz-40), var(--sombra-flotante);
-  opacity: 0;
-  scale: 0.6;
-  translate: 0 14px;
-  pointer-events: none;
-  transition:
-    opacity 360ms var(--curva-suave),
-    scale 620ms var(--curva-resorte),
-    translate 620ms var(--curva-entrada);
-}
-
-.whatsapp-flotante[data-visible] {
-  opacity: 1;
-  scale: 1;
-  translate: 0 0;
-  pointer-events: auto;
-}
-
-.whatsapp-flotante:hover,
-.whatsapp-flotante:focus-visible {
-  scale: 1.06;
-}
-
-.whatsapp-flotante svg {
-  width: 26px;
-  height: 26px;
+  height: clamp(26px, 2.25vw, 36px);
+  filter: drop-shadow(0 2px 10px rgba(10, 7, 6, 0.55));
 }
 
 [data-revelar] {

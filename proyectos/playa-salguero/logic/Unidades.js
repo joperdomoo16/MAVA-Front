@@ -1,3 +1,5 @@
+import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205n';
+
 export function InicializarUnidades(datos, callbacks) {
   const titulo = document.getElementById('titulo-unidades');
   const subtitulo = document.getElementById('uni-subtitulo');
@@ -40,23 +42,24 @@ export function InicializarUnidades(datos, callbacks) {
 
     if (modoVisor === 'plano') {
       miniaturas.hidden = true;
-      imgPrincipal.src = tipoActual.plano;
+      imgPrincipal.src = rutaSegura(tipoActual.plano);
       imgPrincipal.alt = `Plano arquitectónico ${tipoActual.titulo}`;
     } else {
       miniaturas.hidden = false;
       miniaturas.innerHTML = '';
       const listaRenders = tipoActual.renders || [];
       if (listaRenders.length > 0) {
-        imgPrincipal.src = listaRenders[0];
+        imgPrincipal.src = rutaSegura(listaRenders[0]);
         imgPrincipal.alt = `Render interior ${tipoActual.titulo}`;
       }
       listaRenders.forEach((ruta, idx) => {
+        const rutaLimpia = rutaSegura(ruta);
         const th = document.createElement('button');
         th.type = 'button';
         th.className = `uni-thumb ${idx === 0 ? 'activo' : ''}`;
-        th.innerHTML = `<img src="${ruta}" alt="Vista interior ${idx + 1}" loading="lazy">`;
+        th.innerHTML = `<img src="${escaparHtml(rutaLimpia)}" alt="Vista interior ${idx + 1}" loading="lazy">`;
         th.addEventListener('click', () => {
-          imgPrincipal.src = ruta;
+          imgPrincipal.src = rutaLimpia;
           miniaturas.querySelectorAll('.uni-thumb').forEach((b) => b.classList.toggle('activo', b === th));
         });
         miniaturas.appendChild(th);
@@ -71,7 +74,7 @@ export function InicializarUnidades(datos, callbacks) {
 
     titulo.textContent = tipoActual.titulo;
     subtitulo.textContent = tipoActual.subtitulo;
-    listaEspacios.innerHTML = tipoActual.espacios.map((esp) => `<li>${esp}</li>`).join('');
+    listaEspacios.innerHTML = tipoActual.espacios.map((esp) => `<li>${escaparHtml(esp)}</li>`).join('');
     areaConstruida.textContent = `${tipoActual.areaConstruida} m²`;
     areaPrivada.textContent = `${tipoActual.areaPrivada} m²`;
     areaTerraza.textContent = `${tipoActual.areaTerraza} m²`;

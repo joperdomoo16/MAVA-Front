@@ -73,45 +73,11 @@ body:not([data-fase]) .marca-titulo:hover .marca-brillo::before {
   margin-top: var(--espacio-7);
 }
 
-.portada-firma,
-.portada-descenso {
+.portada-firma {
   position: absolute;
   z-index: 2;
-  bottom: clamp(20px, 3.4svh, 36px);
-}
-
-.portada-firma {
   left: var(--margen-pagina);
-}
-
-.portada-descenso {
-  right: var(--margen-pagina);
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  min-height: 44px;
-  font-size: var(--texto-micro);
-  font-weight: var(--peso-titular);
-  letter-spacing: var(--tracking-micro);
-  text-transform: uppercase;
-  color: var(--color-texto-suave);
-  text-decoration: none;
-}
-
-.descenso-linea {
-  position: relative;
-  width: 56px;
-  height: 1px;
-  overflow: hidden;
-  background: var(--color-marfil-28);
-}
-
-.descenso-linea::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--color-arena-clara);
-  animation: descenso 2600ms var(--curva-escena) infinite;
+  bottom: max(40px, calc(env(safe-area-inset-bottom) + 20px));
 }
 
 [data-entrada] {

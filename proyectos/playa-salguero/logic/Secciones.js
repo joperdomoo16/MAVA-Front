@@ -1,9 +1,16 @@
-import { crearZonasComunes } from './zonas-comunes.js?v=20261205g';
-import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205g';
+import { crearZonasComunes } from './zonas-comunes.js?v=20261205n';
+import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205n';
+import { escaparHtml } from './texto-seguro.js?v=20261205n';
 
 const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
 const movimientoReducido = matchMedia('(prefers-reduced-motion: reduce)');
 const patronLugar = /^(.*?)(?:\s*\((.*)\))?$/;
+const patronNombre = /^(?=.*\p{L})[\p{L}\p{M}'’ .-]{3,80}$/u;
+const patronCelular = /^(?:\+?57)?3\d{9}$/;
+const patronInternacional = /^\+(?!57)[1-9]\d{7,14}$/;
+const patronCorreo = /^(?!.*\.\.)[\w.%+-]{1,64}@[A-Za-z\d-]+(?:\.[A-Za-z\d-]+)*\.[A-Za-z]{2,24}$/;
+const patronInteres = /^[\p{L}\p{M}\p{N} ·.,:;()'’\/#°+&–-]{3,160}$/u;
+const interesBase = 'MAVA Playa Salguero · Información general';
 
 function pintarCercanias(lista, cercanias) {
   if (!lista) return;
@@ -14,7 +21,7 @@ function pintarCercanias(lista, cercanias) {
       const minutos = parseFloat(cercania.tiempo) || 0;
       return `
         <li class="cercania-item" style="--orden: ${indice}; --proporcion: ${(minutos / maximo).toFixed(3)}">
-          <span class="cercania-lugar">${nombre}${nota ? `<small>${nota}</small>` : ''}</span>
+          <span class="cercania-lugar">${escaparHtml(nombre)}${nota ? `<small>${escaparHtml(nota)}</small>` : ''}</span>
           <span class="cercania-tiempo"><strong>${minutos}</strong>min</span>
           <span class="cercania-barra" aria-hidden="true"></span>
         </li>`;
@@ -90,10 +97,11 @@ function crearFormulario(datos) {
   const btnFormWa = document.getElementById('btn-form-whatsapp');
   const msgExito = document.getElementById('mensaje-exito-form');
   const error = document.getElementById('contacto-error');
+  const numeroWhatsApp = String(datos.proyecto.whatsapp ?? '').replace(/\D/g, '');
 
   function construirUrlWhatsApp(detalleInteres) {
     const texto = `Hola, deseo información comercial de *MAVA Playa Salguero* (Santa Marta). Mi interés es: *${detalleInteres}*.`;
-    return `https://wa.me/${datos.proyecto.whatsapp}?text=${encodeURIComponent(texto)}`;
+    return `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(texto)}`;
   }
 
   function actualizarInteres(textoInteres) {
@@ -125,20 +133,26 @@ function crearFormulario(datos) {
     const telefono = document.getElementById('campo-telefono');
     const correo = document.getElementById('campo-correo');
     const ley = document.getElementById('campo-ley');
+    const nombreLimpio = nombre.value.trim().replace(/\s+/g, ' ');
+    const telefonoLimpio = telefono.value.replace(/[\s().-]/g, '');
+    const correoLimpio = correo.value.trim();
+    const interes = campoInteres.value.trim().replace(/\s+/g, ' ') || interesBase;
 
-    if (nombre.value.trim().length < 3) return avisar(nombre, 'Escribe tu nombre completo.');
-    if (telefono.value.replace(/\D/g, '').length < 10) return avisar(telefono, 'Escribe un celular de 10 dígitos.');
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo.value.trim())) return avisar(correo, 'Escribe un correo electrónico válido.');
+    if (!patronNombre.test(nombreLimpio)) return avisar(nombre, 'Escribe tu nombre completo, solo con letras.');
+    if (!patronCelular.test(telefonoLimpio) && !patronInternacional.test(telefonoLimpio)) {
+      return avisar(telefono, 'Escribe un celular de 10 dígitos o un número internacional con +.');
+    }
+    if (correoLimpio.length > 254 || !patronCorreo.test(correoLimpio)) return avisar(correo, 'Escribe un correo electrónico válido.');
+    if (!patronInteres.test(interes)) return avisar(campoInteres, 'Revisa la suite o tipología de interés: usa solo letras, números y signos básicos.');
     if (!ley.checked) return avisar(ley, 'Para continuar, autoriza el tratamiento de datos personales (Ley 1581 de 2012).');
 
-    const interes = campoInteres.value;
-    msgExito.textContent = `Gracias, ${nombre.value.trim()}. Recibimos tu solicitud sobre "${interes}". Te contactaremos muy pronto.`;
+    msgExito.textContent = `Gracias, ${nombreLimpio}. Recibimos tu solicitud sobre "${interes}". Te contactaremos muy pronto.`;
     msgExito.hidden = false;
     if (!movimientoReducido.matches) {
       msgExito.animate([{ opacity: 0, translate: '0 10px' }, { opacity: 1, translate: '0 0' }], { duration: 520, easing: CURVA });
     }
     form.reset();
-    campoInteres.value = 'MAVA Playa Salguero · Información general';
+    campoInteres.value = interesBase;
   });
 
   actualizarInteres('Información general');

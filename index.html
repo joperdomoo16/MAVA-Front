@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wrlwmojHAtNuIFYP45XFbcAaICvhEYxrWhqyZW5sEps='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>MAVA Proyectos Inmobiliarios · Santa Marta, Bogotá y Medellín</title>
   <meta name="description" content="MAVA Proyectos Inmobiliarios desarrolla proyectos residenciales en Santa Marta, Bogotá y Medellín: MAVA Playa Salguero, MAVA 92 y MAVA Altos de la Frontera. Una marca de Constructora Ospina y Asociados.">
@@ -23,23 +25,26 @@
   <link rel="apple-touch-icon" href="assets/Iconoapple.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
   <link rel="preload" href="proyectos/playa-salguero/assets/img/edificio-vitrina.webp" as="image" fetchpriority="high">
   <link rel="preload" href="assets/logos/mava-proyectos-inmobiliarios.webp" as="image">
-  <link rel="modulepreload" href="js/inicio.js?v=20261205g">
-  <link rel="modulepreload" href="proyectos/logic/bus-vitrina.js?v=20261205g">
-  <link rel="modulepreload" href="proyectos/logic/coreografia.js?v=20261205g">
-  <link rel="modulepreload" href="js/inicio-portada.js?v=20261205g">
-  <link rel="modulepreload" href="js/inicio-encabezado.js?v=20261205g">
-  <link rel="stylesheet" href="styles/style.css?v=20261205g">
-  <link rel="stylesheet" href="styles/base.css?v=20261205g">
-  <link rel="stylesheet" href="styles/inicio-barra.css?v=20261205g">
-  <link rel="stylesheet" href="styles/inicio-portada.css?v=20261205g">
-  <link rel="stylesheet" href="styles/inicio-portada-marca.css?v=20261205g">
-  <link rel="stylesheet" href="styles/inicio-secciones.css?v=20261205g">
-  <link rel="stylesheet" href="styles/inicio-lanzamientos.css?v=20261205g">
-  <link rel="stylesheet" href="styles/inicio-cierre.css?v=20261205g">
-  <link rel="stylesheet" href="styles/inicio-responsiva.css?v=20261205g">
+  <link rel="modulepreload" href="js/inicio.js?v=20261205n">
+  <link rel="modulepreload" href="proyectos/logic/bus-vitrina.js?v=20261205n">
+  <link rel="modulepreload" href="proyectos/logic/coreografia.js?v=20261205n">
+  <link rel="modulepreload" href="js/inicio-portada.js?v=20261205n">
+  <link rel="modulepreload" href="js/inicio-encabezado.js?v=20261205n">
+  <link rel="stylesheet" href="styles/style.css?v=20261205n">
+  <link rel="stylesheet" href="styles/base.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-barra.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-portada.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-portada-marca.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-secciones.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-relato.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-fichas.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-lanzamientos.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-cierre.css?v=20261205n">
+  <link rel="stylesheet" href="styles/inicio-responsiva.css?v=20261205n">
+  <link rel="stylesheet" href="styles/asistente.css?v=20261205n">
   <noscript><style>[data-entrada], [data-revelar], .silueta-pieza, .marca-logo { opacity: 1 !important; translate: none !important; }</style></noscript>
 </head>
 <body class="grano" data-fase="carga">
@@ -78,7 +83,7 @@
       <div class="portada-escena" data-paralaje="skyline">
         <div class="skyline">
           <div class="silueta" style="--aspecto: 0.755; --base: 0.9038; --cima: 0.011; --alto-amplio: 60%; --x-amplio: 2%; --alto-compacto: 56%; --x-compacto: -5%; --orden: 0; --capa: 1">
-            <a class="silueta-tapa" href="proyectos/index.html#altos-de-la-frontera" aria-label="MAVA Altos de la Frontera, Medellín. Próximamente"></a>
+            <a class="silueta-tapa" href="proyectos/index.html#altos-de-la-frontera" aria-label="MAVA Altos de la Frontera, Medellín. Preventa"></a>
             <div class="silueta-recorte">
               <div class="silueta-pieza">
                 <span class="silueta-halo"></span>
@@ -91,7 +96,7 @@
           </div>
 
           <div class="silueta" style="--aspecto: 0.8025; --base: 0.9171; --cima: 0.015; --alto-amplio: 68%; --x-amplio: 58.5%; --alto-compacto: 63%; --x-compacto: 57%; --orden: 1; --capa: 2">
-            <a class="silueta-tapa" href="proyectos/index.html#mava-92" aria-label="MAVA 92, Bogotá. Próximamente"></a>
+            <a class="silueta-tapa" href="proyectos/index.html#mava-92" aria-label="MAVA 92, Bogotá. Preventa"></a>
             <div class="silueta-recorte">
               <div class="silueta-pieza">
                 <span class="silueta-halo"></span>
@@ -130,87 +135,112 @@
               <span>Explorar proyectos</span>
               <span class="boton-icono" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
             </a>
-            <a class="boton-whatsapp" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20MAVA%20Proyectos%20Inmobiliarios." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01Zm-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg></a>
           </div>
         </div>
       </div>
 
       <p class="firma portada-firma" data-entrada style="--entrada: 4">
-        <span>Una marca de</span>
-        <span class="firma-chip"><img src="assets/logos/constructora-ospina-asociados.svg" alt="Constructora Ospina y Asociados" width="900" height="133"></span>
+        <span class="firma-texto">Una marca de</span>
+        <span class="firma-divisor" aria-hidden="true"></span>
+        <img class="firma-logo" src="assets/logos/constructora-ospina-asociados.webp" alt="Constructora Ospina y Asociados" width="464" height="73" decoding="async">
       </p>
-      <a class="portada-descenso" href="#presentacion" data-entrada style="--entrada: 5">
-        <span>Descubrir</span>
-        <span class="descenso-linea" aria-hidden="true"></span>
-      </a>
     </section>
 
-    <section class="seccion presentacion" id="presentacion" aria-labelledby="presentacion-titulo">
-      <p class="micro-etiqueta seccion-etiqueta" data-revelar>Presentación</p>
-      <h2 class="manifiesto" id="presentacion-titulo" data-manifiesto>Creamos proyectos residenciales junto al mar <span class="pastilla" aria-hidden="true"><img src="assets/img/inicio/pastilla-costa.webp" alt="" width="384" height="176" loading="lazy" decoding="async"></span> en la ciudad <span class="pastilla" aria-hidden="true"><img src="assets/img/inicio/pastilla-ciudad.webp" alt="" width="384" height="176" loading="lazy" decoding="async"></span> y entre montañas <span class="pastilla" aria-hidden="true"><img src="assets/img/inicio/pastilla-montana.webp" alt="" width="384" height="176" loading="lazy" decoding="async"></span> pensados para quienes van a vivirlos.</h2>
+    <section class="seccion relato" id="presentacion" aria-labelledby="presentacion-titulo">
+      <div class="relato-texto">
+        <p class="micro-etiqueta seccion-etiqueta" data-revelar>Quiénes somos</p>
+        <h2 class="titulo-editorial" id="presentacion-titulo" data-revelar style="--retraso: 80ms">Un lugar cerca de <em>tu estilo de vida.</em></h2>
+        <p class="relato-cuerpo" data-revelar style="--retraso: 160ms">MAVA Proyectos Inmobiliarios es una marca especializada en soluciones de vivienda modernas y con excelentes ubicaciones. Cada proyecto se levanta sobre estructuras firmes, procesos responsables y materiales de primera.</p>
+        <p class="relato-cuerpo" data-revelar style="--retraso: 220ms">Hoy construimos frente al mar Caribe en Santa Marta, en la zona del Chicó en Bogotá y en la Loma de los Benedictinos, entre Envigado y El Poblado.</p>
+        <div class="relato-acciones" data-revelar style="--retraso: 280ms">
+          <a class="boton boton-claro" href="#ciudades"><span>Conoce los proyectos</span><span class="boton-icono" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
+          <a class="enlace-linea" href="#contacto">Agenda una cita</a>
+        </div>
+      </div>
+      <figure class="relato-figura" data-revelar style="--retraso: 120ms">
+        <span class="relato-arco"><img src="proyectos/playa-salguero/assets/img/fachada-frontal.webp" alt="Fachada de MAVA Playa Salguero al atardecer en Santa Marta" width="2400" height="1800" loading="lazy" decoding="async"></span>
+        <span class="relato-inserto"><img src="proyectos/playa-salguero/assets/img/zona-rooftop-piscina.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+        <figcaption class="relato-leyenda">MAVA Playa Salguero · Santa Marta</figcaption>
+      </figure>
+      <ol class="pilares" role="list">
+        <li class="pilar" data-revelar><span class="pilar-numero">01</span><h3 class="pilar-titulo">Confianza en cada obra</h3><p class="pilar-texto">Estructuras firmes, procesos responsables y materiales de primera.</p></li>
+        <li class="pilar" data-revelar style="--retraso: 90ms"><span class="pilar-numero">02</span><h3 class="pilar-titulo">Diseño funcional y moderno</h3><p class="pilar-texto">Espacios bien distribuidos, con ambientes prácticos y estéticos.</p></li>
+        <li class="pilar" data-revelar><span class="pilar-numero">03</span><h3 class="pilar-titulo">Ubicación estratégica</h3><p class="pilar-texto">Proyectos cerca de transporte, comercio y servicios.</p></li>
+        <li class="pilar" data-revelar style="--retraso: 90ms"><span class="pilar-numero">04</span><h3 class="pilar-titulo">Valor agregado</h3><p class="pilar-texto">Zonas comunes, áreas verdes, parqueaderos y amenidades pensadas para el día a día.</p></li>
+      </ol>
     </section>
 
-    <section class="seccion ciudades" id="ciudades" aria-labelledby="ciudades-titulo" data-indice>
-      <div class="ciudades-cabeza">
+    <section class="seccion cita" aria-label="Concepto MAVA">
+      <p class="manifiesto" data-manifiesto>Creamos proyectos residenciales junto al mar <span class="pastilla" aria-hidden="true"><img src="assets/img/inicio/pastilla-costa.webp" alt="" width="384" height="176" loading="lazy" decoding="async"></span> en la ciudad <span class="pastilla" aria-hidden="true"><img src="assets/img/inicio/pastilla-ciudad.webp" alt="" width="384" height="176" loading="lazy" decoding="async"></span> y entre montañas <span class="pastilla" aria-hidden="true"><img src="assets/img/inicio/pastilla-montana.webp" alt="" width="384" height="176" loading="lazy" decoding="async"></span> pensados para quienes van a vivirlos.</p>
+      <p class="micro-etiqueta cita-firma" data-revelar>Concepto MAVA</p>
+    </section>
+
+    <section class="seccion proyectos-ciudad" id="ciudades" aria-labelledby="ciudades-titulo">
+      <div class="proyectos-cabeza">
         <p class="micro-etiqueta seccion-etiqueta" data-revelar>Proyectos por ciudad</p>
-        <h2 class="seccion-titulo" id="ciudades-titulo" data-revelar style="--retraso: 120ms">Tres ciudades,<br>una misma firma.</h2>
+        <h2 class="titulo-editorial" id="ciudades-titulo" data-revelar style="--retraso: 80ms">Tres ciudades, <em>una misma firma.</em></h2>
+        <a class="enlace-linea" href="proyectos/index.html" data-revelar style="--retraso: 160ms">Ver la vitrina de proyectos</a>
       </div>
-      <div class="ciudades-cuerpo">
-        <ul class="indice" role="list">
-          <li class="indice-fila" data-revelar>
-            <a class="indice-enlace" href="proyectos/index.html#playa-salguero" data-fila-proyecto="playa-salguero" data-activa>
-              <span class="indice-ciudad">Santa Marta</span>
-              <span class="indice-meta">
-                <img class="indice-logo" src="assets/logos/mava-playa-salguero.webp" alt="MAVA Playa Salguero" width="840" height="296" loading="lazy" style="--aspecto-logo: 2.8393">
-                <span class="indice-estado" data-estado="venta">En venta</span>
-              </span>
-              <img class="indice-miniatura" src="proyectos/playa-salguero/assets/img/edificio-vitrina.webp" alt="" width="1177" height="1600" loading="lazy" decoding="async">
-              <span class="indice-flecha" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-            </a>
-          </li>
-          <li class="indice-fila" data-revelar style="--retraso: 90ms">
-            <a class="indice-enlace" href="proyectos/index.html#mava-92" data-fila-proyecto="mava-92">
-              <span class="indice-ciudad">Bogotá</span>
-              <span class="indice-meta">
-                <img class="indice-logo" src="assets/logos/mava-92.webp" alt="MAVA 92" width="560" height="172" loading="lazy" style="--aspecto-logo: 3.26">
-                <span class="indice-estado">Próximamente</span>
-              </span>
-              <img class="indice-miniatura" src="proyectos/mava-92/assets/img/edificio-vitrina.webp" alt="" width="1284" height="1600" loading="lazy" decoding="async">
-              <span class="indice-flecha" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-            </a>
-          </li>
-          <li class="indice-fila" data-revelar style="--retraso: 180ms">
-            <a class="indice-enlace" href="proyectos/index.html#altos-de-la-frontera" data-fila-proyecto="altos-de-la-frontera">
-              <span class="indice-ciudad">Medellín</span>
-              <span class="indice-meta">
-                <img class="indice-logo" src="assets/logos/mava-altos-de-la-frontera.webp" alt="MAVA Altos de la Frontera" width="560" height="309" loading="lazy" style="--aspecto-logo: 1.81">
-                <span class="indice-estado">Próximamente</span>
-              </span>
-              <img class="indice-miniatura" src="proyectos/altos-de-la-frontera/assets/img/edificio-vitrina.webp" alt="" width="1208" height="1600" loading="lazy" decoding="async">
-              <span class="indice-flecha" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-            </a>
-          </li>
-        </ul>
 
-        <figure class="indice-vista" data-vista data-proyecto="playa-salguero" data-revelar style="--retraso: 160ms" aria-hidden="true">
-          <span class="vista-horizonte"></span>
-          <span class="vista-pieza" data-vista-proyecto="playa-salguero" style="--aspecto: 0.7356; --base: 0.935">
-            <img src="proyectos/playa-salguero/assets/img/edificio-vitrina.webp" alt="" width="1177" height="1600" loading="lazy" decoding="async">
-            <span class="vista-escaneo" style="-webkit-mask-image: url('proyectos/playa-salguero/assets/img/edificio-mascara.webp'); mask-image: url('proyectos/playa-salguero/assets/img/edificio-mascara.webp')"><span class="vista-barrido"></span></span>
-          </span>
-          <span class="vista-pieza" data-vista-proyecto="mava-92" style="--aspecto: 0.8025; --base: 0.9171">
-            <img src="proyectos/mava-92/assets/img/edificio-vitrina.webp" alt="" width="1284" height="1600" loading="lazy" decoding="async">
-            <span class="vista-escaneo" style="-webkit-mask-image: url('proyectos/mava-92/assets/img/edificio-mascara.webp'); mask-image: url('proyectos/mava-92/assets/img/edificio-mascara.webp')"><span class="vista-barrido"></span></span>
-          </span>
-          <span class="vista-pieza" data-vista-proyecto="altos-de-la-frontera" style="--aspecto: 0.755; --base: 0.9038">
-            <img src="proyectos/altos-de-la-frontera/assets/img/edificio-vitrina.webp" alt="" width="1208" height="1600" loading="lazy" decoding="async">
-            <span class="vista-escaneo" style="-webkit-mask-image: url('proyectos/altos-de-la-frontera/assets/img/edificio-mascara.webp'); mask-image: url('proyectos/altos-de-la-frontera/assets/img/edificio-mascara.webp')"><span class="vista-barrido"></span></span>
-          </span>
-        </figure>
-      </div>
+      <article class="ficha" aria-labelledby="ficha-salguero">
+        <span class="ficha-fondo" aria-hidden="true">Santa Marta</span>
+        <a class="ficha-figura" href="proyectos/playa-salguero/index.html" data-revelar tabindex="-1" aria-hidden="true"><img src="proyectos/playa-salguero/assets/img/fachada-frontal.webp" alt="" width="2400" height="1800" loading="lazy" decoding="async"></a>
+        <div class="ficha-texto">
+          <p class="ficha-indice" data-revelar><span>01</span>Santa Marta · Playa Salguero</p>
+          <h3 class="ficha-marca" id="ficha-salguero" data-revelar><img src="assets/logos/mava-playa-salguero.webp" alt="MAVA Playa Salguero" width="840" height="296" loading="lazy"></h3>
+          <p class="ficha-lema" data-revelar>Dos torres frente al mar Caribe, a dos minutos de Playa Salguero, con terrazas, piscinas en cubierta y zonas comunes en varios niveles.</p>
+          <dl class="ficha-datos" data-revelar>
+            <div><dt>Estado</dt><dd><span class="ficha-estado" data-estado="venta">En venta</span></dd></div>
+            <div><dt>Torres</dt><dd>2 de 23 pisos</dd></div>
+            <div><dt>Suites</dt><dd>32 a 93 m²</dd></div>
+            <div><dt>Amenidades</dt><dd>3.000 m² aprox.</dd></div>
+          </dl>
+          <p class="ficha-amenidades" data-revelar>Piscinas en cubierta · Jacuzzis · BBQ · Gimnasio · Coworking · Cine</p>
+          <ul class="ficha-cercanias" data-revelar role="list"><li><b>2 min</b>Playa Salguero</li><li><b>7 min</b>Zazué Plaza</li><li><b>15 min</b>Aeropuerto</li></ul>
+          <a class="boton boton-primario" href="proyectos/playa-salguero/index.html" data-revelar><span>Explorar pisos</span><span class="boton-icono" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
+
+      <article class="ficha" aria-labelledby="ficha-92">
+        <span class="ficha-fondo" aria-hidden="true">Bogotá</span>
+        <a class="ficha-figura" href="proyectos/index.html#mava-92" data-revelar tabindex="-1" aria-hidden="true"><img src="proyectos/mava-92/assets/img/fachada-principal.webp" alt="" width="1500" height="1500" loading="lazy" decoding="async"></a>
+        <div class="ficha-texto">
+          <p class="ficha-indice" data-revelar><span>02</span>Bogotá · Zona del Chicó</p>
+          <h3 class="ficha-marca" id="ficha-92" data-revelar><img src="assets/logos/mava-92.webp" alt="MAVA 92" width="560" height="172" loading="lazy"></h3>
+          <p class="ficha-lema" data-revelar>Más que un lugar para vivir: un punto de referencia en Bogotá, cerca de parques, gastronomía y vías principales.</p>
+          <dl class="ficha-datos" data-revelar>
+            <div><dt>Estado</dt><dd><span class="ficha-estado">Preventa</span></dd></div>
+            <div><dt>Unidades</dt><dd>180 apartaestudios y 16 apartamentos</dd></div>
+            <div><dt>Áreas</dt><dd>26 a 121 m²</dd></div>
+            <div><dt>Entrega</dt><dd>Principios de 2029</dd></div>
+          </dl>
+          <p class="ficha-amenidades" data-revelar>Rooftop con jacuzzi · BBQ y salón social · Gimnasio · Coworking · Turco</p>
+          <ul class="ficha-cercanias" data-revelar role="list"><li><b>5 min</b>Parque El Virrey</li><li><b>5 min</b>Fundación Santa Fe</li><li><b>8 min</b>CC Andino</li></ul>
+          <a class="boton boton-fantasma" href="proyectos/index.html#mava-92" data-revelar><span>Ver en la vitrina</span><span class="boton-icono" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
+
+      <article class="ficha" aria-labelledby="ficha-altos">
+        <span class="ficha-fondo" aria-hidden="true">Medellín</span>
+        <a class="ficha-figura" href="proyectos/index.html#altos-de-la-frontera" data-revelar tabindex="-1" aria-hidden="true"><img src="proyectos/altos-de-la-frontera/assets/img/fachada-principal.webp" alt="" width="2200" height="1320" loading="lazy" decoding="async"></a>
+        <div class="ficha-texto">
+          <p class="ficha-indice" data-revelar><span>03</span>Medellín · Envigado</p>
+          <h3 class="ficha-marca" id="ficha-altos" data-revelar><img src="assets/logos/mava-altos-de-la-frontera.webp" alt="MAVA Altos de la Frontera" width="560" height="309" loading="lazy"></h3>
+          <p class="ficha-lema" data-revelar>En la Loma de los Benedictinos, en la frontera entre Envigado y El Poblado: montaña, ciudad y vista al Valle de Aburrá.</p>
+          <dl class="ficha-datos" data-revelar>
+            <div><dt>Estado</dt><dd><span class="ficha-estado">Preventa</span></dd></div>
+            <div><dt>Edificio</dt><dd>10 pisos y terraza</dd></div>
+            <div><dt>Tipologías</dt><dd>Suites de 31 a 50 m² y residenciales de 112 a 160 m²</dd></div>
+            <div><dt>Entrega</dt><dd>Finales de 2028</dd></div>
+          </dl>
+          <p class="ficha-amenidades" data-revelar>Sky bar · Piscina y jacuzzi · Terrazas panorámicas · Coworking · Gimnasio</p>
+          <ul class="ficha-cercanias" data-revelar role="list"><li><b>5 min</b>Parque Lineal La Frontera</li><li><b>8 min</b>CC Santa Fe</li><li><b>9 min</b>Milla de Oro</li></ul>
+          <a class="boton boton-fantasma" href="proyectos/index.html#altos-de-la-frontera" data-revelar><span>Ver en la vitrina</span><span class="boton-icono" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
     </section>
 
-    <section class="lanzamientos-seccion" id="lanzamientos" aria-labelledby="lanzamientos-titulo">
+    <section class="lanzamientos-seccion" id="lanzamientos" aria-labelledby="lanzamientos-titulo" data-centrar>
       <div class="cinta" aria-hidden="true">
         <div class="cinta-fila">
           <div class="cinta-pista">
@@ -241,19 +271,22 @@
       </div>
     </section>
 
-    <section class="seccion cifras" aria-labelledby="cifras-titulo">
-      <h2 class="micro-etiqueta seccion-etiqueta" id="cifras-titulo" data-revelar>MAVA en cifras</h2>
+    <section class="seccion cifras trayectoria" id="trayectoria" aria-labelledby="cifras-titulo">
+      <div class="trayectoria-cabeza">
+        <p class="micro-etiqueta seccion-etiqueta" data-revelar>Trayectoria</p>
+        <h2 class="titulo-editorial" id="cifras-titulo" data-revelar style="--retraso: 80ms">La serie MAVA <em>ya hace parte de la ciudad.</em></h2>
+      </div>
       <dl class="cifras-lista">
-        <div class="cifra" style="--i: 0" data-revelar data-validar>
-          <dt class="cifra-etiqueta">años de trayectoria</dt>
-          <dd class="cifra-valor"><span class="cifra-signo">+</span><span class="cifra-numero" data-contador="8" style="--digitos: 1">8</span></dd>
+        <div class="cifra" style="--i: 0" data-revelar>
+          <dt class="cifra-etiqueta">proyectos entregados</dt>
+          <dd class="cifra-valor"><span class="cifra-signo">+</span><span class="cifra-numero" data-contador="5" style="--digitos: 1">5</span></dd>
         </div>
-        <div class="cifra" style="--i: 1; --retraso: 100ms" data-revelar data-validar>
-          <dt class="cifra-etiqueta">mil m² construidos</dt>
-          <dd class="cifra-valor"><span class="cifra-signo">+</span><span class="cifra-numero" data-contador="18" style="--digitos: 2">18</span></dd>
+        <div class="cifra" style="--i: 1; --retraso: 100ms" data-revelar>
+          <dt class="cifra-etiqueta">ciudades con proyectos</dt>
+          <dd class="cifra-valor"><span class="cifra-numero" data-contador="3" style="--digitos: 1">3</span></dd>
         </div>
         <div class="cifra" style="--i: 2; --retraso: 200ms" data-revelar>
-          <dt class="cifra-etiqueta">ciudades con proyectos</dt>
+          <dt class="cifra-etiqueta">proyectos en desarrollo</dt>
           <dd class="cifra-valor"><span class="cifra-numero" data-contador="3" style="--digitos: 1">3</span></dd>
         </div>
         <div class="cifra" style="--i: 3; --retraso: 300ms" data-revelar>
@@ -261,13 +294,25 @@
           <dd class="cifra-valor"><span class="cifra-numero" data-contador="4" style="--digitos: 1">4</span></dd>
         </div>
       </dl>
+      <ol class="serie" role="list" aria-label="Proyectos de la serie MAVA">
+        <li class="serie-item" data-revelar><span class="serie-prefijo">MAVA</span><span class="serie-nombre" data-nombre="63">63</span><span class="serie-dato">Bogotá · 35 unidades</span></li>
+        <li class="serie-item" data-revelar style="--retraso: 70ms"><span class="serie-prefijo">MAVA</span><span class="serie-nombre" data-nombre="145">145</span><span class="serie-dato">Bogotá · 41 unidades</span></li>
+        <li class="serie-item" data-revelar style="--retraso: 140ms"><span class="serie-prefijo">MAVA</span><span class="serie-nombre" data-nombre="103">103</span><span class="serie-dato">Serie MAVA</span></li>
+        <li class="serie-item" data-revelar style="--retraso: 210ms"><span class="serie-prefijo">MAVA</span><span class="serie-nombre" data-nombre="13.66">13.66</span><span class="serie-dato">Serie MAVA</span></li>
+        <li class="serie-item" data-revelar style="--retraso: 280ms"><span class="serie-prefijo">MAVA</span><span class="serie-nombre" data-nombre="4.62">4.62</span><span class="serie-dato">Serie MAVA</span></li>
+        <li class="serie-item" data-revelar style="--retraso: 350ms"><span class="serie-prefijo">MAVA Camino a la</span><span class="serie-nombre" data-nombre="Valvanera">Valvanera</span><span class="serie-dato">Serie MAVA</span></li>
+      </ol>
     </section>
 
     <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
       <div class="contacto-texto" data-revelar>
         <p class="micro-etiqueta seccion-etiqueta">Contacto</p>
         <h2 class="contacto-titulo" id="contacto-titulo">Hablemos de tu próximo hogar.</h2>
-        <p class="contacto-detalle">Elige el proyecto y te escribimos con la información disponible.</p>
+        <p class="contacto-detalle">Elige el proyecto y te escribimos con la información disponible, o agenda una cita en nuestras salas de negocios.</p>
+        <div class="salas">
+          <p class="sala"><span class="micro-etiqueta">Bogotá · Sala de negocios</span>Cl. 92 #19c-55</p>
+          <p class="sala"><span class="micro-etiqueta">Medellín · Sala de negocios</span>Cl. 20 Sur #35-120, Loma de los Benedictinos, Envigado</p>
+        </div>
       </div>
       <div class="compositor" data-compositor data-numero="573000000000" data-revelar style="--retraso: 140ms">
         <fieldset class="compositor-opciones">
@@ -303,7 +348,9 @@
           <p class="micro-etiqueta pie-titulo">Explorar</p>
           <ul>
             <li><a href="proyectos/index.html">Vitrina de proyectos</a></li>
+            <li><a href="#presentacion">Quiénes somos</a></li>
             <li><a href="#lanzamientos">Próximos lanzamientos</a></li>
+            <li><a href="#trayectoria">Trayectoria</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ul>
         </div>
@@ -311,6 +358,8 @@
           <p class="micro-etiqueta pie-titulo">Contacto</p>
           <ul>
             <li><a href="https://wa.me/573000000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20MAVA%20Proyectos%20Inmobiliarios." target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/mavaproyectosinmobiliarios" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=100063917771176" target="_blank" rel="noopener">Facebook</a></li>
             <li><span class="pie-ciudades">Santa Marta · Bogotá · Medellín</span></li>
           </ul>
         </div>
@@ -326,10 +375,14 @@
     <span class="pie-horizonte" aria-hidden="true"></span>
   </footer>
 
-  <a class="whatsapp-flotante" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20MAVA%20Proyectos%20Inmobiliarios." target="_blank" rel="noopener" aria-label="WhatsApp" data-flotante-whatsapp inert>
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01Zm-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg>
+  <a class="asistente" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20MAVA%20Proyectos%20Inmobiliarios." target="_blank" rel="noopener" data-flotante-whatsapp data-compacto>
+    <span class="asistente-texto"><span class="asistente-titulo">Habla con MAVA</span><span class="asistente-sub">Asesoría por WhatsApp</span></span>
+    <span class="asistente-retrato" aria-hidden="true">
+      <img src="assets/img/asistente/asesora-mava.webp" alt="" width="264" height="318" decoding="async">
+      <span class="asistente-insignia"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01Zm-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg></span>
+    </span>
   </a>
 
-  <script type="module" src="js/inicio.js?v=20261205g"></script>
+  <script type="module" src="js/inicio.js?v=20261205n"></script>
 </body>
 </html>

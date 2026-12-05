@@ -1,4 +1,4 @@
-import { movimientoReducido } from '../proyectos/logic/coreografia.js?v=20261205g';
+import { movimientoReducido } from '../proyectos/logic/coreografia.js?v=20261205n';
 
 const duracionConteo = 1800;
 const suavizar = (t) => (t >= 1 ? 1 : 1 - 2 ** (-10 * t));

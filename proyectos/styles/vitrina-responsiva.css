@@ -63,11 +63,6 @@
     left: 6vw;
     width: 88vw;
   }
-
-  .vitrina-pie {
-    gap: var(--espacio-4);
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-  }
 }
 
 @media (max-width: 959px) and (max-height: 700px) {

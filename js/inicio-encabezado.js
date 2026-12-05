@@ -1,6 +1,7 @@
-import { escuchar } from '../proyectos/logic/bus-vitrina.js?v=20261205g';
+import { escuchar } from '../proyectos/logic/bus-vitrina.js?v=20261205n';
 
 const consultaCompacta = matchMedia('(max-width: 899px)');
+const consultaQuieta = matchMedia('(prefers-reduced-motion: reduce)');
 const umbralSolida = 24;
 const umbralGesto = 6;
 
@@ -66,26 +67,59 @@ export function crearEncabezado({ barra, flotante, pie }) {
 
   consultaCompacta.addEventListener('change', () => abrir(false));
 
-  const zonas = { portada: true, pie: false };
-  const pintarFlotante = () => {
-    if (!flotante) return;
-    const oculto = zonas.portada || zonas.pie;
-    flotante.toggleAttribute('data-visible', !oculto);
-    flotante.inert = oculto;
-  };
+  if (flotante) {
+    escuchar('portada:visible', ({ visible }) => flotante.toggleAttribute('data-compacto', visible));
+  }
 
-  escuchar('portada:visible', ({ visible }) => {
-    zonas.portada = visible;
-    pintarFlotante();
-  });
-
-  if (pie) {
+  if (flotante && pie) {
     new IntersectionObserver(([entrada]) => {
-      zonas.pie = entrada.isIntersecting;
-      pintarFlotante();
+      flotante.toggleAttribute('data-oculto', entrada.isIntersecting);
+      flotante.inert = entrada.isIntersecting;
     }).observe(pie);
   }
 
   sincronizarMenu();
   leerDesplazamiento();
+}
+
+const centrarDestino = (destino, suave) => {
+  const caja = destino.getBoundingClientRect();
+  const top = Math.max(0, caja.top + scrollY - (innerHeight - caja.height) / 2);
+  scrollTo({ top, behavior: suave && !consultaQuieta.matches ? 'smooth' : 'instant' });
+};
+
+const destinoCentrado = (hash) => {
+  if (!hash || hash.length < 2) return null;
+  let id;
+  try {
+    id = decodeURIComponent(hash.slice(1));
+  } catch {
+    return null;
+  }
+  const destino = document.getElementById(id);
+  return destino?.hasAttribute('data-centrar') ? destino : null;
+};
+
+export function crearAnclasCentradas() {
+  document.addEventListener('click', (evento) => {
+    if (evento.defaultPrevented || evento.button !== 0 || evento.metaKey || evento.ctrlKey || evento.shiftKey || evento.altKey) return;
+    const enlace = evento.target.closest('a[href^="#"]');
+    const destino = enlace && destinoCentrado(enlace.hash);
+    if (!destino) return;
+    evento.preventDefault();
+    if (location.hash !== enlace.hash) history.pushState(null, '', enlace.hash);
+    centrarDestino(destino, true);
+  });
+
+  const alCargar = () => {
+    const destino = destinoCentrado(location.hash);
+    if (destino) requestAnimationFrame(() => centrarDestino(destino, false));
+  };
+
+  if (document.readyState === 'complete') alCargar();
+  else addEventListener('load', alCargar, { once: true });
+  addEventListener('popstate', () => {
+    const destino = destinoCentrado(location.hash);
+    if (destino) centrarDestino(destino, true);
+  });
 }

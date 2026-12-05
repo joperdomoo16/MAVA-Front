@@ -17,19 +17,6 @@
 }
 
 @media (max-width: 1023px) {
-  .presentacion {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--espacio-6);
-  }
-
-  .presentacion .seccion-etiqueta {
-    padding-top: 0;
-  }
-
-  .manifiesto {
-    max-width: 22ch;
-  }
-
   .cifras-lista {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     row-gap: var(--espacio-8);
@@ -112,34 +99,6 @@
   .barra-enlaces a::after {
     display: none;
   }
-
-  .ciudades-cuerpo {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .indice-vista {
-    display: none;
-  }
-
-  .indice-enlace {
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-      'ciudad miniatura'
-      'meta miniatura';
-    gap: var(--espacio-4) var(--espacio-4);
-  }
-
-  .indice-flecha {
-    display: none;
-  }
-
-  .indice-miniatura {
-    grid-area: miniatura;
-    display: block;
-    width: clamp(68px, 20vw, 110px);
-    height: auto;
-    align-self: end;
-  }
 }
 
 @media (max-width: 899px) and (orientation: portrait), (max-width: 559px) {
@@ -186,8 +145,7 @@
     --x: var(--x-compacto);
   }
 
-  .silueta-rotulo,
-  .portada-descenso {
+  .silueta-rotulo {
     display: none;
   }
 
@@ -227,10 +185,6 @@
     gap: var(--espacio-4);
   }
 
-  .indice-meta {
-    flex-wrap: wrap;
-    gap: var(--espacio-3) var(--espacio-4);
-  }
 }
 
 @media (max-width: 480px) {
@@ -293,8 +247,7 @@
     margin-top: var(--espacio-4);
   }
 
-  .silueta-rotulo,
-  .portada-descenso {
+  .silueta-rotulo {
     display: none;
   }
 }
