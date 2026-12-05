@@ -1,10 +1,10 @@
-import { InicializarUnidades } from './Unidades.js?v=20261205n';
-import { InicializarSecciones } from './Secciones.js?v=20261205n';
-import { initFachadaHero } from './fachada-hero.js?v=20261205n';
-import { iniciarLlegadaCinematica } from './llegada-cinematica.js?v=20261205n';
-import { iniciarCabeceraInmersiva } from './cabecera-inmersiva.js?v=20261205n';
-import { iniciarRevelado } from './revelado.js?v=20261205n';
-import { rutaSegura } from './texto-seguro.js?v=20261205n';
+import { InicializarUnidades } from './Unidades.js?v=20261205p';
+import { InicializarSecciones } from './Secciones.js?v=20261205p';
+import { initFachadaHero } from './fachada-hero.js?v=20261205p';
+import { iniciarLlegadaCinematica } from './llegada-cinematica.js?v=20261205p';
+import { iniciarCabeceraInmersiva } from './cabecera-inmersiva.js?v=20261205p';
+import { iniciarRevelado } from './revelado.js?v=20261205p';
+import { rutaSegura } from './texto-seguro.js?v=20261205p';
 
 const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
 const movimientoReducido = matchMedia('(prefers-reduced-motion: reduce)');
@@ -21,7 +21,7 @@ function ajustarRetornoPortafolio() {
 
   if (!/\/proyectos\/(?:index\.html)?$/.test(origen.pathname)) return;
 
-  document.querySelectorAll('.fp-btn-portafolio[href], .fachada-regreso[href], .menu-movil-volver[href]').forEach((enlace) => {
+  document.querySelectorAll('.fachada-regreso[href], .menu-movil-volver[href]').forEach((enlace) => {
     enlace.setAttribute('href', '../index.html');
   });
 }
@@ -91,7 +91,7 @@ function configurarNavegacionYLightbox() {
 
 function avisarFallaInventario() {
   const aviso = 'No pudimos cargar la disponibilidad. Recarga la página.';
-  ['hero-fachada-etiqueta', 'hero-piso-actual'].forEach((id) => {
+  ['hero-fachada-etiqueta', 'hero-piso-actual', 'fp-piso-chip'].forEach((id) => {
     const nodo = document.getElementById(id);
     if (nodo) nodo.textContent = aviso;
   });
@@ -103,7 +103,7 @@ async function iniciarAplicacion() {
   const { abrirLightbox } = configurarNavegacionYLightbox();
 
   try {
-    const respuesta = await fetch('./datos/proyecto.json?v=20261205n');
+    const respuesta = await fetch('./datos/proyecto.json?v=20261205p');
     if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
     const datos = await respuesta.json();
 

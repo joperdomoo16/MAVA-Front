@@ -1,6 +1,6 @@
-import { crearZonasComunes } from './zonas-comunes.js?v=20261205n';
-import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205n';
-import { escaparHtml } from './texto-seguro.js?v=20261205n';
+import { crearZonasComunes } from './zonas-comunes.js?v=20261205p';
+import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205p';
+import { escaparHtml } from './texto-seguro.js?v=20261205p';
 
 const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
 const movimientoReducido = matchMedia('(prefers-reduced-motion: reduce)');

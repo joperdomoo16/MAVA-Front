@@ -1,5 +1,5 @@
-import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205n';
-import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205n';
+import { crearIndicador, marcarPestana } from './pestanas.js?v=20261205p';
+import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205p';
 
 const CURVA = 'cubic-bezier(0.22, 1, 0.36, 1)';
 const CURVA_SALIDA = 'cubic-bezier(0.64, 0, 0.78, 0)';

@@ -1,4 +1,4 @@
-import { dosFrames, movimientoReducido } from './coreografia.js?v=20261205n';
+import { dosFrames, movimientoReducido } from './coreografia.js?v=20261205p';
 
 export function crearTicker({ raiz, lanzamientos, intervalo = 5200 }) {
   const ventana = raiz.querySelector('[data-ventana]');

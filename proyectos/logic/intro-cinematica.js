@@ -1,4 +1,4 @@
-import { emitir, escuchar } from './bus-vitrina.js?v=20261205n';
+import { emitir, escuchar } from './bus-vitrina.js?v=20261205p';
 import {
   anticipar,
   cancelarRelevo,
@@ -6,7 +6,7 @@ import {
   movimientoReducido,
   precargarImagen,
   relevar
-} from './coreografia.js?v=20261205n';
+} from './coreografia.js?v=20261205p';
 
 const claveLlegada = 'mava:llegada-fachada';
 const rangoPrecarga = { none: 0, metadata: 1, auto: 2 };

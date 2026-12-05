@@ -1,4 +1,4 @@
-import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205n';
+import { escaparHtml, rutaSegura } from './texto-seguro.js?v=20261205p';
 
 export function InicializarUnidades(datos, callbacks) {
   const titulo = document.getElementById('titulo-unidades');

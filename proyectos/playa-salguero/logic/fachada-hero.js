@@ -1,8 +1,8 @@
-import { createFachadaPanel } from './fachada-panel.js?v=20261205n';
-import { renderPlantaSvg } from './fachada-planta.js?v=20261205n';
-import { enlazarSotanos } from './fachada-sotanos.js?v=20261205n';
-import { nombrePiso, numeroSuite, obtenerConfigTorre, obtenerPlantilla, tieneTipologias } from './unidades-torre.js?v=20261205n';
-import { rutaSegura } from './texto-seguro.js?v=20261205n';
+import { createFachadaPanel } from './fachada-panel.js?v=20261205p';
+import { renderPlantaSvg } from './fachada-planta.js?v=20261205p';
+import { enlazarSotanos } from './fachada-sotanos.js?v=20261205p';
+import { nombrePiso, numeroSuite, obtenerConfigTorre, obtenerPlantilla, tieneTipologias } from './unidades-torre.js?v=20261205p';
+import { rutaSegura } from './texto-seguro.js?v=20261205p';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const TEXTO_BASE = 'Pasa el cursor o toca un piso';
@@ -17,7 +17,7 @@ export function initFachadaHero(data, callbacks) {
   const svgEl = document.getElementById('hero-fachada-svg');
   const panelEl = document.getElementById('hero-fachada-panel');
   const badgeEl = document.getElementById('hero-fachada-etiqueta');
-  const pisoActualEl = document.getElementById('hero-piso-actual');
+  const espejosBadge = ['hero-piso-actual', 'fp-piso-chip'].map((id) => document.getElementById(id)).filter(Boolean);
   const vistaFachadaEl = document.getElementById('hero-vista-fachada');
   const vistaPlantaEl = document.getElementById('hero-vista-planta');
   const vistaUnidadEl = document.getElementById('hero-vista-unidad');
@@ -69,7 +69,7 @@ export function initFachadaHero(data, callbacks) {
 
   function actualizarBadge(nivel) {
     badgeEl.textContent = nivel ? textoDeNivel(nivel) : TEXTO_BASE;
-    if (pisoActualEl) pisoActualEl.textContent = badgeEl.textContent;
+    espejosBadge.forEach((nodo) => { nodo.textContent = badgeEl.textContent; });
   }
 
   function apuntar(nivel) {

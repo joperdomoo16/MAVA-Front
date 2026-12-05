@@ -1,9 +1,9 @@
-import { crearParalaje } from '../proyectos/logic/paralaje-escena.js?v=20261205n';
-import { crearEncabezado, crearAnclasCentradas } from './inicio-encabezado.js?v=20261205n';
-import { crearPortada } from './inicio-portada.js?v=20261205n';
-import { crearRevelado } from './inicio-revelado.js?v=20261205n';
-import { crearCifras } from './inicio-cifras.js?v=20261205n';
-import { crearCompositor } from './inicio-contacto.js?v=20261205n';
+import { crearParalaje } from '../proyectos/logic/paralaje-escena.js?v=20261205p';
+import { crearEncabezado, crearAnclasCentradas } from './inicio-encabezado.js?v=20261205p';
+import { crearPortada } from './inicio-portada.js?v=20261205p';
+import { crearRevelado } from './inicio-revelado.js?v=20261205p';
+import { crearCifras } from './inicio-cifras.js?v=20261205p';
+import { crearCompositor } from './inicio-contacto.js?v=20261205p';
 
 const seleccionar = (selector) => document.querySelector(selector);
 const seleccionarTodos = (selector) => [...document.querySelectorAll(selector)];

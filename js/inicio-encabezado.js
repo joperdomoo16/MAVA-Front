@@ -1,4 +1,4 @@
-import { escuchar } from '../proyectos/logic/bus-vitrina.js?v=20261205n';
+import { escuchar } from '../proyectos/logic/bus-vitrina.js?v=20261205p';
 
 const consultaCompacta = matchMedia('(max-width: 899px)');
 const consultaQuieta = matchMedia('(prefers-reduced-motion: reduce)');
